@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:03:15+00:00",
+  "generated_at": "2026-12-20T01:32:30+00:00",
   "disclaimer": "Social media and news sentiment is NOT voter intention. People posting online are not a representative sample of Nepal's voters. NEI tracks public conversation from permitted sources only and must never be used alone to predict election results.",
   "platforms": [
     {
@@ -12,9 +12,9 @@
       "env_required": [],
       "missing_env": [],
       "status": "ok",
-      "last_run_at": "2026-12-16T19:40:06+00:00",
-      "last_fetched": 219,
-      "last_inserted": 2,
+      "last_run_at": "2026-12-19T23:40:04+00:00",
+      "last_fetched": 218,
+      "last_inserted": 1,
       "last_error": null,
       "detail": {
         "feeds": {
@@ -48,12 +48,12 @@
           },
           "Google News: नेपाल निर्वाचन": {
             "status": "ok",
-            "items": 17
+            "items": 16
           }
         }
       },
-      "total_items": 990,
-      "next_due": "2026-12-16T20:40:06+00:00"
+      "total_items": 2021,
+      "next_due": "2026-12-20T00:40:04+00:00"
     },
     {
       "id": "youtube",
@@ -69,7 +69,7 @@
         "YOUTUBE_API_KEY"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-16T21:03:14+00:00",
+      "last_run_at": "2026-12-20T01:32:30+00:00",
       "last_fetched": 27,
       "last_inserted": 0,
       "last_error": null,
@@ -77,10 +77,12 @@
         "quota_units_used_estimate": 110,
         "via": "custom.youtube connector",
         "comments_fetched": 2,
-        "comments_skipped_disabled": []
+        "comments_skipped_disabled": [
+          "zXfwM96nEdw"
+        ]
       },
-      "total_items": 42,
-      "next_due": "2026-12-16T22:03:14+00:00"
+      "total_items": 112,
+      "next_due": "2026-12-20T02:32:30+00:00"
     },
     {
       "id": "facebook",
@@ -98,7 +100,7 @@
         "FB_PAGE_IDS"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T18:39:44+00:00",
+      "last_run_at": "2026-12-20T00:39:44+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -111,7 +113,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-17T00:39:44+00:00"
+      "next_due": "2026-12-20T06:39:44+00:00"
     },
     {
       "id": "instagram",
@@ -129,7 +131,7 @@
         "IG_USER_IDS"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T18:39:44+00:00",
+      "last_run_at": "2026-12-19T21:40:07+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -142,7 +144,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-17T00:39:44+00:00"
+      "next_due": "2026-12-20T03:40:07+00:00"
     },
     {
       "id": "x",
@@ -158,7 +160,7 @@
         "X_BEARER_TOKEN"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T20:39:44+00:00",
+      "last_run_at": "2026-12-19T21:40:07+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -170,7 +172,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-17T02:39:44+00:00"
+      "next_due": "2026-12-20T03:40:07+00:00"
     },
     {
       "id": "tiktok",
@@ -186,7 +188,7 @@
         "TIKTOK_RESEARCH_TOKEN"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T20:39:44+00:00",
+      "last_run_at": "2026-12-19T23:40:04+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -198,7 +200,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-17T02:39:44+00:00"
+      "next_due": "2026-12-20T05:40:04+00:00"
     },
     {
       "id": "telegram",
@@ -212,7 +214,7 @@
         "TELEGRAM_API_ID+TELEGRAM_API_HASH+TELEGRAM_CHANNELS or TELEGRAM_BOT_TOKEN"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T20:39:44+00:00",
+      "last_run_at": "2026-12-20T00:39:44+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -224,7 +226,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-17T02:39:44+00:00"
+      "next_due": "2026-12-20T06:39:44+00:00"
     },
     {
       "id": "reddit",
@@ -244,7 +246,7 @@
         "REDDIT_USER_AGENT"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T20:39:44+00:00",
+      "last_run_at": "2026-12-19T18:39:45+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -258,7 +260,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-17T02:39:44+00:00"
+      "next_due": "2026-12-20T00:39:45+00:00"
     },
     {
       "id": "gdelt",
@@ -270,13 +272,13 @@
       "env_required": [],
       "missing_env": [],
       "status": "error",
-      "last_run_at": "2026-12-16T19:40:21+00:00",
+      "last_run_at": "2026-12-19T23:40:18+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": "HTTP Error 429: Too Many Requests",
       "detail": {},
-      "total_items": 3,
-      "next_due": "2026-12-16T20:40:21+00:00"
+      "total_items": 5,
+      "next_due": "2026-12-20T00:40:18+00:00"
     },
     {
       "id": "bluesky",
@@ -288,15 +290,15 @@
       "env_required": [],
       "missing_env": [],
       "status": "ok",
-      "last_run_at": "2026-12-16T20:39:50+00:00",
+      "last_run_at": "2026-12-20T00:39:48+00:00",
       "last_fetched": 50,
       "last_inserted": 0,
       "last_error": null,
       "detail": {
         "query_errors": {}
       },
-      "total_items": 52,
-      "next_due": "2026-12-16T21:39:50+00:00"
+      "total_items": 53,
+      "next_due": "2026-12-20T01:39:48+00:00"
     },
     {
       "id": "mastodon",
@@ -308,7 +310,7 @@
       "env_required": [],
       "missing_env": [],
       "status": "ok",
-      "last_run_at": "2026-12-16T16:39:53+00:00",
+      "last_run_at": "2026-12-19T21:40:25+00:00",
       "last_fetched": 4,
       "last_inserted": 0,
       "last_error": null,
@@ -319,7 +321,7 @@
         "errors": {}
       },
       "total_items": 4,
-      "next_due": "2026-12-16T22:39:53+00:00"
+      "next_due": "2026-12-20T03:40:25+00:00"
     },
     {
       "id": "harken",
@@ -331,7 +333,7 @@
       "env_required": [],
       "missing_env": [],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T16:39:53+00:00",
+      "last_run_at": "2026-12-19T21:40:25+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -340,7 +342,7 @@
         "imports_dir": "/home/hatch/workspace/nepal-election-intelligence/data/imports/harken"
       },
       "total_items": 0,
-      "next_due": "2026-12-16T22:39:53+00:00"
+      "next_due": "2026-12-20T03:40:25+00:00"
     },
     {
       "id": "social_explorer",
@@ -352,7 +354,7 @@
       "env_required": [],
       "missing_env": [],
       "status": "not_configured",
-      "last_run_at": "2026-12-16T16:39:53+00:00",
+      "last_run_at": "2026-12-19T21:40:25+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -361,141 +363,153 @@
         "imports_dir": "/home/hatch/workspace/nepal-election-intelligence/data/imports/social_explorer"
       },
       "total_items": 0,
-      "next_due": "2026-12-16T22:39:53+00:00"
+      "next_due": "2026-12-20T03:40:25+00:00"
     }
   ],
   "party_mentions": [
     {
       "name": "Nepali Congress",
-      "count": 70
+      "count": 155
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 55
+      "count": 78
     },
     {
       "name": "CPN (Unified Marxist-Leninist)",
-      "count": 40
+      "count": 55
     },
     {
       "name": "Rastriya Prajatantra Party",
-      "count": 36
+      "count": 39
     },
     {
       "name": "Janata Samajwadi Party",
-      "count": 2
+      "count": 21
     },
     {
       "name": "CPN (Maoist Centre)",
+      "count": 3
+    },
+    {
+      "name": "Janamat Party",
       "count": 1
     }
   ],
   "candidate_mentions": [
     {
       "name": "Balendra Shah",
-      "count": 57
-    },
-    {
-      "name": "Sher Bahadur Deuba",
-      "count": 21
-    },
-    {
-      "name": "Rajendra Lingden",
-      "count": 20
+      "count": 106
     },
     {
       "name": "KP Sharma Oli",
-      "count": 16
+      "count": 48
     },
     {
-      "name": "Rabi Lamichhane",
-      "count": 12
-    },
-    {
-      "name": "Gagan Thapa",
-      "count": 6
+      "name": "Sher Bahadur Deuba",
+      "count": 41
     },
     {
       "name": "Pushpa Kamal Dahal",
-      "count": 4
+      "count": 39
+    },
+    {
+      "name": "Rabi Lamichhane",
+      "count": 31
+    },
+    {
+      "name": "Rajendra Lingden",
+      "count": 21
+    },
+    {
+      "name": "Gagan Thapa",
+      "count": 11
     },
     {
       "name": "Sushila Karki",
       "count": 3
+    },
+    {
+      "name": "Madhav Kumar Nepal",
+      "count": 1
     }
   ],
   "trending_issues": [
     {
       "name": "health",
-      "count": 54
+      "count": 102
     },
     {
       "name": "development",
-      "count": 39
-    },
-    {
-      "name": "education",
-      "count": 35
+      "count": 97
     },
     {
       "name": "roads",
-      "count": 27
+      "count": 81
+    },
+    {
+      "name": "education",
+      "count": 68
     },
     {
       "name": "agriculture",
-      "count": 13
-    },
-    {
-      "name": "corruption",
-      "count": 12
-    },
-    {
-      "name": "drinking_water",
-      "count": 11
+      "count": 35
     },
     {
       "name": "jobs",
-      "count": 9
+      "count": 25
+    },
+    {
+      "name": "corruption",
+      "count": 21
+    },
+    {
+      "name": "drinking_water",
+      "count": 17
     },
     {
       "name": "electricity",
-      "count": 5
+      "count": 11
     },
     {
       "name": "inflation",
-      "count": 5
+      "count": 6
     },
     {
       "name": "citizenship",
-      "count": 2
+      "count": 4
+    },
+    {
+      "name": "migration",
+      "count": 1
     }
   ],
   "sentiment": {
     "positive": {
-      "count": 166,
-      "share_pct": 15.2
+      "count": 351,
+      "share_pct": 16.0
     },
     "negative": {
-      "count": 96,
-      "share_pct": 8.8
+      "count": 252,
+      "share_pct": 11.5
     },
     "neutral": {
-      "count": 829,
-      "share_pct": 76.0
+      "count": 1592,
+      "share_pct": 72.5
     }
   },
   "sentiment_nepali": {
     "positive": {
-      "count": 83,
-      "share_pct": 12.6
+      "count": 202,
+      "share_pct": 13.5
     },
     "negative": {
-      "count": 53,
-      "share_pct": 8.1
+      "count": 155,
+      "share_pct": 10.3
     },
     "neutral": {
-      "count": 521,
-      "share_pct": 79.3
+      "count": 1142,
+      "share_pct": 76.2
     }
   },
   "sentiment_nepali_romanized": {
@@ -516,132 +530,132 @@
     "provinces": [
       {
         "name": "Bagmati",
-        "count": 226
+        "count": 497
       },
       {
         "name": "Koshi",
-        "count": 71
+        "count": 138
       },
       {
         "name": "Gandaki",
-        "count": 47
+        "count": 97
       },
       {
         "name": "Lumbini",
-        "count": 18
+        "count": 47
       },
       {
         "name": "Sudurpashchim",
-        "count": 14
-      },
-      {
-        "name": "Karnali",
-        "count": 12
+        "count": 43
       },
       {
         "name": "Madhesh",
-        "count": 12
+        "count": 36
+      },
+      {
+        "name": "Karnali",
+        "count": 29
       }
     ],
     "districts": [
       {
         "name": "Kathmandu",
-        "count": 176
-      },
-      {
-        "name": "Rasuwa",
-        "count": 13
-      },
-      {
-        "name": "Chitwan",
-        "count": 12
+        "count": 359
       },
       {
         "name": "Lalitpur",
-        "count": 8
+        "count": 37
+      },
+      {
+        "name": "Rasuwa",
+        "count": 25
       },
       {
         "name": "Makwanpur",
-        "count": 8
+        "count": 25
       },
       {
-        "name": "Surkhet",
-        "count": 7
+        "name": "Chitwan",
+        "count": 24
       },
       {
-        "name": "Myagdi",
-        "count": 7
-      },
-      {
-        "name": "Tanahun",
-        "count": 6
-      },
-      {
-        "name": "Kaski",
-        "count": 6
-      },
-      {
-        "name": "Mustang",
-        "count": 5
-      },
-      {
-        "name": "Nawalpur",
-        "count": 5
-      },
-      {
-        "name": "Kailali",
-        "count": 4
-      },
-      {
-        "name": "Nuwakot",
-        "count": 4
-      },
-      {
-        "name": "Morang",
-        "count": 4
-      },
-      {
-        "name": "Khotang",
-        "count": 3
-      },
-      {
-        "name": "Baglung",
-        "count": 3
-      },
-      {
-        "name": "Gulmi",
-        "count": 3
-      },
-      {
-        "name": "Bara",
-        "count": 3
-      },
-      {
-        "name": "Dhading",
-        "count": 3
+        "name": "Bhaktapur",
+        "count": 20
       },
       {
         "name": "Jhapa",
-        "count": 3
+        "count": 14
+      },
+      {
+        "name": "Kailali",
+        "count": 12
+      },
+      {
+        "name": "Kaski",
+        "count": 12
+      },
+      {
+        "name": "Parbat",
+        "count": 12
+      },
+      {
+        "name": "Surkhet",
+        "count": 11
+      },
+      {
+        "name": "Morang",
+        "count": 11
+      },
+      {
+        "name": "Mustang",
+        "count": 10
+      },
+      {
+        "name": "Tanahun",
+        "count": 10
+      },
+      {
+        "name": "Nuwakot",
+        "count": 10
+      },
+      {
+        "name": "Myagdi",
+        "count": 9
+      },
+      {
+        "name": "Kavrepalanchok",
+        "count": 9
+      },
+      {
+        "name": "Bara",
+        "count": 8
+      },
+      {
+        "name": "Gorkha",
+        "count": 8
+      },
+      {
+        "name": "Banke",
+        "count": 8
       }
     ],
-    "geo_matched_items": 358,
-    "total_items": 1091,
-    "geo_match_rate_pct": 32.8
+    "geo_matched_items": 803,
+    "total_items": 2195,
+    "geo_match_rate_pct": 36.6
   },
   "period_comparisons": {
     "24h": {
-      "items": 400,
-      "prior_period_items": 691,
-      "change_pct": -42.1
+      "items": 271,
+      "prior_period_items": 379,
+      "change_pct": -28.5
     },
     "7d": {
-      "items": 1091,
+      "items": 2195,
       "prior_period_items": 0,
       "change_pct": null
     },
     "30d": {
-      "items": 1091,
+      "items": 2195,
       "prior_period_items": 0,
       "change_pct": null
     }
@@ -665,78 +679,96 @@
       "date": "2026-12-16",
       "positive": 66,
       "negative": 44,
-      "neutral": 285,
-      "total": 395
-    }
-  ],
-  "alerts": [
+      "neutral": 288,
+      "total": 398
+    },
     {
-      "kind": "candidate",
-      "subject": "Rabi Lamichhane",
-      "current_24h": 10,
-      "prior_24h": 2,
-      "note": "Conversation-volume spike in collected permitted sources; not a measure of voter intention."
+      "date": "2026-12-17",
+      "positive": 78,
+      "negative": 75,
+      "neutral": 298,
+      "total": 451
+    },
+    {
+      "date": "2026-12-18",
+      "positive": 59,
+      "negative": 59,
+      "neutral": 261,
+      "total": 379
+    },
+    {
+      "date": "2026-12-19",
+      "positive": 48,
+      "negative": 22,
+      "neutral": 201,
+      "total": 271
     }
   ],
+  "alerts": [],
   "data_quality": {
-    "total_items": 1091,
+    "total_items": 2195,
     "spam_flagged": 0,
-    "duplicates_skipped_total": 4859,
-    "fetched_total": 5950,
-    "dedupe_rate_pct": 81.7,
+    "duplicates_skipped_total": 14135,
+    "fetched_total": 16330,
+    "dedupe_rate_pct": 86.6,
     "language_mix": {
-      "en": 433,
-      "ne": 657,
-      "unknown": 1
+      "en": 694,
+      "ne": 1499,
+      "unknown": 2
     },
     "active_sources": [
       {
         "source_name": "Ratopati",
         "platform": "news_rss",
-        "c": 436
-      },
-      {
-        "source_name": "Google News: Nepal election",
-        "platform": "news_rss",
-        "c": 169
+        "c": 1017
       },
       {
         "source_name": "Online Khabar (EN)",
         "platform": "news_rss",
-        "c": 107
+        "c": 207
+      },
+      {
+        "source_name": "Google News: Nepal election",
+        "platform": "news_rss",
+        "c": 200
       },
       {
         "source_name": "Setopati",
         "platform": "news_rss",
-        "c": 82
+        "c": 187
       },
       {
         "source_name": "Khabarhub (EN)",
         "platform": "news_rss",
-        "c": 76
+        "c": 176
       },
       {
         "source_name": "Ujyalo Online",
         "platform": "news_rss",
-        "c": 67
+        "c": 160
       },
       {
         "source_name": "Bluesky public search",
         "platform": "bluesky",
-        "c": 52
+        "c": 53
       },
       {
         "source_name": "Nepali Times",
         "platform": "news_rss",
-        "c": 33
+        "c": 53
+      },
+      {
+        "source_name": "YouTube comments",
+        "platform": "youtube",
+        "c": 52
       },
       {
         "source_name": "Google News: नेपाल निर्वाचन",
         "platform": "news_rss",
-        "c": 20
+        "c": 21
       },
       {
-        "source_name": "YouTube comments",
+        "source_name": "Nepal Times",
         "platform": "youtube",
         "c": 6
       },
@@ -746,14 +778,24 @@
         "c": 4
       },
       {
-        "source_name": "Nepal Times",
-        "platform": "youtube",
-        "c": 4
-      },
-      {
         "source_name": "mastodon.social",
         "platform": "mastodon",
         "c": 4
+      },
+      {
+        "source_name": "Pressmandu TV",
+        "platform": "youtube",
+        "c": 3
+      },
+      {
+        "source_name": "Aajako Press",
+        "platform": "youtube",
+        "c": 2
+      },
+      {
+        "source_name": "BBC News Nepali",
+        "platform": "youtube",
+        "c": 2
       },
       {
         "source_name": "Info khabar",
@@ -766,17 +808,32 @@
         "c": 2
       },
       {
+        "source_name": "Nepal Raibar TV",
+        "platform": "youtube",
+        "c": 2
+      },
+      {
+        "source_name": "TV Today HD",
+        "platform": "youtube",
+        "c": 2
+      },
+      {
+        "source_name": "gorkhapatraonline.com",
+        "platform": "gdelt",
+        "c": 2
+      },
+      {
         "source_name": "12Khari",
         "platform": "youtube",
         "c": 1
       },
       {
-        "source_name": "Aajako Press",
+        "source_name": "2days bulletin",
         "platform": "youtube",
         "c": 1
       },
       {
-        "source_name": "BBC News Nepali",
+        "source_name": "BINAYA SAPKOTA",
         "platform": "youtube",
         "c": 1
       },
@@ -786,7 +843,37 @@
         "c": 1
       },
       {
+        "source_name": "Des sanchar TV",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "Harishankar Sah Official ",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "Janabodh Media",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "Janaboli",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
         "source_name": "Janrath Express",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "KTM DAINIK",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "Kantipur TV HD",
         "platform": "youtube",
         "c": 1
       },
@@ -811,7 +898,7 @@
         "c": 1
       },
       {
-        "source_name": "Nepal Raibar TV",
+        "source_name": "Nepal Janta",
         "platform": "youtube",
         "c": 1
       },
@@ -821,12 +908,22 @@
         "c": 1
       },
       {
-        "source_name": "Pahilo Click | Beyond the Headlines",
+        "source_name": "Nepali Share Info",
         "platform": "youtube",
         "c": 1
       },
       {
-        "source_name": "Pressmandu TV",
+        "source_name": "News18 India",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "OB Magazine",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "Pahilo Click | Beyond the Headlines",
         "platform": "youtube",
         "c": 1
       },
@@ -861,6 +958,16 @@
         "c": 1
       },
       {
+        "source_name": "Sigma Educational Hub",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
+        "source_name": "Srj Edu.",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
         "source_name": "Sutra News",
         "platform": "youtube",
         "c": 1
@@ -871,7 +978,7 @@
         "c": 1
       },
       {
-        "source_name": "TV Today HD",
+        "source_name": "United Sewa",
         "platform": "youtube",
         "c": 1
       },
@@ -886,7 +993,7 @@
         "c": 1
       },
       {
-        "source_name": "gorkhapatraonline.com",
+        "source_name": "hespress.com",
         "platform": "gdelt",
         "c": 1
       },
@@ -896,44 +1003,127 @@
         "c": 1
       },
       {
+        "source_name": "कडा खबर | Kada Khabar",
+        "platform": "youtube",
+        "c": 1
+      },
+      {
         "source_name": "शब्द शिविर ",
         "platform": "youtube",
         "c": 1
       }
     ],
-    "geo_match_rate_pct": 32.8
+    "geo_match_rate_pct": 36.6
   },
   "latest_items": [
     {
       "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "१२ बजे १२ समाचार : पोखराबाट रविको सन्देशदेखि कांग्रेस सहमहामन्त्री पक्राउसम्म",
-      "text": "आज २०८३ पुस १ गते बुधबार। आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’मा प्रस्तुत गरेका छौँ– १. हिक्मतको पक्षमा बहुमत,ओलीलाई धक्का नेपाल कम्युनिष्ट पार्टी (एमाले) कोशी प्रदेश संसदीय दलको नेता चयनका",
-      "source_url": "https://www.ratopati.com/story/612242/12-news-at-12-from-ravis-message-from-pokhara-to-the-arrest-of-congress-joint-general-secretary",
-      "published_at": "2026-12-16T18:14:00+00:00",
-      "collected_at": "2026-12-16T19:40:05+00:00",
+      "source_name": "Ujyalo Online",
+      "title": "शान्ति सैनिकमाथिको आक्रमणको अन्तर्राष्ट्रिय छानबिन गर्न नेपाल र सिरियाको माग",
+      "text": "नेपाली शान्ति सैनिकमाथि इजरायलले गरेको आक्रमणको स्वतन्त्र र अन्तर्राष्ट्रिय छानबिन गर्न नेपाल र सिरियाले माग गरेका छन् ।",
+      "source_url": "https://www.ujyaaloonline.com/detail/134615",
+      "published_at": "2026-12-19T23:34:57+00:00",
+      "collected_at": "2026-12-19T23:40:04+00:00",
       "language": "ne",
       "sentiment": "neutral",
       "topics": [],
       "geography": {
-        "provinces": [
-          "Koshi"
-        ],
+        "provinces": [],
         "districts": []
       }
     },
     {
       "platform": "news_rss",
-      "source_name": "Google News: Nepal election",
-      "title": "ECI orders heightened Nepal border vigil, curbs on voter inducements ahead of Uttarakhand polls - The New Indian Express",
-      "text": "ECI orders heightened Nepal border vigil, curbs on voter inducements ahead of Uttarakhand polls The New Indian Express",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmNpeUhIT1JyNUxseThfZ0dwS1lzbGdWQ2J5WU4yci1ta1pPVlZobE1rOUcxUHdWSFN5anNadXVBT25veTcwMGRfbnZiTmRuSXFXeHhyeW9LQzByNUNXc0JHaTQ3eVVfellrTDhEeHgxaFVWRU1qbWtrRjZUbzA3WE9IYWpkOVViQWtpbDVhZG9BYnpmWnFULU82d2taSTVpUkNubDBEMlR4VmpPMGJwTmIyM1lHY0JQRm1wT1JmVW1rb3BVOW5HLV9ZX04zV0RGUElEYzN6SE5jZ282dkHSAesBQVVfeXFMTzgxUVk3S2tjSFY3LXZ1NDIxeEFzV0NIRGt6ZGxDZHNhbE1ESTVyRl9KbDZPdnVOeTNIMkRvNzB1cFZra1JZdlVxb01uaWVqZFptMkdnbmdWNWpaNG04amU2bTNReklXWmwyS0lrQ3NEX0t3cG43ZGZFR09nTXBrR2VsYWJibXotNzlEQy0xLWZqeVBaN0tPc2NyNElpVkFDSzZ3UjZ1SVhnV09tSERoNTJVWTBURGNIUXhETGRVWmdzZXQ0eWs1RjFmVTdycFJGaENlZkF4cXNVY0Q2RFdzcDlpbkpGV2VfVFBYOA?oc=5",
-      "published_at": "2026-12-16T17:42:12+00:00",
-      "collected_at": "2026-12-16T19:40:05+00:00",
-      "language": "en",
+      "source_name": "Ratopati",
+      "title": "१२ बजे १२ समाचार : खोकनाको १० वर्षे विवाद टुङ्गिने चरणमा, दूधको मूल्य वृद्धिले उपभोक्तालाई भार",
+      "text": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको ४ गते शनिबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुती ‘रातोपाटी ब्रिफिङ’ मा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. रवि लामिछानेको मुद्दा फिर्ता विवाद राष्ट्रिय",
+      "source_url": "https://www.ratopati.com/story/612888/12-oclock-12-news-khokanas-10-year-dispute-nears-conclusion-milk-price-hike-burdens-consumers",
+      "published_at": "2026-12-19T18:14:00+00:00",
+      "collected_at": "2026-12-19T19:40:06+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [],
+        "districts": []
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "एमाले मकवानपुरका ६ पालिकामा सर्वसम्मत नेतृत्व",
+      "text": "हेटौँडा । नेकपा एमाले मकवानपुरले जिल्लाका १० स्थानीय तहमध्ये ७ वटा पालिकामा अधिवेशन सम्पन्न गरेको छ । अधिवेशन सम्पन्न भएका ७ पालिकामध्ये ६ वटामा सर्वसम्मत रूपमा नयाँ नेतृत्व चयन भएको छ भने हेटौँडा उपमहानगरपालिकामा सहमति",
+      "source_url": "https://www.ratopati.com/story/612887/uml-has-unanimous-leadership-in-6-municipalities-of-makawanpur",
+      "published_at": "2026-12-19T17:01:44+00:00",
+      "collected_at": "2026-12-19T17:40:07+00:00",
+      "language": "ne",
       "sentiment": "neutral",
       "topics": [
         "election"
+      ],
+      "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Makwanpur"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Google News: Nepal election",
+      "title": "Rupandehi Nepali Congress Elects New Leadership - Ratopati",
+      "text": "Rupandehi Nepali Congress Elects New Leadership Ratopati",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXd3dlp0Y18ya1o0cW5HQ3FKV0M1UFg0SVF4R21ranVfanVGcktvZGt5Y0R3WENrSmtzS2xTZFRIcVIyY0E4ZHZiQUpkLURVdko5bFNmaEI2VU5rc19YeVViYWdxRWpaQ3BRUGlKN3haRXNOMmpOcnBlNXpYMDg3N09zZVVWR3dfQzlHZjNXNDItamNySmJxQkF2Rm5xcm1kMU1NTVBTMnVncXhvYXd0MnloN0Zkdw?oc=5",
+      "published_at": "2026-12-19T16:58:07+00:00",
+      "collected_at": "2026-12-19T17:40:08+00:00",
+      "language": "en",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [
+          "Lumbini"
+        ],
+        "districts": [
+          "Rupandehi"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "रुपन्देही कांग्रेसको जिल्ला सभापतिमा खाँण र केसीबिच प्रतिस्पर्धा",
+      "text": "बुटवल । नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत रुपन्देही जिल्लाको नवौँ जिल्ला अधिवेशनबाट नयाँ नेतृत्व चयनका लागि शनिबार उम्मेदवारी दर्ता भएको छ । नयाँ नेतृत्व चयनका लागि उम्मेदवारी दर्ता भएको प्रमुख निर्वाचन अधिकृत माधव घिमिरेले रातोपाटीलाई बताए",
+      "source_url": "https://www.ratopati.com/story/612886/competition-between-khand-and-kc-for-rupandehi-congress-district-president",
+      "published_at": "2026-12-19T16:55:45+00:00",
+      "collected_at": "2026-12-19T17:40:07+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [
+        "election"
+      ],
+      "geography": {
+        "provinces": [
+          "Lumbini"
+        ],
+        "districts": [
+          "Rupandehi"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "जाडोमा शिशुको हेरचाहमा विशेष ध्यान दिन चिकित्सकको सुझाव",
+      "text": "काठमाडौँ । चिसो मौसम बढेसँगै नवजात शिशु तथा साना बालबालिकाको स्वास्थ्यमा विशेष ध्यान दिनुपर्ने चिकित्सकले बताएका छन् । जाडो मौसममा शिशुलाई चिसोबाट जोगाउने नाममा आवश्यकताभन्दा बढी कपडा लगाइदिने तथा बाक्लो कपडाले बेर्ने गर्दा शरीर बढी",
+      "source_url": "https://www.ratopati.com/story/612885/doctors-advice-to-pay-special-attention-to-baby-care-in-winter",
+      "published_at": "2026-12-19T16:45:30+00:00",
+      "collected_at": "2026-12-19T17:40:07+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [
+        "health"
       ],
       "geography": {
         "provinces": [],
@@ -942,102 +1132,38 @@
     },
     {
       "platform": "news_rss",
-      "source_name": "Setopati",
-      "title": "इसराइली सेनाको प्रहारबाट सिरियामा ३ नेपाली शान्ति सैनिकको मृत्यु, कम्तिमा १२ घाइते",
-      "text": "इसराइली सेनाको प्रहारबाट सिरियामा राष्ट्रसंघीय शान्ति मिसनमा खटिएका तीन नेपाली शान्ति सैनिकको मृत्यु भएको अन्तर्राष्ट्रिय सञ्चारमाध्यम अलजजिराले जनाएको छ।",
-      "source_url": "https://www.setopati.com/politics/405006",
-      "published_at": "2026-12-16T17:15:00+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
-      "sentiment": "negative",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
       "source_name": "Ratopati",
-      "title": "यस्ता छन् नेकपा बैठकले गरेका ११ बुँदे निर्णय (सूची)",
-      "text": "काठमाडौँ । नेपाली कम्युनिस्ट पार्टीले ७२१ सदस्यीय केन्द्रीय कार्यसमिति गठन गरेको छ। पार्टीको केन्द्रीय कार्य संयोजन समितिको आठौँ बैठकले उक्त समिति गठन गरेको हो । साथै बैठकले आगामी पौष २५ गते बिहान ११ बजे काठमाडौँमा",
-      "source_url": "https://www.ratopati.com/story/612241/these-are-the-11-point-decisions-made-by-the-ncp-meeting-list",
-      "published_at": "2026-12-16T16:46:09+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "सिरियामा नेपाली शान्ति सैनिकको मृत्यु भएको घटनाप्रति परराष्ट्रमन्त्री खनालद्वारा दुःख व्यक्त",
-      "text": "काठमाडौँ । परराष्ट्र मन्त्री शिशिर खनालले सिरियामा संयुक्त राष्ट्रसङ्घीय शान्ति मिसनमा कार्यरत नेपाली शान्ति सैनिकको मृत्यु भएको घटनाप्रति गहिरो दुःख व्यक्त गर्दै उक्त घटनाको कडा निन्दा गरेका छन् । परराष्ट्र मन्त्री खनालले संयुक्त राष्ट्रसङ्घीय कर्मचारी तथा",
-      "source_url": "https://www.ratopati.com/story/612240/foreign-minister-khanal-expresses-grief-over-the-death-of-nepali-peacekeeper-in-syria",
-      "published_at": "2026-12-16T16:32:20+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
-      "sentiment": "negative",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "विराट एक्स्पो भोलिदेखि, २७५ भन्दा बढी स्टल रहने",
-      "text": "विराटनगर । विराटनगरमा भोलिदेखि सुरु हुने ‘विराट एक्स्पो–२०२६’ को सम्पूर्ण तयारी पूरा भएको छ । उद्योग सङ्गठन मोरङद्वारा आज विराटनगरमा आयोजित पत्रकार सम्मेलनमा नवौँ संस्करणको ‘विराट एक्स्पो– २०२६’ पुस २ देखि ११ गतेसम्म विराटनगर–१४ स्थित",
-      "source_url": "https://www.ratopati.com/story/612239/virat-expo-to-start-tomorrow-with-over-275-stalls",
-      "published_at": "2026-12-16T16:26:06+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [
-          "Koshi"
-        ],
-        "districts": [
-          "Morang"
-        ]
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "१० मेगावाटमाथिका जलविद्युत् आयोजनाको पीपीए प्रक्रिया अघि बढ्यो",
-      "text": "काठमाडौँ । सरकारले १० मेगावाटभन्दा बढी जडित क्षमता भएका जलविद्युत् आयोजनाको विद्युत् खरिद सम्झौता (पीपीए) खुला गर्ने प्रक्रिया अघि बढाएको छ । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले नेपाल विद्युत् प्राधिकरणलाई त्यस्ता आयोजनाको पीपीए खुला",
-      "source_url": "https://www.ratopati.com/story/612238/ppa-process-for-hydropower-projects-above-10-mw-moves-forward",
-      "published_at": "2026-12-16T16:19:23+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Setopati",
-      "title": "फुटबल विकासमा फिफाको ऐतिहासिक लगानी, नेपालसहित सदस्य राष्ट्रले पाउनेछन् करोडौँ डलर",
-      "text": "विश्व फुटबलको सर्वोच्च निकाय फिफाले विश्वभर फुटबलको विकासका लागि आगामी चार वर्षमा ठूलो रकम लगानी गर्ने भएको छ।",
-      "source_url": "https://www.setopati.com/sports/football/405005",
-      "published_at": "2026-12-16T16:18:00+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
+      "title": "भक्तपुरलाई धार्मिक पर्यटनको विकास गर्न थप पहल गर्नुपर्छ : मुख्यमन्त्री थापामगर",
+      "text": "भक्तपुर । बागमती प्रदेशका मुख्यमन्त्री किरण थापामगरले भक्तपुरलाई धार्मिक पर्यटकीय गन्तव्यका रूपमा स्थापित गर्दै विकास गर्न जिल्लाका चारवटै स्थानीय पालिकाले थप पहल गर्नुपर्ने बताएका छन् । आज नगरकोटमा आयोजना गरिएको रत्नचुण्डेश्वर महादेव पोखरी मन्दिर पुनर्निर्माणको शिलान्यास",
+      "source_url": "https://www.ratopati.com/story/612884/more-initiatives-should-be-taken-to-develop-religious-tourism-in-bhaktapur-chief-minister-thapa-magar",
+      "published_at": "2026-12-19T16:31:10+00:00",
+      "collected_at": "2026-12-19T17:40:07+00:00",
       "language": "ne",
       "sentiment": "positive",
       "topics": [
         "development"
       ],
       "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Bhaktapur"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "१० बजे १० समाचार : रविको मुद्दा फिर्ता विवाददेखि मधेसमा सत्ताको नयाँ खेलसम्म",
+      "text": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको ४ गते शनिबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुती ‘रातोपाटी ब्रिफिङ’ मा १० बजे १० समाचार लिएर हाजिर भएका छौँ– १. रवि लामिछानेको मुद्दा फिर्ता विवाद राष्ट्रिय",
+      "source_url": "https://www.ratopati.com/story/612882/10-news-at-10",
+      "published_at": "2026-12-19T16:19:44+00:00",
+      "collected_at": "2026-12-19T17:40:07+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
         "provinces": [],
         "districts": []
       }
@@ -1045,56 +1171,275 @@
     {
       "platform": "news_rss",
       "source_name": "Ratopati",
-      "title": "१० बजे १० समाचार : शीतलनिवास–सिंहदरबार द्वन्द्व, ओलीलाई धक्का, रविलाई तनाव",
-      "text": "आज २०८३ पुस १ गते बुधबार। आज दिनभरका मुख्य १० घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१० बजे १० समाचार’मा प्रस्तुत गरेका छौँ– एमाले काेशी : हिक्मतकाे पक्षमा बहुमत १ गृहप्रदेशबाटै धक्का नेपाल कम्युनिष्ट पार्टी (एमाले) कोशी प्रदेश संसदीय दलको",
-      "source_url": "https://www.ratopati.com/story/612232/10-news-at-10-oli-gets-a-push-from-his-home-state",
-      "published_at": "2026-12-16T16:15:59+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
+      "title": "गृहमन्त्री गुरुङद्वारा बाढी प्रभावित क्षेत्रको अवलोकन",
+      "text": "रसुवा । गृहमन्त्री सुधन गुरुङले भोटेकोशी बाढी प्रभावित रसुवा जिल्लाका विभिन्न स्थानको स्थलगत भ्रमण गरी राहत तथा पुनर्निर्माणका क्षेत्रमा भइरहेका कामको प्रगतिबारे जानकारी लिएका छन् ।भ्रमणपछि जिल्ला प्रशासन कार्यालयमा ‘भोटेकोशी बाढीबाट प्रभावित क्षेत्रको पुनर्निर्माण तथा",
+      "source_url": "https://www.ratopati.com/story/612883/home-minister-gurung-inspects-flood-affected-areas",
+      "published_at": "2026-12-19T16:09:50+00:00",
+      "collected_at": "2026-12-19T17:40:07+00:00",
+      "language": "ne",
+      "sentiment": "positive",
+      "topics": [],
+      "geography": {
+        "provinces": [
+          "Koshi",
+          "Bagmati"
+        ],
+        "districts": [
+          "Rasuwa"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Setopati",
+      "title": "गिल र कोहलीको कीर्तिमानी साझेदारीमा भारतलाई सिरिज",
+      "text": "अहमदाबादस्थित नरेन्द्र मोदी स्टेडियममा शनिबार भएको तेस्रो तथा निर्णायक ओडीआईमा श्रीलंकालाई ९ विकेटले पराजित गर्दै भारतले सिरिज २–१ ले आफ्नो पक्षमा पारेको हो।",
+      "source_url": "https://www.setopati.com/sports/cricket/405217",
+      "published_at": "2026-12-19T16:03:00+00:00",
+      "collected_at": "2026-12-19T17:40:08+00:00",
       "language": "ne",
       "sentiment": "neutral",
       "topics": [],
       "geography": {
-        "provinces": [
-          "Koshi"
-        ],
+        "provinces": [],
         "districts": []
       }
     },
     {
       "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "चौध करोड ५९ लाखको क्रिप्टो कारोबारमा संलग्न दुई जना पक्राउ",
-      "text": "काठमाडौँ । काठमाडौँमा रु १४ करोड ५९ लाख ९० हजार ५८२ बराबरको क्रिप्टोकरेन्सी सञ्चय तथा कारोबारमा संलग्न रहेको आरोपमा प्रहरीले दुई जनालाई पक्राउ गरेको छ । पक्राउ पर्नेमा बाराको बारागढी गाउँपालिका-४ घर भई हाल काठमाडौँ महानगरपालिका-३१",
-      "source_url": "https://www.ratopati.com/story/612237/two-arrested-in-crypto-transaction-worth-rs-1459-million",
-      "published_at": "2026-12-16T16:07:17+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
+      "source_name": "Khabarhub (EN)",
+      "title": "Nepal, Syria seek UN probe into strike on Nepali peacekeepers",
+      "text": "KATHMANDU: Nepal and Syria have jointly called for an independent investigation under the leadership of the United Nations (UN) into an Israeli attack on a UN peacekeeping position in Syria that claimed the lives of four Nepali soldiers and left 11 others injured. Earlier, Foreign Minister Shisir Khanal urged the Syrian government to extend necessary […]",
+      "source_url": "https://english.khabarhub.com/2026/19/580051/",
+      "published_at": "2026-12-19T15:48:31+00:00",
+      "collected_at": "2026-12-19T17:40:08+00:00",
+      "language": "en",
       "sentiment": "neutral",
-      "topics": [
-        "election"
-      ],
+      "topics": [],
       "geography": {
         "provinces": [
-          "Madhesh"
+          "Bagmati"
         ],
         "districts": [
-          "Bara"
+          "Kathmandu"
         ]
       }
     },
     {
       "platform": "news_rss",
       "source_name": "Ratopati",
-      "title": "पोखरामा घरमा आगलागी हुँदा ५३ वर्षीया महिलाको मृत्यु",
-      "text": "कास्की । पोखरा महानगरपालिका–२६ घैँटेखोरमा घरमा आगलागी हुँदा एक महिलाको मृत्यु भएको छ । स्थानीय खौमाया गुरुङको तीनतले घरको पहिलो तलामा रहेको कोठामा मंगलबार साँझ करिब ७ बजे आगलागी भएको थियो । आगलागीमा ५३ वर्षीया डोलकुमारी गुरुङको",
-      "source_url": "https://www.ratopati.com/story/612236/53-year-old-woman-dies-in-house-fire-in-pokhara",
-      "published_at": "2026-12-16T15:57:23+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
+      "title": "बङ्गलादेशमा हसिनाका समर्थक र प्रहरीबिच झडप हुँदा ४ जनाको मृत्यु",
+      "text": "ढाका । बङ्गलादेशमा अपदस्थ प्रधानमन्त्री शेख हसिनाको अवामी लिग पार्टीका समर्थक र सुरक्षाकर्मीबीच शनिबार झडप हुँदा कम्तीमा चार जनाको मृत्यु भएको छ । घटनामा दर्जनौँ व्यक्ति घाइते भएका छन् । बङ्गलादेशका स्वास्थ्य अधिकारीहरूले घटनामा चार जनाको मृत्यु",
+      "source_url": "https://www.ratopati.com/story/612881/4-killed-in-clashes-between-hasina-supporters-and-police-in-bangladesh",
+      "published_at": "2026-12-19T15:47:23+00:00",
+      "collected_at": "2026-12-19T17:40:07+00:00",
       "language": "ne",
       "sentiment": "negative",
       "topics": [
+        "health"
+      ],
+      "geography": {
+        "provinces": [],
+        "districts": []
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Khabarhub (EN)",
+      "title": "Today’s News in a Nutshell",
+      "text": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Nepal, Syria seek UN probe into strike on Nepali peacekeepers Nepal and Syria have jointly called for an independent investigation under the leadership of the United Nations (UN) into an Israeli attack on a […]",
+      "source_url": "https://english.khabarhub.com/2026/19/580014/",
+      "published_at": "2026-12-19T15:45:55+00:00",
+      "collected_at": "2026-12-19T17:40:08+00:00",
+      "language": "en",
+      "sentiment": "positive",
+      "topics": [],
+      "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Kathmandu"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Khabarhub (EN)",
+      "title": "Nepal urges Syria to cooperate in UN-led investigation",
+      "text": "KATHMANDU: Foreign Minister Shisir Khanal has urged the Syrian government to extend necessary cooperation to the independent and impartial investigation being conducted under the leadership of the United Nations (UN) into the attack on Nepali peacekeepers serving in Syria. According to the Ministry of Foreign Affairs, Foreign Minister Khanal arrived in the Syrian capital, Damascus, […]",
+      "source_url": "https://english.khabarhub.com/2026/19/580044/",
+      "published_at": "2026-12-19T15:32:11+00:00",
+      "collected_at": "2026-12-19T15:40:09+00:00",
+      "language": "en",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Kathmandu"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Khabarhub (EN)",
+      "title": "Minister Mehta inspects GP Koirala Hospital",
+      "text": "TANAHUN: Minister for Health and Food Safety Nisha Mehta inspected the GP Koirala Respiratory Treatment Centre in Tanahun district on Saturday. The health facility, established in the name of former Prime Minister Girija Prasad Koirala, is located at Belchautara in Shuklagandaki Municipality-5, Tanahun. During the inspection, Minister Mehta held discussions with members of the hospital’s […]",
+      "source_url": "https://english.khabarhub.com/2026/19/580041/",
+      "published_at": "2026-12-19T15:24:01+00:00",
+      "collected_at": "2026-12-19T15:40:09+00:00",
+      "language": "en",
+      "sentiment": "neutral",
+      "topics": [
+        "health"
+      ],
+      "geography": {
+        "provinces": [
+          "Gandaki"
+        ],
+        "districts": [
+          "Tanahun"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "बालाजु–फुटुङ प्रसारण लाइन स्तरोन्नतिको क्रममा तार चुँडियो, घरका सिसा फुटे",
+      "text": "काठमाडौँ । नेपाल विद्युत् प्राधिकरणको बालाजु सबस्टेसन अन्तर्गत बालाजु–फुटुङ १३२ केभी प्रसारण लाइनको क्षमता स्तरोन्नतिका क्रममा आज तार चुँडिएको छ। कामदारहरूले तार तान्दै गर्दा तार चुँडिएर खसेको थियो। त्यसले प्रसारण लाइनमुनिका केही घरका झ्यालका सिसा",
+      "source_url": "https://www.ratopati.com/story/612880/wires-snapped-windows-of-houses-shattered-during-balaju-futung-transmission-line-upgrade",
+      "published_at": "2026-12-19T15:23:42+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [],
+        "districts": []
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Setopati",
+      "title": "बालाजु–फुटुङ प्रसारण लाइनको तार चुँडियो, उपत्यकामा ६८ मेगावाट लोड कटौती",
+      "text": "",
+      "source_url": "https://www.setopati.com/kinmel/medical/405216",
+      "published_at": "2026-12-19T15:01:43+00:00",
+      "collected_at": "2026-12-19T15:40:09+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [],
+        "districts": []
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Setopati",
+      "title": "अन्तर्राष्ट्रिय पदक विजेता कमल, गुना र रुद्र सम्मानित",
+      "text": "नेपाल उमा कुङफु संघ र द एलाइट को–एड स्कुलले अन्तर्राष्ट्रिय पदक विजेता कमल मगर र गुना गुरुङलाई शनिबार एक कार्यक्रमबीच सम्मान गरेको छ ।",
+      "source_url": "https://www.setopati.com/sports/sports-activity/405214",
+      "published_at": "2026-12-19T14:53:00+00:00",
+      "collected_at": "2026-12-19T15:40:09+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [],
+        "districts": []
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "एकै वर्षमा थपिए ५ हजार डाक्टर, सरकारी अस्पतालमा उस्तै खडेरी",
+      "text": "काठमाडौँ । पछिल्लो एक वर्षमा नेपालमा चिकित्सक दर्ता हुने दर ३५.१ प्रतिशतले बढेको छ । आर्थिक वर्ष २०२४/२५ मा ३ हजार ७१० जना चिकित्सक तथा विशेषज्ञ दर्ता भएकोमा २०२५/२६ मा यो सङ्ख्या उकालो लागेर ५ हजार",
+      "source_url": "https://www.ratopati.com/story/612863/5000-doctors-added-in-one-year-same-drought-in-government-hospitals",
+      "published_at": "2026-12-19T14:45:00+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [
+        "health"
+      ],
+      "geography": {
+        "provinces": [],
+        "districts": []
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "लेखापढी व्यवसायीलाई विस्थापित गर्ने योजना बारलाई स्वीकार्य छैन : अध्यक्ष मिश्र",
+      "text": "काठमाडौं । नेपाल बार एसोसिएसनका अध्यक्ष प्रा.डा. विजयप्रसाद मिश्रले सुशासन कायम गर्ने नाममा लेखापढी व्यवसायीलाई विस्थापित गर्ने सरकारको योजना भए नेपाल बारलाई त्यो स्वीकार्य नहुने बताएका छन् । नेपाल लेखापढी व्यवसायी एसोसिएसनको तेस्रो वाग्मती प्रदेश भेलाको उद्घाटन",
+      "source_url": "https://www.ratopati.com/story/612879/the-plan-to-displace-accounting-professionals-is-unacceptable-to-the-bar-chairman-mishra",
+      "published_at": "2026-12-19T14:28:48+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "positive",
+      "topics": [],
+      "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Kathmandu"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "बुटवल मेलामा दर्शकको उल्लेख्य उपस्थिति, दोस्रो दिनमै २० हजारले काटे टिकट",
+      "text": "बुटवल । बुटवल मण्डपमा जारी पाँचौँ राष्ट्रिय औद्योगिक व्यापार मेलामा दर्शकको उपस्थिति उल्लेख्य रूपमा बढ्दै गएको छ । मेला सुरु भएको दोस्रो दिन शनिवार मात्रै करिब २० हजार दर्शकले टिकट काटेर मेला अवलोकन गरेका आयोजक उद्योग",
+      "source_url": "https://www.ratopati.com/story/612878/butwal-fair-attracts-significant-attendance-20000-tickets-purchased-on-the-second-day",
+      "published_at": "2026-12-19T14:25:50+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [],
+        "districts": []
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "बकैयामा अटो दुर्घटना हुँदा पाँच जना घाइते, एकको अवस्था गम्भीर",
+      "text": "मकवानपुर । मकवानपुरको बकैया गाउँपालिका–३ चिसापानीमा अटो दुर्घटना हुँदा पाँच जना घाइते भएका छन् । घाइतेमध्ये एक जनाको अवस्था गम्भीर र चार जनाको अवस्था मध्यम रहेको छ । शनिवार साँझ करिब ५ः५३ बजे मदन भण्डारी लोकमार्गअन्तर्गत फापरबारीबाट",
+      "source_url": "https://www.ratopati.com/story/612877/five-injured-in-auto-accident-in-bakaiya-one-in-critical-condition",
+      "published_at": "2026-12-19T14:21:55+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [
         "election"
       ],
+      "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Makwanpur"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "पोखरा विमानस्थलमा चीनबाट नियमित उडानका लागि राजदूत माओमिङसँग आग्रह",
+      "text": "कास्की । नेपालका लागि चिनियाँ राजदूत झाङ माओमिङ र पोखराका पर्यटन व्यवसायीबीच दुई देशको पर्यटन प्रवर्द्धन, हवाई सम्पर्क विस्तार र सांस्कृतिक आदानप्रदानलगायत विषयमा पोखरामा छलफल भएको छ । छलफलका क्रममा व्यवसायीहरूले चीनका प्रमुख सहरबाट पोखरा अन्तरराष्ट्रिय विमानस्थलमा",
+      "source_url": "https://www.ratopati.com/story/612876/request-to-ambassador-maoming-for-regular-flights-from-china-to-pokhara-airport",
+      "published_at": "2026-12-19T14:16:16+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
       "geography": {
         "provinces": [
           "Gandaki"
@@ -1106,46 +1451,12 @@
     },
     {
       "platform": "news_rss",
-      "source_name": "Google News: Nepal election",
-      "title": "EC Reviews Readiness For Uttarakhand Polls, Orders Vigil On Nepal Border - Deccan Chronicle",
-      "text": "EC Reviews Readiness For Uttarakhand Polls, Orders Vigil On Nepal Border Deccan Chronicle",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVllXblBPSE5STUVIaE9LeWlURUpFckRDdmdvcm5wN2VEczFoaVZ6MEt5RTVnczdnSXp2ZjMwRnNqXzVPQ3BtOGt0cGY5QjJBaWsxWktRaUVjMDJpYVBQRGpSSDZXblRvb3Zfb1pTbnQ1RkRfdE10cFJteFladEEtbXpVa29xMURKRWtaYTI4Wkk5bnhJNHUzWDVzNmZVbWZYTnI0cjFaWVo5UHFBbFVLUllVdFlfSHA5RXNhSFlWLUJKLWxtZHfSAcsBQVVfeXFMTVpJc29IXzZ2V3lxUmRHZnVxZnE4Mk5od0F6VWlFb2w4dXpVblp6ODJ4Q1pGN0o3cXlUNVlLVllvVmZDeVJTOV9IazMzeU9XeDllbFc0T1NSMlFxNThxa2hWTFI2eC1hd1h2NjlyUElWT0pzOVZldEFCQk1IMU1MVFdBeElWdjBsVk03d2M1X0t6RWNVYkVOZW00Ml8tanZkMnlkdkRuYWUyVXNPOTIwbURmMzd3cGdtOFhoZmQtUkRGTERFME5VdlIxb0E?oc=5",
-      "published_at": "2026-12-16T15:57:12+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "en",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
       "source_name": "Ratopati",
-      "title": "भोटेकोशी बाढीपीडित परिवारलाई थप एक लाख राहत दिने सरकारको निर्णय",
-      "text": "काठमाडौँ । सरकारले भोटेकोशी बाढीबाट प्रभावित परिवारलाई प्रतिपरिवार थप एक लाख रुपैयाँका दरले नगद राहत उपलब्ध गराउने निर्णय गरेको छ । मंगलबार बसेको मन्त्रिपरिषद् बैठकले बाढीपीडित परिवारलाई थप एक लाख रुपैयाँ राहत उपलब्ध गराउने निर्णय गरेको",
-      "source_url": "https://www.ratopati.com/story/612235/government-decides-to-provide-additional-relief-of-rs-100000-to-bhotekoshi-flood-affected-families",
-      "published_at": "2026-12-16T15:54:39+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
-      "sentiment": "positive",
-      "topics": [],
-      "geography": {
-        "provinces": [
-          "Koshi"
-        ],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "बाल यौन शोषणका सामग्री रोक्न मेटा, एप्पल र गुगल असफल : एक प्रतिवेदन",
-      "text": "काठमाडौँ । मेटा, एप्पल र गुगललगायत विश्वका ठुला प्रविधि कम्पनीहरूले आफ्ना डिजिटल प्लेटफर्ममा बाल यौन शोषण तथा दुर्व्यवहारसम्बन्धी सामग्री फैलिन नदिन प्रभावकारी कदम चाल्न नसकेको अस्ट्रेलियाको ई–सेफ्टी कमिस्नरको प्रतिवेदनले देखाएको छ । बुधबार सार्वजनिक पारदर्शिता प्रतिवेदनअनुसार",
-      "source_url": "https://www.ratopati.com/story/612234/meta-apple-and-google-fail-to-stop-child-sexual-abuse-content-report",
-      "published_at": "2026-12-16T15:52:42+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
+      "title": "रवि लामिछानेको मुद्दा फिर्ता विवाद : सर्वोच्चको सुनुवाइमा निरन्तर ‘ब्रेक’",
+      "text": "काठमाडौँ । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति एवं पूर्वगृहमन्त्री रवि लामिछाने जोडिएका सहकारी ठगीसम्बन्धी मुद्दाहरूबाट ‘संगठित अपराध’ र ‘सम्पत्ति शुद्धीकरण’ का कसुर फिर्ता लिने (अभियोगपत्र संशोधन गर्ने) महान्यायाधिवक्ता कार्यालयको विवादास्पद निर्णयविरुद्ध सर्वोच्च अदालतमा परेको",
+      "source_url": "https://www.ratopati.com/story/612833/ravi-lamichhanes-case-withdrawal-controversy-continuous-breaks-in-supreme-court-hearing",
+      "published_at": "2026-12-19T14:15:00+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
       "language": "ne",
       "sentiment": "neutral",
       "topics": [],
@@ -1156,292 +1467,36 @@
     },
     {
       "platform": "news_rss",
-      "source_name": "Khabarhub (EN)",
-      "title": "Today’s News in a Nutshell",
-      "text": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Nepali Congress Joint General Secretary Ramhari Khatiwada arrested on fraud charges Nepali Congress (NC) Joint General Secretary Ramhari Khatiwada has been arrested on charges of fraud and criminal breach of trust. The District Police […]",
-      "source_url": "https://english.khabarhub.com/2026/16/579599/",
-      "published_at": "2026-12-16T15:45:57+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "en",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [
-          "Bagmati"
-        ],
-        "districts": [
-          "Kathmandu"
-        ]
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Khabarhub (EN)",
-      "title": "SC issues show-cause order to government",
-      "text": "KATHMANDU: The Supreme Court (SC) has issued a show-cause order to the government in response to a writ petition challenging the seizure of mobile phones from civil servants. A single bench of Justice Tek Prasad Dhungana issued the order, directing the government to submit a written response within 15 days. The court also summoned both […]",
-      "source_url": "https://english.khabarhub.com/2026/16/579641/",
-      "published_at": "2026-12-16T15:33:35+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "en",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [
-          "Bagmati"
-        ],
-        "districts": [
-          "Kathmandu"
-        ]
-      }
-    },
-    {
-      "platform": "bluesky",
-      "source_name": "Bluesky public search",
-      "title": null,
-      "text": "27 foreign delegates study election processes during visit to Delhi CEO's office #DelhiCEOs #socialnewsxyz",
-      "source_url": "https://bsky.app/profile/socialnews.xyz/post/3n4sbygzxwn2r",
-      "published_at": "2026-12-16T15:32:49+00:00",
-      "collected_at": "2026-12-16T16:39:48+00:00",
-      "language": "en",
-      "sentiment": "neutral",
-      "topics": [
-        "election"
-      ],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
       "source_name": "Ratopati",
-      "title": "ठुला ठेक्का मिलाइदिन्छु भनेर रामहरिले ३ करोड रुपैयाँ लिएको आरोप",
-      "text": "काठमाडौँ । नेपाली कांग्रेसका सहमहामन्त्री रामहरि खतिवडाले ठूला ठेक्का मिलाइदिने भन्दै ३ करोड रुपैयाँ ठगी गरेको आरोप लागेको छ । बुधबार पक्राउ परेका खतिवडाले काठमाडौँ महानगरपालिका–३२, कोटेश्वरस्थित ‘बिजी कन्स्ट्रक्सन’का सञ्चालक विनोद गौतमसँग उक्त रकम लिएको",
-      "source_url": "https://www.ratopati.com/story/612233/ramhari-had-taken-30-million-rupees-on-the-pretext-of-securing-a-big-contract",
-      "published_at": "2026-12-16T15:30:11+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
+      "title": "बर्दिबास नगरपालिका बालविवाहमुक्त नगर घोषणा",
+      "text": "महोत्तरी । महोत्तरीको बर्दिबास नगरपालिका बालविवाहमुक्त नगर घोषणा भएको छ । बर्दिबास नगर कार्यपालिकाको कार्यालय परिसरमा आयोजित विशेष समारोहबीच मधेस प्रदेशसभा सदस्य शारदादेवी थापा र नगरप्रमुख प्रह्लादकुमार क्षत्रीले नगरलाई बालविवाहमुक्त क्षेत्र घोषणा गरेका हुन् । यो घोषणासँगै",
+      "source_url": "https://www.ratopati.com/story/612875/bardibas-municipality-declared-child-marriage-free",
+      "published_at": "2026-12-19T14:14:12+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
       "language": "ne",
       "sentiment": "neutral",
       "topics": [
         "election"
       ],
       "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "पशु रोग नियन्त्रणका लागि एकीकृत कानुन ल्याइएको छ : कृषिमन्त्री चौधरी",
-      "text": "काठमाडौँ । कृषि, वन तथा पर्यावरणमन्त्री गिता चौधरीले सबै प्रकारका सङ्क्रामक पशु रोग नियन्त्रण गर्ने गरी एकीकृत कानुन निर्माण गर्न सङ्क्रामक पशु रोग नियन्त्रणसम्बन्धी विधेयक ल्याइएको बताएकी छन् । प्रतिनिधिसभाअन्तर्गतको कृषि तथा प्राकृतिक स्रोत समितिको बैठकमा",
-      "source_url": "https://www.ratopati.com/story/612231/integrated-law-has-been-brought-to-control-animal-diseases-agriculture-minister-chaudhary",
-      "published_at": "2026-12-16T15:19:05+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [
-        "agriculture"
-      ],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "एनसेल फाउन्डेसनद्वारा भोटेकोशी बाढी प्रभावित क्याम्पसको पठनपाठन पुनःसञ्चालनका लागि शैक्षिक पूर्वाधार सहयोग",
-      "text": "काठमाडौँ । एनसेल फाउन्डेसनले नुवाकोटको विदुरस्थित त्रिभुवन त्रिशूली बहुमुखी कजेलको पठनपाठन पुनःसञ्चालनका लागि शैक्षिक पूर्वाधार सहयोग प्रदान गर्ने भएको छ। गत भदौमा भोटेकोशी नदीमा आएको बाढीले ठुलो क्षति पुर्‍याएको कलेजलाई सहयोग गर्न एनसेल फाउन्डेसनले विदुर नगरपालिकासँग",
-      "source_url": "https://www.ratopati.com/story/612230/ncell-foundation-provides-educational-infrastructure-support-to-resume-classes-at-bhotekoshi-flood-affected-campus",
-      "published_at": "2026-12-16T15:11:33+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [
-        "education",
-        "election"
-      ],
-      "geography": {
         "provinces": [
-          "Koshi",
-          "Bagmati"
+          "Madhesh"
         ],
         "districts": [
-          "Nuwakot"
+          "Mahottari"
         ]
       }
     },
     {
       "platform": "news_rss",
       "source_name": "Ratopati",
-      "title": "एनसेलका ग्राहकलाई इटहरीमा हुने आतिफ अस्लमको कन्सर्टको टिकटमा १ हजार रुपैयाँ छुट",
-      "text": "काठमाडौँ। एनसेलका ग्राहकले चर्चित पाकिस्तानी गायक आतिफ अस्लमको इटहरीमा हुन लागेको कन्सर्टको टिकट खरिदमा विशेष छुट पाउने भएका छन्। ग्राहकलाई विशेष सुविधा र मनोरञ्जनको अनुभव प्रदान गर्ने उद्देश्यले एनसेलले यो अफर ल्याएको हो। यस अफरअन्तर्गत एनसेलका योग्य",
-      "source_url": "https://www.ratopati.com/story/612229/ncell-customers-get-rs-1000-discount-on-tickets-for-atif-aslams-concert-in-itahari",
-      "published_at": "2026-12-16T15:08:39+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
+      "title": "मलद्वारमा लुकाएको २१.४१ ग्राम ब्राउन सुगरसहित दुई युवा पक्राउ",
+      "text": "सुनसरी । सुनसरीको इनरुवा नगरपालिका–४ बसपार्कबाट मलद्वारमा लुकाएर ल्याएको २१.४१ ग्राम ब्राउन सुगरसहित दुई जना पक्राउ परेका छन् । अस्थायी प्रहरी पोस्ट बसपार्क इनरुवा र जिल्ला प्रहरी कार्यालय सुनसरीबाट संयुक्त रूपमा खटिएको प्रहरी टोलीले शङ्का लागि जाँच",
+      "source_url": "https://www.ratopati.com/story/612874/two-youths-arrested-with-2141-grams-of-brown-sugar-hidden-in-their-anus",
+      "published_at": "2026-12-19T14:12:29+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
       "language": "ne",
       "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "youtube",
-      "source_name": "YouTube comments",
-      "title": "मतदान नसकिँदै पराजित हुने त्रासमा देखिए लिङ्देन: ज्ञानेन्द्र शाही उत्साहित",
-      "text": "Mr. C.A 😂😂",
-      "source_url": "https://www.youtube.com/watch?v=npUApYAing0&lc=UgzpBBIDlxaKgWSMjrp4AaABAg",
-      "published_at": "2026-12-16T15:05:20+00:00",
-      "collected_at": "2026-12-16T15:51:12+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [
-        "election"
-      ],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "काभ्रेबाट पक्राउ परेका चिनियाँ र जापानी नागरिकलाई डिपोर्ट गर्ने निर्णय",
-      "text": "काठमाडौँ। काभ्रेपलाञ्चोकमा रिसोर्टमा बसेर शङ्कास्पद गतिविधि गरेको आरोपमा पक्राउ परेका चिनियाँ र जापानी नागरिकलाई निष्कासन डिपोर्ट’ गर्ने निर्णय गरिएको छ। अध्यागमन विभागले ३५ जना जापानी र ४१ जना चिनियाँलाई डिपोर्ट गर्ने निर्णय गरेको हो। अध्यागमन कानुन",
-      "source_url": "https://www.ratopati.com/story/612228/decision-to-deport-chinese-and-japanese-citizens-arrested-from-kavre",
-      "published_at": "2026-12-16T15:05:04+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [
-          "Bagmati"
-        ],
-        "districts": [
-          "Kavrepalanchok"
-        ]
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "प्रदेश सरकार सेतो हात्ती होइन, देखिने गरी काम भइरहेको छ : मुख्यमन्त्री थापा",
-      "text": "नुवाकोट । बागमती प्रदेशका मुख्यमन्त्री किरण थापा मगरले प्रदेश सरकारलाई काम नगर्ने र राज्यको स्रोत खर्च गर्ने ‘सेतो हात्ती’का रूपमा चित्रण गर्ने गरिएकोप्रति असन्तुष्टि व्यक्त गरेका छन् । प्रदेश सरकार जनताले प्रत्यक्ष अनुभूति गर्न सक्ने",
-      "source_url": "https://www.ratopati.com/story/612227/provincial-government-is-not-a-white-elephant-work-is-being-done-in-a-visible-manner-chief-minister-thapa",
-      "published_at": "2026-12-16T15:03:51+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [
-          "Bagmati"
-        ],
-        "districts": [
-          "Nuwakot"
-        ]
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "‘अबको एक वर्षपछि देश नै परिवर्तन हुन सक्दैन भन्ने थाहा नहोस्’",
-      "text": "काठमाडौँ। कलाकार दीपकराज गिरीले राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेप्रति लक्षित गर्दै सामाजिक सञ्जालमा टिप्पणी गरेका छन् । बुधबार रास्वपाको गण्डकी प्रदेशस्तरीय प्रशिक्षण कार्यक्रममा लामिछानेले एक व्यक्तिले चमत्कार गर्न नसक्ने भनाइ राखेका थिए ।",
-      "source_url": "https://www.ratopati.com/story/612226/dont-let-it-be-known-that-the-country-itself-cannot-change-in-a-year",
-      "published_at": "2026-12-16T15:00:33+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [
-          "Gandaki"
-        ],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "काठमाडौँको विद्युत् माग ऐतिहासिक उच्च बिन्दुमा : आज साँझ ६९३ मेगावाट पुग्यो",
-      "text": "काठमाडौँ । चिसो बढेसँगै काठमाडौँमा विद्युत्‌काे माग ह्वात्तै बढेको छ । आज साँझ ६:१५ बजे काठमाडौँको विद्युत् माग अहिलेसम्मकै उच्च अर्थात् ६९३ मेगावाट पुगेको नेपाल विद्युत् प्राधिकरणले जनाएको छ । प्राधिकरणकाे भार प्रेषण केन्द्रकाअनुसार माग व्यवस्थापनका लागि विद्युत्‌कर्मीहरू",
-      "source_url": "https://www.ratopati.com/story/612225/kathmandus-electricity-demand-hits-historic-high-693-mw-this-evening",
-      "published_at": "2026-12-16T14:45:23+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "बेरुजु देखिनेबित्तिकै भ्रष्टाचारको आरोप लाग्छ, काम गर्नै डरमर्दो भयो : स्थानीय तहका जनप्रतिनिधि",
-      "text": "हेटौँडा । स्थानीय तहका जनप्रतिनिधि र कर्मचारीले महालेखा परीक्षकको अव्यावहारिक तथा प्रक्रियामुखी लेखापरीक्षण प्रणालीप्रति असन्तुष्टि व्यक्त गरेका छन् । महालेखा परीक्षकको अव्यावहारिक नीति र प्रक्रियाका कारण स्थानीय सरकारलाई ‘भ्रष्टाचारको अखडा’ का रूपमा चित्रित गर्ने गरिएको",
-      "source_url": "https://www.ratopati.com/story/612223/accusations-of-corruption-arise-as-soon-as-a-red-flag-is-seen-making-it-scary-to-work-local-level-public-representative",
-      "published_at": "2026-12-16T14:43:23+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "negative",
-      "topics": [
-        "corruption"
-      ],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Setopati",
-      "title": "निजामती कर्मचारीको मोबाइल कब्जा प्रकरण सर्वोच्च प्रवेश, सरकारलाई छलफलमा बोलाउन आदेश",
-      "text": "सरकारको उक्त कदमविरूद्ध अधिवक्ता बाबुराम अर्यालले दायर गरेको रिटमा सर्वोच्च अदालतले अन्तरिम आदेश जारी गर्ने वा नगर्ने विषयमा छलफल गर्न दुवै पक्षलाई बोलाएको छ।",
-      "source_url": "https://www.setopati.com/social/404984",
-      "published_at": "2026-12-16T14:43:00+00:00",
-      "collected_at": "2026-12-16T17:40:10+00:00",
-      "language": "ne",
-      "sentiment": "neutral",
-      "topics": [],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Ratopati",
-      "title": "विनोद गौतमले दिएका थिए रामहरिविरुद्ध जाहेरी",
-      "text": "काठमाडौँ। नेपाली कांग्रेसका सहमहामन्त्री रामहरि खतिवडा बुधबार पक्राउ परेका छन्। प्रहरीले उनलाई काठमाडौँ महानगरपालिका–२९ स्थित घट्टेकुलोमा रहेको उनको निवासबाट बुधबार पक्राउ गरेको हो । खतिवडा विरुद्ध ठगी तथा आपराधिक विश्वासघात सम्बन्धी कसुरमा जाहेरी दर्ता भएर अदालतबाट",
-      "source_url": "https://www.ratopati.com/story/612224/binod-gautam-had-filed-a-complaint-against-ramhari",
-      "published_at": "2026-12-16T14:41:17+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "positive",
-      "topics": [
-        "election"
-      ],
-      "geography": {
-        "provinces": [],
-        "districts": []
-      }
-    },
-    {
-      "platform": "news_rss",
-      "source_name": "Setopati",
-      "title": "पुनर्गठन पक्षधरलाई ऊर्जा दिएको एमाले कोशी संसदीय दलको चुनाव",
-      "text": "एमालेमा ओलीविरोधी खेमामा उभिँदै आएका उपमहासचिव भट्टराई कोशीको घटनालाई सानो घटनाले दिएको ठूलो संकेतका रूपमा बुझ्नुपर्ने बताउँछन्।",
-      "source_url": "https://www.setopati.com/politics/405002",
-      "published_at": "2026-12-16T14:31:11+00:00",
-      "collected_at": "2026-12-16T15:40:09+00:00",
-      "language": "ne",
-      "sentiment": "negative",
       "topics": [
         "election"
       ],
@@ -1449,7 +1504,98 @@
         "provinces": [
           "Koshi"
         ],
-        "districts": []
+        "districts": [
+          "Sunsari"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "व्यवसायीलाई अर्थतन्त्र निर्माणका साझेदारका रूपमा हेर्नुपर्छ : मन्त्री गौतम",
+      "text": "चितवन । कानुन, न्याय तथा संसदीय मामिलामन्त्री सोविता गौतमले व्यवसायीलाई अर्थतन्त्र निर्माणका साझेदारका रूपमा हेर्नुपर्ने बताएकी छन् । चितवन उद्योग वाणिज्य सङ्घको ६०औँ वार्षिक साधारणसभालाई सम्बोधन गर्दै उनले व्यवसाय सञ्चालन गर्दा हुने असफलता र बदनियतपूर्वक गरिने",
+      "source_url": "https://www.ratopati.com/story/612873/entrepreneurs-should-be-seen-as-partners-in-building-the-economy-minister-gautam",
+      "published_at": "2026-12-19T14:10:10+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [],
+      "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Chitwan"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "बिर्तामोडको गरिमा मल्टिप्रपोज हार्डवेयरमा आगलागी, १५ करोडभन्दा बढीको क्षति",
+      "text": "झापा । झापाको बिर्तामोड नगरपालिका–२ चारपानेस्थित गरिमा मल्टिप्रपोज हार्डवेयर पसलमा भएको आगलागीबाट १५ करोड रुपैयाँभन्दा बढीको क्षति भएको छ । प्रहरीका अनुसार आगलागीबाट स्टकमा रहेको करिब १२ करोड रुपैयाँ बराबरको हार्डवेयर सामग्री र भवनमा करिब तीन",
+      "source_url": "https://www.ratopati.com/story/612872/fire-breaks-out-at-garima-multipurpose-hardware-in-birtamod-damages-over-rs-150-million",
+      "published_at": "2026-12-19T14:08:01+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [
+        "election"
+      ],
+      "geography": {
+        "provinces": [
+          "Koshi"
+        ],
+        "districts": [
+          "Jhapa"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "बीपी राजमार्गको २९ किमी सडक पुनर्निर्माणमा ४५ प्रतिशत प्रगति",
+      "text": "काभ्रे । दुई वर्षअघिको बाढीपहिरोले क्षतिग्रस्त बीपी राजमार्गअन्तर्गत काभ्रेपलाञ्चोक र सिन्धुली क्षेत्रको सडक पुनर्निर्माण कार्यले तीव्रता पाएको छ । पाँच खण्डमा पुनर्निर्माण भइरहेको २९ किलोमिटर सडकको अहिले सरदर ४५ प्रतिशत भौतिक प्रगति भएको डिभिजन सडक कार्यालय भक्तपुरले",
+      "source_url": "https://www.ratopati.com/story/612871/45-percent-progress-in-reconstruction-of-29-km-of-bp-highway",
+      "published_at": "2026-12-19T14:04:33+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "positive",
+      "topics": [
+        "roads"
+      ],
+      "geography": {
+        "provinces": [
+          "Bagmati"
+        ],
+        "districts": [
+          "Bhaktapur",
+          "Kavrepalanchok",
+          "Sindhuli"
+        ]
+      }
+    },
+    {
+      "platform": "news_rss",
+      "source_name": "Ratopati",
+      "title": "ठेक्का तोड्ने सूचनापछि तीन वर्षदेखि बेपत्ता ठेकेदार सम्पर्कमा",
+      "text": "मोरङ । लामो समयदेखि ठेकेदार सम्पर्कविहीन हुँदा अलपत्र बनेको विराटनगर महानगरपालिकाभित्रको जोगवनी सीमादेखि जामुनगाछी जोड्ने सडकको निर्माण अघि बढ्ने भएको छ । विराटनगर–५, ६, ११ र १२ हुँदै दक्षिणतर्फ सीमासम्म जोड्ने नौ किलोमिटर सडकको ठेक्का तोड्ने प्रक्रिया",
+      "source_url": "https://www.ratopati.com/story/612870/contractor-missing-for-three-years-in-contact-after-notice-to-terminate-contract",
+      "published_at": "2026-12-19T14:00:37+00:00",
+      "collected_at": "2026-12-19T15:40:08+00:00",
+      "language": "ne",
+      "sentiment": "neutral",
+      "topics": [
+        "roads",
+        "election"
+      ],
+      "geography": {
+        "provinces": [
+          "Koshi"
+        ],
+        "districts": [
+          "Morang"
+        ]
       }
     }
   ]
