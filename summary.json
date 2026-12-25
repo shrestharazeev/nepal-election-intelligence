@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:59:38+00:00",
+  "generated_at": "2026-12-25T15:03:21+00:00",
   "disclaimer": "Social media and news sentiment is NOT voter intention. People posting online are not a representative sample of Nepal's voters. NEI tracks public conversation from permitted sources only and must never be used alone to predict election results.",
   "platforms": [
     {
@@ -69,14 +69,14 @@
         "YOUTUBE_API_KEY"
       ],
       "status": "ok",
-      "last_run_at": "2026-12-25T13:59:37+00:00",
-      "last_fetched": 45,
+      "last_run_at": "2026-12-25T15:03:18+00:00",
+      "last_fetched": 46,
       "last_inserted": 0,
       "last_error": null,
       "detail": {
         "quota_units_used_estimate": 220,
         "via": "custom.youtube connector",
-        "comments_fetched": 2,
+        "comments_fetched": 3,
         "comments_skipped_disabled": [],
         "peoples_voice_query": "नेपालका किसान समस्या",
         "peoples_voice_issue": "agriculture",
@@ -84,7 +84,7 @@
         "peoples_voice_comments_fetched": 8
       },
       "total_items": 291,
-      "next_due": "2026-12-25T14:59:37+00:00"
+      "next_due": "2026-12-25T16:03:18+00:00"
     },
     {
       "id": "facebook",
@@ -190,7 +190,7 @@
         "TIKTOK_RESEARCH_TOKEN"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-25T08:39:44+00:00",
+      "last_run_at": "2026-12-25T14:39:44+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -202,7 +202,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-25T14:39:44+00:00"
+      "next_due": "2026-12-25T20:39:44+00:00"
     },
     {
       "id": "telegram",
@@ -216,7 +216,7 @@
         "TELEGRAM_API_ID+TELEGRAM_API_HASH+TELEGRAM_CHANNELS or TELEGRAM_BOT_TOKEN"
       ],
       "status": "not_configured",
-      "last_run_at": "2026-12-25T08:39:44+00:00",
+      "last_run_at": "2026-12-25T14:39:44+00:00",
       "last_fetched": 0,
       "last_inserted": 0,
       "last_error": null,
@@ -228,7 +228,7 @@
         "note": "No credentials configured; nothing collected, nothing invented."
       },
       "total_items": 0,
-      "next_due": "2026-12-25T14:39:44+00:00"
+      "next_due": "2026-12-25T20:39:44+00:00"
     },
     {
       "id": "reddit",
@@ -292,7 +292,7 @@
       "env_required": [],
       "missing_env": [],
       "status": "ok",
-      "last_run_at": "2026-12-25T12:39:50+00:00",
+      "last_run_at": "2026-12-25T14:39:50+00:00",
       "last_fetched": 50,
       "last_inserted": 0,
       "last_error": null,
@@ -300,7 +300,7 @@
         "query_errors": {}
       },
       "total_items": 58,
-      "next_due": "2026-12-25T13:39:50+00:00"
+      "next_due": "2026-12-25T15:39:50+00:00"
     },
     {
       "id": "mastodon",
@@ -875,9 +875,9 @@
       "change_pct": -9.6
     },
     "7d": {
-      "items": 2742,
-      "prior_period_items": 1873,
-      "change_pct": 46.4
+      "items": 2741,
+      "prior_period_items": 1874,
+      "change_pct": 46.3
     },
     "30d": {
       "items": 4615,
@@ -990,9 +990,9 @@
   "data_quality": {
     "total_items": 4615,
     "spam_flagged": 2,
-    "duplicates_skipped_total": 29382,
-    "fetched_total": 33997,
-    "dedupe_rate_pct": 86.4,
+    "duplicates_skipped_total": 29478,
+    "fetched_total": 34093,
+    "dedupe_rate_pct": 86.5,
     "language_mix": {
       "en": 1304,
       "ne": 3309,
