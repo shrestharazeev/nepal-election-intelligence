@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:23:00+00:00",
+  "generated_at": "2026-12-28T15:39:53+00:00",
   "disclaimer": "Social media and news sentiment is NOT voter intention. People posting online are not a representative sample of Nepal's voters. NEI tracks public conversation from permitted sources only and must never be used alone to predict election results.",
   "platforms": [
     {
@@ -403,6 +403,28 @@
       },
       "total_items": 400,
       "next_due": "2026-12-28T21:22:58+00:00"
+    },
+    {
+      "id": "manual_intake",
+      "name": "Manual intake (supplied posts)",
+      "method": "User-supplied public posts via nepal-social-intake skill CSV importer",
+      "availability": "Manual; posts Rajiv supplies by screenshot/text",
+      "free_access": "Free (manual)",
+      "interval_hours": 6,
+      "env_required": [],
+      "missing_env": [],
+      "status": "ok",
+      "last_run_at": "2026-12-28T15:38:41+00:00",
+      "last_fetched": 0,
+      "last_inserted": 0,
+      "last_error": null,
+      "detail": {
+        "files": [],
+        "imports_dir": "/home/hatch/workspace/nepal-election-intelligence/data/imports/manual",
+        "note": "No intake CSVs yet. Share a post screenshot, extract with the nepal-social-intake skill, drop the CSV in data/imports/manual/, then re-run collect."
+      },
+      "total_items": 0,
+      "next_due": "2026-12-28T21:38:41+00:00"
     }
   ],
   "party_mentions": [
@@ -536,7 +558,7 @@
     }
   ],
   "peoples_voice": {
-    "note": "People layer = public posts/comments (YouTube comments, Bluesky, Mastodon, Reddit, Telegram public channels). News layer = RSS/GDELT. They are shown separately and never mixed: news decides topics, people express needs. Wada is shown only when explicitly stated in the text with a district. Aggregate only, no author profiling; conversation volume is not voter intention.",
+    "note": "People layer = public posts/comments (YouTube comments, Bluesky, Mastodon, Reddit, Telegram public channels, plus hand-picked posts supplied manually — not representative). News layer = RSS/GDELT. They are shown separately and never mixed: news decides topics, people express needs. Wada is shown only when explicitly stated in the text with a district. Aggregate only, no author profiling; conversation volume is not voter intention.",
     "layer_items": {
       "news": 5236,
       "people": 268,
