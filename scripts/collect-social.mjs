@@ -253,11 +253,24 @@ async function collectBluesky() {
   const queries = ["Nepal election", "Balendra Shah", "Rastriya Swatantra Party", "Nepali Congress", "CPN UML", "नेपाल निर्वाचन"];
   const collected = [];
   const errors = [];
+  // public.api.bsky.app 403s from some networks; api.bsky.app is the same
+  // public AppView and worked as fallback in the Python collector.
+  const hosts = ["api.bsky.app", "public.api.bsky.app"];
   for (const q of queries) {
     try {
-      const url = `https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=${encodeURIComponent(q)}&limit=15&sort=latest`;
-      const res = await fetchWithTimeout(url);
-      const data = await res.json();
+      let data = null;
+      let lastErr = null;
+      for (const host of hosts) {
+        try {
+          const url = `https://${host}/xrpc/app.bsky.feed.searchPosts?q=${encodeURIComponent(q)}&limit=15&sort=latest`;
+          const res = await fetchWithTimeout(url);
+          data = await res.json();
+          break;
+        } catch (err) {
+          lastErr = err;
+        }
+      }
+      if (!data) throw lastErr || new Error("Bluesky unreachable");
       for (const post of data.posts || []) {
         const text = post.record?.text || "";
         const handle = post.author?.handle || "did";
@@ -332,32 +345,57 @@ async function collectMastodon() {
 }
 
 async function collectSocialDiscoveryRss() {
+  // Google News RSS index only — titles/snippets/links, never the social
+  // pages themselves. 4 queries/platform (EN + Nepali + party/issue),
+  // 16 requests per 6h run, deduped by URL+text in main().
   const targets = [
-    { platform: "Facebook", site: "facebook.com" },
-    { platform: "Instagram", site: "instagram.com" },
-    { platform: "TikTok", site: "tiktok.com" },
-    { platform: "X", site: "x.com" }
+    { platform: "Facebook", site: "facebook.com", queries: [
+      "Nepal election OR Balendra OR RSP OR \"Nepali Congress\" OR UML",
+      "नेपाल निर्वाचन OR नेपाल राजनीति",
+      "बालेन OR रास्वपा OR कांग्रेस OR एमाले",
+      "Nepal government OR Nepal parliament OR खानेपानी OR बेरोजगारी"
+    ] },
+    { platform: "Instagram", site: "instagram.com", queries: [
+      "Nepal political OR Nepal election OR Balendra",
+      "नेपाल राजनीति OR नेपाल निर्वाचन",
+      "बालेन OR प्रचण्ड OR ओली OR देउवा",
+      "Nepal protest OR Nepal youth OR अस्पताल OR विद्यालय"
+    ] },
+    { platform: "TikTok", site: "tiktok.com", queries: [
+      "Nepal election OR Balendra OR RSP",
+      "नेपाल निर्वाचन OR बालेन",
+      "रास्वपा OR कांग्रेस OR एमाले OR माओवादी",
+      "Nepal jobs OR बेरोजगारी OR महँगी OR किसान"
+    ] },
+    { platform: "X", site: "x.com", queries: [
+      "Nepal election OR Balendra OR \"Nepali Congress\"",
+      "Nepal government OR Nepal parliament OR UML OR Oli",
+      "नेपाल निर्वाचन OR नेपाल सरकार",
+      "बालेन OR रास्वपा OR गगन थापा OR रवि लामिछाने"
+    ] }
   ];
   const collected = [];
   const errors = [];
   for (const t of targets) {
-    try {
-      const q = `site:${t.site} (Nepal election OR Balendra OR RSP OR "Nepali Congress" OR UML OR "KP Oli")`;
-      const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
-      const res = await fetchWithTimeout(url);
-      const xml = await res.text();
-      for (const entry of parseRssItems(xml).slice(0, 25)) {
-        collected.push({
-          platform: t.platform,
-          source_name: `Discovery: ${t.platform} (Google News RSS)`,
-          layer: "discovery",
-          url: entry.link,
-          published_at: entry.published_at,
-          text: entry.title
-        });
+    for (const terms of t.queries) {
+      try {
+        const q = `site:${t.site} (${terms})`;
+        const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-US&gl=US&ceid=US:en`;
+        const res = await fetchWithTimeout(url);
+        const xml = await res.text();
+        for (const entry of parseRssItems(xml).slice(0, 15)) {
+          collected.push({
+            platform: t.platform,
+            source_name: `Discovery: ${t.platform} (Google News RSS)`,
+            layer: "discovery",
+            url: entry.link,
+            published_at: entry.published_at,
+            text: entry.title
+          });
+        }
+      } catch (err) {
+        errors.push(`${t.platform} [${terms.slice(0, 24)}]: ${err.message}`);
       }
-    } catch (err) {
-      errors.push(`${t.platform}: ${err.message}`);
     }
   }
   return {
@@ -619,6 +657,14 @@ async function main() {
   const merged = [...map.values()]
     .sort((a, b) => new Date(b.published_at).getTime() - new Date(a.published_at).getTime())
     .slice(0, MAX_ITEMS);
+
+  // Failure preservation: a run where every live collector errored (or the
+  // existing feed failed to parse) must never shrink the published feed.
+  const liveOk = sources.some((s) => s.status === "ok" && s.fetched > 0);
+  if (existing.length && merged.length < existing.length && !liveOk) {
+    console.error(`Refusing to shrink feed ${existing.length} -> ${merged.length} on a failed run; keeping existing file.`);
+    process.exit(1);
+  }
 
   fs.mkdirSync(path.dirname(FEED_PATH), { recursive: true });
   fs.writeFileSync(FEED_PATH, JSON.stringify(buildSummary(merged, sources), null, 2) + "\n", "utf8");
