@@ -230,34 +230,6 @@
     </table></div>`;
   }
 
-  function renderPlatformDetail(p) {
-    if (p.last_error) {
-      return `<span style="color:#fda4af;font-weight:600">${esc(p.last_error)}</span>`;
-    }
-    const d = p.detail || {};
-    if (d.feeds && typeof d.feeds === "object") {
-      return Object.entries(d.feeds)
-        .map(([k, v]) => `${esc(k)}: <span class="${v.status === "ok" ? "" : "muted"}">${esc(v.status)}</span> (${num(v.items)})`)
-        .join("<br>");
-    }
-    if (p.id === "youtube") {
-      const parts = [];
-      if (d.comments_fetched != null) parts.push(`Comments fetched: ${num(d.comments_fetched)}`);
-      if (d.peoples_voice_issue) parts.push(`PV query issue: ${esc(d.peoples_voice_issue)}`);
-      if (d.quota_units_used_estimate != null) parts.push(`Est. quota: ${num(d.quota_units_used_estimate)}`);
-      return parts.join("<br>") || (p.env_required?.length ? `Needs: ${esc(p.env_required.join(", "))}` : "");
-    }
-    if (p.id === "manual_intake") {
-      return d.files?.length
-        ? `${d.files.length} intake CSV file(s) imported.`
-        : 'No intake CSVs imported yet. Export from <a href="2027.html#intake">2027 &amp; Intake</a>.';
-    }
-    if (p.missing_env && p.missing_env.length) {
-      return `<span class="muted">Needs: ${esc(p.missing_env.join(", "))}</span>`;
-    }
-    return d.note ? `<span class="muted">${esc(d.note)}</span>` : "—";
-  }
-
   function hydrate(data) {
     const dq = data.data_quality || {};
     const pv = data.peoples_voice || {};
@@ -366,63 +338,18 @@
         }).join("")}</div>`
       : '<p class="muted small">No sample public words available yet.</p>');
 
-    // 1. Platform Status + Filters
-    if (errPlatforms.length) {
-      setHtml("platform-errors", `<div class="callout warn">
-        <strong>Active collector warning:</strong> ${errPlatforms.map((p) => `${esc(p.name)} (${esc(p.last_error || "error")})`).join(" · ")}.
-        Historical items remain preserved; collection retries on schedule.
-      </div>`);
-    } else {
-      setHtml("platform-errors", "");
-    }
-
-    const platformChips = [
-      { key: "all", label: `All (${platforms.length})` },
-      { key: "ok", label: `OK / Live (${okPlatforms.length})` },
-      { key: "error", label: `Error (${errPlatforms.length})` },
-      { key: "not_configured", label: `Not configured (${ncPlatforms.length})` }
-    ];
-    let activePlatformFilter = "all";
-    const drawPlatforms = () => {
-      const list = activePlatformFilter === "all"
-        ? platforms
-        : platforms.filter((p) => activePlatformFilter === "not_configured"
-          ? (p.status === "not_configured" || p.status === "never_run")
-          : p.status === activePlatformFilter);
-      setHtml("platforms-tbody", list.map((p) => `<tr>
-        <td><strong>${esc(p.name)}</strong><br><span class="muted tiny">${esc(p.method)}</span></td>
-        <td class="small">${esc(p.availability)}<br><span class="muted tiny">${esc(p.free_access)}</span></td>
-        <td><span class="badge st-${esc(p.status)}">${esc(p.status)}</span></td>
-        <td class="small">${esc(p.interval_hours)}h</td>
-        <td class="num"><strong>${num(p.total_items)}</strong></td>
-        <td class="small">${esc(fmtUtc(p.last_run_at))}<br><span class="muted tiny">next: ${esc(fmtUtc(p.next_due))}</span></td>
-        <td class="small">${renderPlatformDetail(p)}</td>
-      </tr>`).join(""));
-    };
-    setHtml("platform-chips", platformChips.map((c) =>
-      `<button type="button" class="chip${c.key === "all" ? " active" : ""}" data-filter="${c.key}">${esc(c.label)}</button>`
-    ).join(""));
-    document.querySelectorAll("#platform-chips .chip").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activePlatformFilter = btn.dataset.filter;
-        document.querySelectorAll("#platform-chips .chip").forEach((b) => b.classList.toggle("active", b === btn));
-        drawPlatforms();
-      });
-    });
-    drawPlatforms();
-
-    // 2. Party & Candidate Mentions
+    // 1. Party & Candidate Mentions
     setHtml("party-bars", renderBars(data.party_mentions, { color: PARTY_COLORS, ranked: true, showPct: true }));
     setHtml("candidate-bars", renderBars(data.candidate_mentions, { color: "#38bdf8", ranked: true }));
 
-    // 3. Sentiment
+    // 2. Sentiment
     setHtml("sentiment-cards",
       renderSentimentBlock("All collected content", data.sentiment)
       + renderSentimentBlock("Nepali (Devanagari) only", data.sentiment_nepali)
       + renderSentimentBlock("Romanized Nepali only", data.sentiment_nepali_romanized)
     );
 
-    // 4. Trending Issues + Spike Alerts
+    // 3. Trending Issues + Spike Alerts
     setHtml("issue-bars", renderBars(data.trending_issues, {
       color: "#f59e0b", formatLabel: titleCase
     }));
@@ -442,7 +369,7 @@
         }).join("")}</div>`
       : '<p class="muted small">No 24h volume spikes flagged.</p>');
 
-    // 5. Geography (Interactive Tabs)
+    // 4. Geography (Interactive Tabs)
     const geo = data.geography || {};
     setHtml("geo-summary", `Explicit place-name mentions only; location is never inferred from author identity. Geo-matched <strong>${num(geo.geo_matched_items)}</strong> of <strong>${num(geo.total_items)}</strong> items (<strong>${pct(geo.geo_match_rate_pct)}</strong>).`);
     let geoTab = "provinces";
@@ -459,7 +386,7 @@
     });
     drawGeo();
 
-    // 6. Period Comparisons + Interactive Daily Chart
+    // 5. Period Comparisons + Interactive Daily Chart
     const pc = data.period_comparisons || {};
     setHtml("period-cards", ["24h", "7d", "30d"].map((k) => {
       const p = pc[k] || {};
@@ -480,7 +407,7 @@
       setHtml("daily-note", `<span class="muted tiny">Note: ${esc(last.date)} (${num(last.total)} items) includes the ${num(sd.total_items)}-item initial <code>social_discovery</code> Google News RSS collection.</span>`);
     }
 
-    // 7. Data Quality + Searchable Active Sources
+    // 6. Data Quality + Searchable Active Sources
     const lang = dq.language_mix || {};
     const langTotal = Object.values(lang).reduce((s, v) => s + Number(v || 0), 0) || 1;
     const langMeta = [
@@ -543,7 +470,7 @@
     });
     drawSources();
 
-    // 8. Latest Collected Items (Searchable & Filterable)
+    // 7. Latest Collected Items (Searchable & Filterable)
     const items = data.latest_items || [];
     const itemPlatforms = [...new Set(items.map((i) => i.platform))].sort();
     const itemPlatSel = $("#item-platform");
