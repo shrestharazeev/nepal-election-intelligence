@@ -617,10 +617,6 @@ td.num, th.num {
   white-space: nowrap;
   letter-spacing: 0.02em;
 }
-.st-ok { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
-.st-partial { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.4); }
-.st-error { background: rgba(244, 63, 94, 0.2); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.5); }
-.st-not_configured, .st-never_run { background: rgba(100, 116, 139, 0.18); color: #cbd5e1; border: 1px solid rgba(100, 116, 139, 0.35); }
 .sent-positive { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
 .sent-negative { background: rgba(244, 63, 94, 0.18); color: #fda4af; }
 .sent-neutral { background: rgba(148, 163, 192, 0.16); color: #cbd5e1; }
