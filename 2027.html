@@ -1,69 +1,755 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nepal Election Intelligence: 2026 results, 2027 elections, social intake</title>
-<style>
-:root{--bg:#f6f4f0;--card:#fff;--ink:#171a2b;--mut:#5b6072;--line:#dcd8d0;--red:#b3122f;--blue:#14387f;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#11131b;--card:#1a1d28;--ink:#eceef5;--mut:#a3a8ba;--line:#31364a;--red:#ff6b7f;--blue:#8fb0ff;color-scheme:dark}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Noto Sans Devanagari",sans-serif}
-main{max-width:920px;margin:auto;padding:20px}h1{color:var(--blue);line-height:1.2}h2{border-bottom:3px solid var(--red);padding-bottom:4px;margin-top:36px}
-a{color:var(--blue)}.mut{color:var(--mut)}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card)}
-th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
-input,select,textarea,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px;box-sizing:border-box;max-width:100%}
-textarea{width:100%}button{cursor:pointer;border-color:var(--blue)}.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
-</style></head><body><main>
-<p><a href="index.html">← Live dashboard</a></p>
-<h1>Nepal elections: what happened, what’s next</h1>
-<p class="mut">Last checked 28 December 2026. This page is updated by hand. Online sentiment is not voter intention.</p>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nepal Election Intelligence — 2026 Results, 2027 Elections &amp; Social Intake</title>
+  <meta name="description" content="Nepal 2026 House of Representatives results, 2027 local and provincial election calendar, automated permitted public social feed, and privacy-safe manual intake tool.">
+  <link rel="stylesheet" href="assets/nei.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-flag" aria-hidden="true">🇳🇵</span>
+        <span class="brand-title">Nepal Election Intelligence</span>
+        <span class="brand-pill">Command Center</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="index.html">← Live Dashboard</a>
+        <a class="nav-link active" href="2027.html">2026 Results &amp; 2027 Elections</a>
+      </nav>
+    </div>
+  </header>
 
-<h2>House of Representatives, 5 March 2026</h2>
-<div class="scroll"><table><tr><th>Party</th><th>Direct (165)</th><th>Proportional (110)</th><th>Total (275)</th></tr>
-<tr><td>Rastriya Swatantra Party</td><td>125</td><td>57</td><td>182</td></tr>
-<tr><td>Nepali Congress</td><td>18</td><td>20</td><td>38</td></tr>
-<tr><td>CPN (UML)</td><td>9</td><td>16</td><td>25</td></tr>
-<tr><td>Nepali Communist Party</td><td>8</td><td>9</td><td>17</td></tr>
-<tr><td>Shram Sanskriti Party</td><td>3</td><td>4</td><td>7</td></tr>
-<tr><td>Rastriya Prajatantra Party</td><td>1</td><td>4</td><td>5</td></tr>
-<tr><td>Independent</td><td>1</td><td>0</td><td>1</td></tr></table></div>
-<p>Turnout was about 60%. Balendra Shah became prime minister in March 2026.</p>
-<p class="mut">Sources: <a href="https://www.isas.nus.edu.sg/?p=18869">ISAS</a>, <a href="https://kathmandupost.com/national/2026/03/12/voter-turnout-revised-to-60-percent-lowest-since-1991">Kathmandu Post</a>. Confirm with the Election Commission before citing.</p>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Nepal Elections: What Happened &amp; What’s Next</h1>
+      <div class="hero-meta">
+        <span>Last checked 28 December 2026</span>
+        <span>Updated manually from cited news/analysis sources</span>
+        <span>Confirm with the Election Commission before citing</span>
+      </div>
+    </section>
 
-<h2>Coming in 2027</h2>
-<ul><li><b>Local elections (753 governments):</b> date not announced as of 24 December. <a href="https://english.onlinekhabar.com/govt-announce-local-election-date.html">28 April 2027 was under consideration</a>.</li>
-<li><b>Legal tension:</b> the law points to <a href="https://kathmandupost.com/national/2026/12/12/election-commission-for-may-local-polls-says-march-deadline-not-feasible">19 March 2027; the Commission has proposed May</a>. Local terms end 19 May.</li>
-<li><b>Provincial assemblies:</b> terms end in November 2027.</li></ul>
+    <div class="disclaimer">
+      ⚠️ Online sentiment is NOT voter intention. Results and dates below are compiled from cited reports and should be verified against official Election Commission of Nepal notices.
+    </div>
 
-<h2>Add a social media post</h2>
-<p>Copy a public Facebook, TikTok, Instagram or X post that you are viewing. Do not enter names or profiles of private people. Entries stay in this browser.</p>
-<form id="f">
-<div class="row"><select name="platform"><option>Facebook</option><option>TikTok</option><option>Instagram</option><option>X</option><option>Other</option></select>
-<input name="url" type="url" placeholder="Post link" required><input name="post_date" type="date" required aria-label="Post date">
-<select name="sentiment"><option>neutral</option><option>positive</option><option>negative</option></select></div>
-<textarea name="text" rows="4" placeholder="Post or comment text (नेपाली or English)" required></textarea>
-<div class="row"><input name="likes" type="number" min="0" placeholder="Likes"><input name="comments" type="number" min="0" placeholder="Comments"><input name="shares" type="number" min="0" placeholder="Shares"><input name="views" type="number" min="0" placeholder="Views"><input name="district" placeholder="District, only if stated"></div>
-<button>Add post</button></form>
-<p id="msg" role="status"></p><div id="sum"></div>
-<div class="row"><button id="csv">Download CSV</button><label>Import CSV from Claude <input id="imp" type="file" accept=".csv"></label><button id="clr">Clear all</button></div>
-<div class="scroll"><table id="t"></table></div>
-</main><script>
-const C=["platform","url","post_date","text","likes","comments","shares","views","district","sentiment","parties","issues"];
-const P={RSP:/\brsp\b|swatantra|रास्वपा|स्वतन्त्र पार्टी/i,Congress:/congress|कांग्रेस|काँग्रेस/i,UML:/\buml\b|एमाले/i,NCP:/maoist|माओवादी|नेकपा(?!\s*\(?एमाले)/i,RPP:/\brpp\b|राप्रपा/i,"Shram Sanskriti":/shram sanskriti|श्रम संस्कृति/i};
-const I={roads:/road|bridge|सडक|पुल/i,water:/water|खानेपानी/i,jobs:/\bjobs?\b|employment|रोजगार/i,corruption:/corrupt|भ्रष्टाचार/i,electricity:/electric|बिजुली/i,prices:/inflation|महँगी|महंगी/i,health:/health|hospital|स्वास्थ्य/i,education:/school|education|शिक्षा/i,agriculture:/farm|किसान|कृषि/i};
-const K="nei-intake";let D=[];try{D=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
-const $=s=>document.querySelector(s);
-const tags=(m,s)=>Object.keys(m).filter(k=>m[k].test(s)).join(";");
-const clean=s=>String(s||"").replace(/\S+@\S+\.\S+/g,"[email]").replace(/@[\w.]+/g,"[user]").replace(/(\+?977[- ]?)?9[678]\d{8}/g,"[phone]");
-function add(r){r.text=clean(r.text);if(!r.text||D.some(d=>d.url===r.url&&d.text===r.text))return 0;r.parties=r.parties||tags(P,r.text);r.issues=r.issues||tags(I,r.text);D.push(r);return 1}
-function cell(row,v,tag){const c=document.createElement(tag||"td");c.textContent=v||"";row.appendChild(c)}
-function draw(){try{localStorage.setItem(K,JSON.stringify(D))}catch(e){$("#msg").textContent="Could not save in this browser. Download the CSV."}
-const t=$("#t");t.textContent="";const h=t.insertRow();["Platform","Date","Text","Parties","Issues"].forEach(v=>cell(h,v,"th"));
-D.forEach(d=>{const r=t.insertRow();[d.platform,d.post_date,d.text,d.parties,d.issues].forEach(v=>cell(r,v))});
-const count=k=>{const n={};D.forEach(d=>(d[k]||"").split(";").filter(Boolean).forEach(x=>n[x]=(n[x]||0)+1));return Object.entries(n).sort((a,b)=>b[1]-a[1]).map(e=>e.join(" ")).join(", ")||"none"};
-$("#sum").textContent=`${D.length} posts. Parties: ${count("parties")}. Issues: ${count("issues")}.`}
-$("#f").onsubmit=e=>{e.preventDefault();const ok=add(Object.fromEntries(new FormData(e.target)));$("#msg").textContent=ok?"Added.":"Already in the list.";if(ok)e.target.reset();draw()};
-const q=v=>{v=String(v??"");if(/^[=+\-@]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
-function parse(s){const R=[];let r=[],v="",o=false;for(let i=0;i<s.length;i++){const c=s[i];if(o){if(c=='"'){if(s[i+1]=='"'){v+='"';i++}else o=false}else v+=c}else if(c=='"')o=true;else if(c==','){r.push(v);v=""}else if(c=='\n'){r.push(v.replace(/\r$/,""));R.push(r);r=[];v=""}else v+=c}if(v||r.length){r.push(v);R.push(r)}return R}
-$("#csv").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+[C.join(","),...D.map(d=>C.map(c=>q(d[c])).join(","))].join("\n")],{type:"text/csv"}));a.download="social-posts.csv";a.click()};
-$("#imp").onchange=async e=>{const f=e.target.files[0];if(!f)return;const [h,...rows]=parse((await f.text()).replace(/^\ufeff/,""));if(!h||!h.includes("text")){$("#msg").textContent="That file has no “text” column.";return}let n=0;rows.forEach(r=>n+=add(Object.fromEntries(h.map((k,i)=>[k,r[i]||""]))));$("#msg").textContent=`Imported ${n} posts.`;e.target.value="";draw()};
-$("#clr").onclick=()=>{const b=$("#clr");if(b.dataset.sure){D=[];delete b.dataset.sure;b.textContent="Clear all";draw()}else{b.dataset.sure=1;b.textContent="Click again to clear"}};
-draw();
-</script></body></html>
+    <!-- 2026 Results KPIs -->
+    <div class="kpi-grid">
+      <div class="kpi" style="--accent:#22d3ee">
+        <div class="kpi-top"><span class="kpi-label">Total HoR seats</span><span class="pill">2026</span></div>
+        <div class="kpi-value">275</div>
+        <div class="kpi-sub">165 direct + 110 proportional</div>
+      </div>
+      <div class="kpi" style="--accent:#34d399">
+        <div class="kpi-top"><span class="kpi-label">Majority threshold</span><span class="pill">TARGET</span></div>
+        <div class="kpi-value">138</div>
+        <div class="kpi-sub">Seats required for simple majority</div>
+      </div>
+      <div class="kpi" style="--accent:#38bdf8">
+        <div class="kpi-top"><span class="kpi-label">RSP seat total</span><span class="pill">66.2%</span></div>
+        <div class="kpi-value">182</div>
+        <div class="kpi-sub">125 direct + 57 proportional</div>
+      </div>
+      <div class="kpi" style="--accent:#f59e0b">
+        <div class="kpi-top"><span class="kpi-label">Voter turnout</span><span class="pill">EST.</span></div>
+        <div class="kpi-value">~60%</div>
+        <div class="kpi-sub">Reported lowest since 1991</div>
+      </div>
+    </div>
+
+    <!-- 2026 HoR Results -->
+    <section class="card" id="results-2026">
+      <div class="card-head">
+        <div>
+          <h2>House of Representatives — 5 March 2026</h2>
+          <p class="muted small" style="margin:4px 0 0">Balendra Shah became prime minister in March 2026.</p>
+        </div>
+      </div>
+
+      <div class="seat-chart-wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+          <strong class="small">Seat distribution (275 total seats)</strong>
+          <span class="muted tiny">Dashed line marks 138-seat simple majority</span>
+        </div>
+        <div class="seat-bar-outer">
+          <div class="stack" style="height:28px;border-radius:8px" id="seat-bar" role="img" aria-label="2026 House of Representatives seat share"></div>
+          <div class="majority-line" aria-hidden="true"></div>
+          <span class="majority-label">138 majority</span>
+        </div>
+        <div class="stack-legend" id="seat-legend" style="margin-top:14px"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Party</th>
+              <th class="num">Direct (165)</th>
+              <th class="num">Proportional (110)</th>
+              <th class="num">Total (275)</th>
+              <th class="num">Share</th>
+              <th style="min-width:140px">Seat bar</th>
+            </tr>
+          </thead>
+          <tbody id="results-tbody"></tbody>
+        </table>
+      </div>
+      <p class="muted tiny" style="margin:12px 0 0">
+        Sources: <a href="https://www.isas.nus.edu.sg/?p=18869" target="_blank" rel="noopener noreferrer">ISAS</a>,
+        <a href="https://kathmandupost.com/national/2026/03/12/voter-turnout-revised-to-60-percent-lowest-since-1991" target="_blank" rel="noopener noreferrer">Kathmandu Post</a>.
+        Confirm with the Election Commission before citing.
+      </p>
+    </section>
+
+    <!-- 2027 Election Calendar -->
+    <section class="card" id="upcoming-2027">
+      <h2>Coming in 2027</h2>
+      <div class="grid-3">
+        <div class="timeline-card" style="--accent:#22d3ee">
+          <div class="timeline-date">Local elections · 753 governments</div>
+          <h3>Date not announced yet</h3>
+          <p class="small muted" style="margin:0">
+            No official polling date announced as of 24 December 2026.
+            <a href="https://english.onlinekhabar.com/govt-announce-local-election-date.html" target="_blank" rel="noopener noreferrer">28 April 2027 was under consideration</a>.
+          </p>
+        </div>
+        <div class="timeline-card" style="--accent:#f59e0b">
+          <div class="timeline-date">Legal deadline vs proposal</div>
+          <h3>March 19 vs May 2027</h3>
+          <p class="small muted" style="margin:0">
+            The law points to <a href="https://kathmandupost.com/national/2026/12/12/election-commission-for-may-local-polls-says-march-deadline-not-feasible" target="_blank" rel="noopener noreferrer">19 March 2027; the Commission has proposed May</a>. Local terms end <strong>19 May 2027</strong>.
+          </p>
+        </div>
+        <div class="timeline-card" style="--accent:#a78bfa">
+          <div class="timeline-date">Provincial assemblies</div>
+          <h3>Terms end November 2027</h3>
+          <p class="small muted" style="margin:0">
+            Current provincial assembly terms run until November 2027. Official election calendar pending.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Automated Permitted Public Social Feed -->
+    <section class="card" id="auto-social">
+      <div class="card-head">
+        <div>
+          <h2>🤖 Auto-collected public social posts</h2>
+          <p class="muted small" style="margin:4px 0 0">
+            Automatically gathered every 6 hours by GitHub Actions (<code>scripts/collect-social.mjs</code>) from permitted public endpoints only: Bluesky AT Protocol, Mastodon public hashtags, Google News RSS social discovery, and any CSV dropped in <code>data/imports/manual/</code>. YouTube and Reddit run automatically when API secrets are configured. No scraping, no PII stored.
+          </p>
+        </div>
+        <span class="badge st-ok" id="auto-stamp">Loading…</span>
+      </div>
+
+      <div id="auto-sources" class="chip-group" style="margin-bottom:12px"></div>
+      <div class="mini-kpi-grid" id="auto-kpis"></div>
+
+      <div class="grid" style="margin:12px 0">
+        <div class="sub-card">
+          <h3 style="margin-bottom:4px">Party mentions (alphabetical, unranked)</h3>
+          <p class="muted tiny" style="margin:0 0 8px">Volume in auto-collected public posts only — NOT votes, approval, or standing.</p>
+          <div id="auto-parties"></div>
+        </div>
+        <div class="sub-card">
+          <h3 style="margin-bottom:4px">Leader mentions (alphabetical, unranked)</h3>
+          <p class="muted tiny" style="margin:0 0 8px">Volume in auto-collected public posts only — NOT rankings or voter intention.</p>
+          <div id="auto-leaders"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input id="auto-search" type="search" placeholder="Search text, party, leader, or issue…" aria-label="Search auto-collected posts" style="min-width:220px;flex:1">
+        <select id="auto-platform" aria-label="Filter auto-collected platform">
+          <option value="all">All platforms</option>
+        </select>
+        <select id="auto-layer" aria-label="Filter layer">
+          <option value="all">All layers</option>
+          <option value="people">People (direct posts/comments)</option>
+          <option value="discovery">Discovery (RSS link snippets)</option>
+          <option value="manual">Manual CSV</option>
+        </select>
+        <select id="auto-sent" aria-label="Filter sentiment">
+          <option value="all">All sentiment</option>
+          <option value="positive">Positive</option>
+          <option value="neutral">Neutral</option>
+          <option value="negative">Negative</option>
+        </select>
+      </div>
+      <p class="muted tiny" id="auto-count" style="margin:0 0 8px"></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform / Layer</th>
+              <th>Date</th>
+              <th>Sentiment</th>
+              <th>Post text &amp; source</th>
+              <th>Tags (auto-detected)</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="auto-tbody">
+            <tr><td colspan="6" class="empty-state">Loading auto-collected posts from <code>data/social-feed.json</code>…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted tiny" style="margin:10px 0 0">
+        Direct Facebook, Instagram, TikTok, and X comment collection stays disabled until official API tokens are added to repository secrets (<code>META_ACCESS_TOKEN</code>, <code>TIKTOK_RESEARCH_TOKEN</code>, <code>X_BEARER_TOKEN</code>). Use the optional manual intake form below to log any individual public post you inspect yourself.
+      </p>
+    </section>
+
+    <!-- Manual Social Media Intake Workbench (auto-assisted) -->
+    <section class="card" id="intake">
+      <div class="card-head">
+        <div>
+          <h2>Add a social media post (optional manual fallback, auto-tagged)</h2>
+          <p class="muted small" style="margin:4px 0 0">
+            Paste a public Facebook, TikTok, Instagram or X post URL and text — platform, date, sentiment, parties, leaders, issues, and district are auto-detected for you. Emails, <code>@handles</code>, and Nepal mobile numbers are scrubbed automatically. Entries stay in this browser’s <code>localStorage</code> until you export CSV.
+          </p>
+        </div>
+      </div>
+
+      <form id="f">
+        <div class="form-grid">
+          <div class="field">
+            <label for="in-platform">Platform (auto from URL)</label>
+            <select id="in-platform" name="platform">
+              <option>Facebook</option>
+              <option>TikTok</option>
+              <option>Instagram</option>
+              <option>X</option>
+              <option>YouTube</option>
+              <option>Bluesky</option>
+              <option>Mastodon</option>
+              <option>Reddit</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field span-2">
+            <label for="in-url">Post URL</label>
+            <input id="in-url" name="url" type="url" placeholder="https://..." required>
+          </div>
+          <div class="field">
+            <label for="in-date">Post date</label>
+            <input id="in-date" name="post_date" type="date" required aria-label="Post date">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="in-text">Post or comment text (नेपाली or English)</label>
+          <textarea id="in-text" name="text" rows="4" placeholder="Paste public post or comment text (नेपाली or English)…" required></textarea>
+        </div>
+        <div id="live-tags" class="muted tiny" style="margin:6px 0 10px">Auto-detected parties, leaders, issues, district &amp; sentiment appear here as you type.</div>
+
+        <div class="form-grid-5">
+          <div class="field">
+            <label for="in-sent">Sentiment (auto-hinted)</label>
+            <select id="in-sent" name="sentiment">
+              <option value="neutral">neutral</option>
+              <option value="positive">positive</option>
+              <option value="negative">negative</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="in-likes">Likes</label>
+            <input id="in-likes" name="likes" type="number" min="0" placeholder="0">
+          </div>
+          <div class="field">
+            <label for="in-comments">Comments</label>
+            <input id="in-comments" name="comments" type="number" min="0" placeholder="0">
+          </div>
+          <div class="field">
+            <label for="in-shares">Shares</label>
+            <input id="in-shares" name="shares" type="number" min="0" placeholder="0">
+          </div>
+          <div class="field">
+            <label for="in-views">Views</label>
+            <input id="in-views" name="views" type="number" min="0" placeholder="0">
+          </div>
+        </div>
+
+        <div class="controls" style="justify-content:space-between;margin-top:6px">
+          <div class="field" style="min-width:220px;flex:1;max-width:340px">
+            <label for="in-district">District (auto if stated)</label>
+            <input id="in-district" name="district" type="text" placeholder="e.g. Kathmandu, Jhapa">
+          </div>
+          <div style="display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap">
+            <button type="submit" class="btn btn-primary">Add post</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="msg" role="status" class="small" style="margin:10px 0;min-height:20px;color:#6ee7b7"></div>
+
+      <div class="mini-kpi-grid" id="intake-kpis"></div>
+
+      <div class="controls" style="margin-top:12px">
+        <button type="button" class="btn btn-primary" id="csv">Download CSV</button>
+        <label class="file-label">Import CSV <input id="imp" type="file" accept=".csv"></label>
+        <button type="button" class="btn btn-danger" id="clr">Clear all</button>
+        <span class="muted tiny" style="margin-left:auto">Drop exported CSV in <code>data/imports/manual/</code> to auto-merge on the next GitHub Actions run.</span>
+      </div>
+
+      <div class="table-wrap" id="intake-table-wrap">
+        <table id="t"></table>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>Nepal Election Intelligence MVP · 2026 results, 2027 calendar &amp; automated permitted social feed</span>
+      <a href="index.html">← Back to Live Dashboard</a>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const $ = (s) => document.querySelector(s);
+      const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+      const safeUrl = (u) => {
+        try {
+          const p = new URL(String(u || ""));
+          return (p.protocol === "https:" || p.protocol === "http:") ? p.href : "";
+        } catch { return ""; }
+      };
+      const fmtDate = (iso) => {
+        if (!iso) return "—";
+        const m = String(iso).match(/^(\d{4}-\d{2}-\d{2})/);
+        return m ? m[1] : String(iso);
+      };
+
+      // 2026 House of Representatives results (exact figures cited from ISAS / Kathmandu Post)
+      const RESULTS_2026 = [
+        { party: "Rastriya Swatantra Party", direct: 125, pr: 57, total: 182, color: "#38bdf8" },
+        { party: "Nepali Congress", direct: 18, pr: 20, total: 38, color: "#f43f5e" },
+        { party: "CPN (UML)", direct: 9, pr: 16, total: 25, color: "#818cf8" },
+        { party: "Nepali Communist Party", direct: 8, pr: 9, total: 17, color: "#f59e0b" },
+        { party: "Shram Sanskriti Party", direct: 3, pr: 4, total: 7, color: "#34d399" },
+        { party: "Rastriya Prajatantra Party", direct: 1, pr: 4, total: 5, color: "#e879f9" },
+        { party: "Independent", direct: 1, pr: 0, total: 1, color: "#94a3b8" }
+      ];
+      const TOTAL_SEATS = 275;
+
+      $("#seat-bar").innerHTML = RESULTS_2026.map((r) => {
+        const pct = (r.total / TOTAL_SEATS) * 100;
+        return `<span style="width:${pct.toFixed(2)}%;background:${r.color}" title="${r.party}: ${r.total} seats (${pct.toFixed(1)}%)"></span>`;
+      }).join("");
+
+      $("#seat-legend").innerHTML = RESULTS_2026.map((r) =>
+        `<span class="stack-legend-item"><span class="dot" style="background:${r.color}"></span>${r.party} <strong>${r.total}</strong></span>`
+      ).join("");
+
+      $("#results-tbody").innerHTML = RESULTS_2026.map((r) => {
+        const pct = (r.total / TOTAL_SEATS) * 100;
+        const barW = Math.max(2, (r.total / 182) * 100);
+        return `<tr>
+          <td><span class="dot" style="display:inline-block;vertical-align:middle;margin-right:8px;background:${r.color}"></span><strong>${r.party}</strong></td>
+          <td class="num">${r.direct}</td>
+          <td class="num">${r.pr}</td>
+          <td class="num"><strong>${r.total}</strong></td>
+          <td class="num">${pct.toFixed(1)}%</td>
+          <td><div class="bar-track"><span class="bar" style="width:${barW.toFixed(1)}%;background:${r.color}"></span></div></td>
+        </tr>`;
+      }).join("");
+
+      // Shared auto-tagging lexicons
+      const COLS = ["platform","url","post_date","text","likes","comments","shares","views","district","sentiment","parties","issues"];
+      const PARTIES = {
+        RSP: /\brsp\b|swatantra|रास्वपा|स्वतन्त्र पार्टी/i,
+        Congress: /\bcongress\b|कांग्रेस|काँग्रेस/i,
+        UML: /\buml\b|एमाले/i,
+        NCP: /maoist|माओवादी|नेकपा(?!\s*\(?एमाले)/i,
+        RPP: /\brpp\b|राप्रपा/i,
+        JSP: /\bjsp\b|janata samajwadi|जसपा/i,
+        Janamat: /\bjanamat\b|जनमत/i,
+        "Shram Sanskriti": /shram sanskriti|श्रम संस्कृति/i
+      };
+      const LEADERS = {
+        "Balendra Shah": /\bbalen\b|balendra|बालेन|बालेन्द्र/i,
+        "Gagan Thapa": /gagan thapa|गगन थापा/i,
+        "KP Sharma Oli": /\boli\b|kp sharma|केपी ओली|ओली/i,
+        "Pushpa Kamal Dahal": /prachanda|dahal|प्रचण्ड|पुष्पकमल दाहाल/i,
+        "Rabi Lamichhane": /rabi lamichhane|रवि लामिछाने/i,
+        "Rajendra Lingden": /lingden|लिङ्देन|लिंगदेन/i,
+        "Sher Bahadur Deuba": /deuba|देउवा/i,
+        "Sushila Karki": /sushila karki|सुशीला कार्की/i
+      };
+      const ISSUES = {
+        roads: /road|bridge|highway|सडक|पुल|बाटो/i,
+        water: /water|खानेपानी|पिउने पानी/i,
+        jobs: /\bjobs?\b|employment|रोजगार/i,
+        corruption: /corrupt|fraud|भ्रष्टाचार|ठगी/i,
+        electricity: /electric|बिजुली|विद्युत/i,
+        prices: /inflation|महँगी|महंगी/i,
+        health: /health|hospital|स्वास्थ्य/i,
+        education: /school|education|शिक्षा/i,
+        agriculture: /farm|किसान|कृषि|उखु/i
+      };
+      const DISTRICTS = {
+        Kathmandu: /kathmandu|काठमाडौं|काठमाडौँ|कामनपा/i,
+        Lalitpur: /lalitpur|ललितपुर/i,
+        Bhaktapur: /bhaktapur|भक्तपुर/i,
+        Chitwan: /chitwan|चितवन/i,
+        Jhapa: /jhapa|झापा/i,
+        Kaski: /kaski|pokhara|कास्की|पोखरा/i,
+        Morang: /morang|biratnagar|मोरङ|विराटनगर/i,
+        Kailali: /kailali|कैलाली/i,
+        Tanahun: /tanahun|तनहुँ/i,
+        Sunsari: /sunsari|dharan|itahari|सुनसरी|धरान/i
+      };
+      const POS_RE = /\b(good|great|support|progress|agreement|success|reform|win|wins|won|thank|hope|better)\b|राम्रो|समर्थन|सहमति|सफल|सुधार|जित|प्रगति/i;
+      const NEG_RE = /\b(bad|corrupt|corruption|fraud|crisis|fail|protest|problem|lack|shortage|angry|scam|alleged|accused)\b|भ्रष्टाचार|समस्या|आन्दोलन|ठगी|महँगी|महंगी|अलपत्र|कमजोरी|आरोप/i;
+
+      const detectTags = (map, s) => Object.keys(map).filter((k) => map[k].test(s));
+      const detectSentiment = (s) => {
+        const p = POS_RE.test(s);
+        const n = NEG_RE.test(s);
+        return (p && !n) ? "positive" : (n && !p) ? "negative" : "neutral";
+      };
+      const clean = (s) => String(s || "")
+        .replace(/\S+@\S+\.\S+/g, "[email]")
+        .replace(/@[\w.]+/g, "[user]")
+        .replace(/(\+?977[- ]?)?9[678]\d{8}/g, "[phone]");
+
+      // --- Manual intake state (preserves localStorage key "nei-intake") ---
+      const STORAGE_KEY = "nei-intake";
+      let D = [];
+      try { D = JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; } catch { D = []; }
+
+      const msg = (text, isErr = false) => {
+        const el = $("#msg");
+        el.textContent = text;
+        el.style.color = isErr ? "#fda4af" : "#6ee7b7";
+      };
+
+      function add(r) {
+        r.text = clean(r.text).trim();
+        if (!r.text || D.some((d) => d.url === r.url && d.text === r.text)) return 0;
+        r.parties = r.parties || detectTags(PARTIES, r.text).join(";");
+        r.issues = r.issues || detectTags(ISSUES, r.text).join(";");
+        r.district = r.district || detectTags(DISTRICTS, r.text).join("; ");
+        r.sentiment = ["positive", "negative", "neutral"].includes(r.sentiment) ? r.sentiment : detectSentiment(r.text);
+        D.push(r);
+        return 1;
+      }
+
+      function countTag(field) {
+        const n = {};
+        D.forEach((d) => (d[field] || "").split(";").filter(Boolean).forEach((x) => { n[x] = (n[x] || 0) + 1; }));
+        const entries = Object.entries(n).sort((a, b) => a[0].localeCompare(b[0]));
+        return entries.length ? entries.slice(0, 4).map(([k, v]) => `${k} (${v})`).join(", ") : "none";
+      }
+
+      function cell(row, v, tagName = "td") {
+        const c = document.createElement(tagName);
+        c.textContent = v || "";
+        row.appendChild(c);
+        return c;
+      }
+
+      function drawManual() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(D)); }
+        catch { msg("Could not save in this browser. Download the CSV.", true); }
+
+        const pos = D.filter((d) => d.sentiment === "positive").length;
+        const neg = D.filter((d) => d.sentiment === "negative").length;
+        const neu = D.length - pos - neg;
+        const kpis = $("#intake-kpis");
+        kpis.innerHTML = "";
+        [
+          { label: "Saved locally", val: String(D.length), sub: "In this browser" },
+          { label: "Sentiment", val: `${pos} / ${neu} / ${neg}`, sub: "Positive / Neutral / Negative" },
+          { label: "Parties (alpha)", val: countTag("parties"), sub: "Auto-tagged or imported", small: true },
+          { label: "Issues (alpha)", val: countTag("issues"), sub: "Auto-tagged or imported", small: true }
+        ].forEach((k) => {
+          const box = document.createElement("div");
+          box.className = "mini-kpi";
+          box.innerHTML = `<div class="label">${esc(k.label)}</div><div class="val"${k.small ? ' style="font-size:0.95rem"' : ""}>${esc(k.val)}</div><div class="muted tiny">${esc(k.sub)}</div>`;
+          kpis.appendChild(box);
+        });
+
+        const t = $("#t");
+        t.textContent = "";
+        if (!D.length) {
+          const td = t.insertRow().insertCell();
+          td.className = "empty-state";
+          td.textContent = "No manual posts saved locally yet. Use “Save to local” above, add a post, or import a CSV.";
+          return;
+        }
+        const hr = t.createTHead().insertRow();
+        ["Platform", "Date", "Sentiment", "Text", "District", "Engagement", "Parties", "Issues", "Action"].forEach((h) => cell(hr, h, "th"));
+        const tb = t.createTBody();
+        D.forEach((d, idx) => {
+          const tr = tb.insertRow();
+          cell(tr, d.platform);
+          cell(tr, d.post_date);
+          const s = ["positive", "negative", "neutral"].includes(d.sentiment) ? d.sentiment : "neutral";
+          const sTd = tr.insertCell();
+          sTd.innerHTML = `<span class="badge sent-${s}">${s}</span>`;
+          const txtTd = tr.insertCell();
+          txtTd.style.maxWidth = "300px";
+          const p = document.createElement("div");
+          p.textContent = d.text || "";
+          txtTd.appendChild(p);
+          const u = safeUrl(d.url);
+          if (u) {
+            const a = document.createElement("a");
+            a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer";
+            a.className = "tiny"; a.textContent = "Open source ↗";
+            txtTd.appendChild(a);
+          }
+          cell(tr, d.district || "—");
+          const eng = [d.likes && `L:${d.likes}`, d.comments && `C:${d.comments}`, d.shares && `S:${d.shares}`, d.views && `V:${d.views}`].filter(Boolean).join(" · ") || "—";
+          cell(tr, eng).className = "tiny muted";
+          const pTd = tr.insertCell();
+          (d.parties || "").split(";").filter(Boolean).forEach((x) => { const sp = document.createElement("span"); sp.className = "tag"; sp.textContent = x; pTd.appendChild(sp); });
+          const iTd = tr.insertCell();
+          (d.issues || "").split(";").filter(Boolean).forEach((x) => { const sp = document.createElement("span"); sp.className = "tag issue"; sp.textContent = x; iTd.appendChild(sp); });
+          const del = document.createElement("button");
+          del.type = "button"; del.className = "btn btn-danger btn-sm"; del.textContent = "Remove";
+          del.addEventListener("click", () => { D.splice(idx, 1); msg("Post removed."); drawManual(); });
+          tr.insertCell().appendChild(del);
+        });
+      }
+
+      // Default date = today
+      const dateInput = $("#in-date");
+      if (dateInput && !dateInput.value) dateInput.value = new Date().toISOString().slice(0, 10);
+
+      // Auto-detect platform when URL is pasted
+      $("#in-url").addEventListener("input", (e) => {
+        const u = e.target.value.toLowerCase();
+        const map = [
+          ["facebook.com", "Facebook"], ["fb.watch", "Facebook"],
+          ["instagram.com", "Instagram"],
+          ["tiktok.com", "TikTok"],
+          ["x.com", "X"], ["twitter.com", "X"],
+          ["youtube.com", "YouTube"], ["youtu.be", "YouTube"],
+          ["bsky.app", "Bluesky"],
+          ["mastodon", "Mastodon"],
+          ["reddit.com", "Reddit"]
+        ];
+        const hit = map.find(([host]) => u.includes(host));
+        if (hit) $("#in-platform").value = hit[1];
+      });
+
+      // Track manual sentiment override
+      let manualSent = false;
+      $("#in-sent").addEventListener("change", () => { manualSent = true; });
+
+      // Live auto-tagging for parties, leaders, issues, district & sentiment
+      $("#in-text").addEventListener("input", (e) => {
+        const cleaned = clean(e.target.value);
+        const p = detectTags(PARTIES, cleaned);
+        const l = detectTags(LEADERS, cleaned);
+        const i = detectTags(ISSUES, cleaned);
+        const d = detectTags(DISTRICTS, cleaned);
+        const s = detectSentiment(cleaned);
+        if (!manualSent) $("#in-sent").value = s;
+        if (!$("#in-district").value && d.length) $("#in-district").value = d[0];
+        $("#live-tags").textContent = (p.length || l.length || i.length || d.length)
+          ? `Detected — Parties: ${p.join(", ") || "none"} · Leaders: ${l.join(", ") || "none"} · Issues: ${i.join(", ") || "none"} · District: ${d.join(", ") || "none"} · Sentiment hint: ${s}`
+          : `No keyword tags detected yet · Sentiment hint: ${s}`;
+      });
+
+      $("#f").onsubmit = (e) => {
+        e.preventDefault();
+        const ok = add(Object.fromEntries(new FormData(e.target)));
+        msg(ok ? "Post added and saved locally." : "Duplicate entry — already in the list.", !ok);
+        if (ok) {
+          e.target.reset();
+          manualSent = false;
+          dateInput.value = new Date().toISOString().slice(0, 10);
+          $("#live-tags").textContent = "Auto-detected parties, leaders, issues, district & sentiment appear here as you type.";
+        }
+        drawManual();
+      };
+
+      const csvCell = (v) => {
+        let s = String(v ?? "");
+        if (/^[=+\-@]/.test(s)) s = "'" + s;
+        return '"' + s.replace(/"/g, '""') + '"';
+      };
+      function parseCsv(s) {
+        const R = []; let r = [], v = "", o = false;
+        for (let i = 0; i < s.length; i++) {
+          const c = s[i];
+          if (o) {
+            if (c === '"') { if (s[i + 1] === '"') { v += '"'; i++; } else o = false; }
+            else v += c;
+          } else if (c === '"') o = true;
+          else if (c === ",") { r.push(v); v = ""; }
+          else if (c === "\n") { r.push(v.replace(/\r$/, "")); R.push(r); r = []; v = ""; }
+          else v += c;
+        }
+        if (v || r.length) { r.push(v.replace(/\r$/, "")); R.push(r); }
+        return R;
+      }
+
+      $("#csv").onclick = () => {
+        if (!D.length) { msg("No local posts to export yet.", true); return; }
+        const content = "\ufeff" + [COLS.join(","), ...D.map((d) => COLS.map((c) => csvCell(d[c])).join(","))].join("\n");
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([content], { type: "text/csv;charset=utf-8" }));
+        a.download = "social-posts.csv";
+        a.click();
+        msg(`Exported ${D.length} post(s) to social-posts.csv.`);
+      };
+
+      $("#imp").onchange = async (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const [h, ...rows] = parseCsv((await file.text()).replace(/^\ufeff/, ""));
+        if (!h || !h.includes("text")) { msg('That CSV file has no "text" column.', true); e.target.value = ""; return; }
+        let n = 0;
+        rows.forEach((r) => { n += add(Object.fromEntries(h.map((k, i) => [k.trim(), r[i] || ""]))); });
+        msg(`Imported ${n} new post(s).`);
+        e.target.value = "";
+        drawManual();
+      };
+
+      $("#clr").onclick = () => {
+        const b = $("#clr");
+        if (b.dataset.sure) {
+          D = []; delete b.dataset.sure; b.textContent = "Clear all"; msg("All local posts cleared."); drawManual();
+        } else {
+          b.dataset.sure = "1"; b.textContent = "Click again to clear";
+          setTimeout(() => { if (b.dataset.sure) { delete b.dataset.sure; b.textContent = "Clear all"; } }, 4000);
+        }
+      };
+
+      // --- Automated Public Social Feed Loader ---
+      function renderAlphaCounts(elId, rows) {
+        const el = document.getElementById(elId);
+        if (!el) return;
+        if (!rows || !rows.length) {
+          el.innerHTML = '<p class="muted small" style="margin:0">No mentions detected yet.</p>';
+          return;
+        }
+        el.innerHTML = `<div class="table-wrap"><table><tbody>${rows.map((r) =>
+          `<tr><td>${esc(r.name)}</td><td class="num"><strong>${Number(r.count || 0)}</strong></td></tr>`
+        ).join("")}</tbody></table></div>`;
+      }
+
+      async function loadAutoFeed() {
+        try {
+          const res = await fetch("./data/social-feed.json", { cache: "no-store" });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const feed = await res.json();
+          const items = feed.items || [];
+
+          $("#auto-stamp").textContent = `Updated ${fmtDate(feed.generated_at)} · ${items.length} items`;
+          $("#auto-sources").innerHTML = (feed.sources || []).map((s) => {
+            const cls = s.status === "ok" ? "st-ok" : s.status === "error" ? "st-error" : "st-not_configured";
+            return `<span class="badge ${cls}" title="${esc(s.error || "")}">${esc(s.name)}: ${esc(s.status)} (${s.fetched || 0})</span>`;
+          }).join("");
+
+          const bl = feed.by_layer || {};
+          const bs = feed.by_sentiment || {};
+          $("#auto-kpis").innerHTML = `
+            <div class="mini-kpi"><div class="label">Auto-collected</div><div class="val" style="color:#22d3ee">${items.length}</div><div class="muted tiny">Deduplicated public posts</div></div>
+            <div class="mini-kpi"><div class="label">People layer</div><div class="val" style="color:#f59e0b">${bl.people || 0}</div><div class="muted tiny">Bluesky / Mastodon / YT</div></div>
+            <div class="mini-kpi"><div class="label">Discovery snippets</div><div class="val" style="color:#818cf8">${bl.discovery || 0}</div><div class="muted tiny">FB / IG / TikTok / X via RSS</div></div>
+            <div class="mini-kpi"><div class="label">Sentiment (lexicon)</div><div class="val">${bs.positive || 0} / ${bs.neutral || 0} / ${bs.negative || 0}</div><div class="muted tiny">Pos / Neu / Neg</div></div>
+          `;
+
+          renderAlphaCounts("auto-parties", feed.party_counts_alpha);
+          renderAlphaCounts("auto-leaders", feed.leader_counts_alpha);
+
+          const platforms = [...new Set(items.map((i) => i.platform))].sort();
+          $("#auto-platform").innerHTML = '<option value="all">All platforms</option>'
+            + platforms.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join("");
+
+          const drawAuto = () => {
+            const q = ($("#auto-search").value || "").trim().toLowerCase();
+            const pf = $("#auto-platform").value;
+            const lf = $("#auto-layer").value;
+            const sf = $("#auto-sent").value;
+            const filtered = items.filter((i) => {
+              if (pf !== "all" && i.platform !== pf) return false;
+              if (lf !== "all" && i.layer !== lf) return false;
+              if (sf !== "all" && i.sentiment !== sf) return false;
+              if (q) {
+                const hay = [i.text, i.platform, i.district, ...(i.parties || []), ...(i.leaders || []), ...(i.issues || [])].join(" ").toLowerCase();
+                if (!hay.includes(q)) return false;
+              }
+              return true;
+            });
+            $("#auto-count").textContent = `Showing ${filtered.length} of ${items.length} auto-collected posts`;
+            const tbody = $("#auto-tbody");
+            if (!filtered.length) {
+              tbody.innerHTML = '<tr><td colspan="6" class="empty-state">No auto-collected posts match your filter.</td></tr>';
+              return;
+            }
+            tbody.innerHTML = filtered.slice(0, 100).map((item, idx) => {
+              const u = safeUrl(item.url);
+              const sent = ["positive", "negative", "neutral"].includes(item.sentiment) ? item.sentiment : "neutral";
+              const tags = [
+                ...(item.parties || []).map((t) => `<span class="tag">${esc(t)}</span>`),
+                ...(item.leaders || []).map((t) => `<span class="tag" style="border-color:rgba(167,139,250,0.4);color:#ddd6fe;background:rgba(167,139,250,0.12)">${esc(t)}</span>`),
+                ...(item.issues || []).map((t) => `<span class="tag issue">${esc(t)}</span>`),
+                item.district ? `<span class="tag" style="border-color:rgba(52,211,153,0.4);color:#6ee7b7;background:rgba(52,211,153,0.1)">${esc(item.district)}</span>` : ""
+              ].join("");
+              return `<tr>
+                <td><strong>${esc(item.platform)}</strong><br><span class="muted tiny">${esc(item.layer)}</span></td>
+                <td class="small">${esc(fmtDate(item.published_at))}</td>
+                <td><span class="badge sent-${sent}">${sent}</span></td>
+                <td style="max-width:360px">
+                  <div>${esc(item.text)}</div>
+                  ${u ? `<a class="tiny" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Open source ↗</a>` : ""}
+                </td>
+                <td>${tags || '<span class="muted tiny">—</span>'}</td>
+                <td><button type="button" class="btn btn-sm" data-copy-idx="${idx}">Save local</button></td>
+              </tr>`;
+            }).join("");
+
+            tbody.querySelectorAll("[data-copy-idx]").forEach((btn) => {
+              btn.addEventListener("click", () => {
+                const it = filtered[Number(btn.dataset.copyIdx)];
+                const ok = add({
+                  platform: it.platform,
+                  url: it.url,
+                  post_date: fmtDate(it.published_at),
+                  text: it.text,
+                  likes: it.likes || "",
+                  comments: it.comments || "",
+                  shares: it.shares || "",
+                  views: it.views || "",
+                  district: it.district || "",
+                  sentiment: it.sentiment || "neutral",
+                  parties: (it.parties || []).join(";"),
+                  issues: (it.issues || []).join(";")
+                });
+                msg(ok ? "Copied post to your local intake list below." : "Already saved in your local list.", !ok);
+                drawManual();
+              });
+            });
+          };
+
+          ["auto-search", "auto-platform", "auto-layer", "auto-sent"].forEach((id) => {
+            const el = document.getElementById(id);
+            el.addEventListener(id === "auto-search" ? "input" : "change", drawAuto);
+          });
+          drawAuto();
+        } catch (err) {
+          $("#auto-stamp").textContent = "Unavailable";
+          $("#auto-stamp").className = "badge st-error";
+          $("#auto-tbody").innerHTML = '<tr><td colspan="6" class="empty-state">Could not load <code>data/social-feed.json</code>. Run <code>node scripts/collect-social.mjs</code> or wait for GitHub Actions to publish it.</td></tr>';
+          console.warn("Auto social feed load error:", err);
+        }
+      }
+
+      drawManual();
+      loadAutoFeed();
+    })();
+  </script>
+</body>
+</html>
