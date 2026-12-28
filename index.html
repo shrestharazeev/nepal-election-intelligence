@@ -36,14 +36,13 @@
       <nav class="jump-nav" aria-label="Sections">
         <a href="#overview">Overview</a>
         <a href="#peoples-voice">People's Voice</a>
-        <a href="#platforms">1. Platforms</a>
-        <a href="#mentions">2. Parties &amp; Leaders</a>
-        <a href="#sentiment">3. Sentiment</a>
-        <a href="#issues">4. Issues &amp; Spikes</a>
-        <a href="#geography">5. Geography</a>
-        <a href="#trends">6. Daily Trends</a>
-        <a href="#coverage">7. Coverage &amp; Quality</a>
-        <a href="#latest">8. Latest Feed</a>
+        <a href="#mentions">1. Parties &amp; Leaders</a>
+        <a href="#sentiment">2. Sentiment</a>
+        <a href="#issues">3. Issues &amp; Spikes</a>
+        <a href="#geography">4. Geography</a>
+        <a href="#trends">5. Daily Trends</a>
+        <a href="#coverage">6. Coverage &amp; Quality</a>
+        <a href="#latest">7. Latest Feed</a>
       </nav>
     </section>
 
@@ -170,37 +169,10 @@
       <div id="pv-words"></div>
     </section>
 
-    <!-- 1. Platforms -->
-    <section class="card" id="platforms">
-      <div class="card-head">
-        <h2><span class="sec-num">1</span>Platform-wise data collection status</h2>
-        <div class="chip-group" id="platform-chips" role="group" aria-label="Filter platforms"></div>
-      </div>
-      <div id="platform-errors"></div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Platform</th>
-              <th>Availability</th>
-              <th>Status</th>
-              <th>Cadence</th>
-              <th class="num">Items</th>
-              <th>Last run / next due</th>
-              <th>Detail</th>
-            </tr>
-          </thead>
-          <tbody id="platforms-tbody"></tbody>
-        </table>
-      </div>
-      <p class="muted tiny" style="margin:12px 0 0">
-        Architecture: Harken (social listening) + Social Explorer (research/topics) + Official APIs (authorized collection) + RSS/GDELT (news monitoring) → Python + Nepali NLP + optional local AI (Ollama) → PostgreSQL/PostGIS (SQLite MVP now). Restricted platforms stay <em>not_configured</em> until credentials/eligibility exist — no data is invented for them.
-      </p>
-    </section>
 
-    <!-- 2. Parties & Candidates -->
+    <!-- 1. Parties & Candidates -->
     <section class="card" id="mentions">
-      <h2><span class="sec-num">2</span>Party &amp; candidate public mention trends</h2>
+      <h2><span class="sec-num">1</span>Party &amp; candidate public mention trends</h2>
       <p class="warn-label" style="margin-top:4px">Mention counts in collected permitted content — online mention volume ≠ vote share.</p>
       <div class="grid" style="margin:10px 0 0">
         <div class="sub-card">
@@ -214,18 +186,18 @@
       </div>
     </section>
 
-    <!-- 3. Sentiment -->
+    <!-- 2. Sentiment -->
     <section class="card" id="sentiment">
-      <h2><span class="sec-num">3</span>Sentiment trends — overall &amp; Nepali-language</h2>
+      <h2><span class="sec-num">2</span>Sentiment trends — overall &amp; Nepali-language</h2>
       <div class="grid-3" id="sentiment-cards" style="margin-top:12px"></div>
       <p class="muted tiny" style="margin:10px 0 0">
         Transparent lexicon baseline (English + Devanagari + romanized Nepali word lists in <code>config/watchlist.json</code>) — NOT a trained ML model. Requires validation on a hand-labeled sample before published claims. Sarcasm, negation, and code-switching are known failure modes. Optional Ollama local-AI enrichment is off by default.
       </p>
     </section>
 
-    <!-- 4. Issues & Spikes -->
+    <!-- 3. Issues & Spikes -->
     <section class="card" id="issues">
-      <h2><span class="sec-num">4</span>Trending election topics / issues &amp; spike alerts</h2>
+      <h2><span class="sec-num">3</span>Trending election topics / issues &amp; spike alerts</h2>
       <div class="grid" style="margin:12px 0 0">
         <div class="sub-card">
           <h3>Topic volume (all collected items)</h3>
@@ -238,11 +210,11 @@
       </div>
     </section>
 
-    <!-- 5. Geography -->
+    <!-- 4. Geography -->
     <section class="card" id="geography">
       <div class="card-head">
         <div>
-          <h2><span class="sec-num">5</span>Province &amp; district trends</h2>
+          <h2><span class="sec-num">4</span>Province &amp; district trends</h2>
           <p class="muted small" id="geo-summary" style="margin:4px 0 0">Explicit place-name mentions only; location is never inferred from author identity.</p>
         </div>
         <div class="chip-group" id="geo-tabs" role="tablist" aria-label="Geography level">
@@ -253,18 +225,18 @@
       <div id="geo-bars"></div>
     </section>
 
-    <!-- 6. Trends -->
+    <!-- 5. Trends -->
     <section class="card" id="trends">
-      <h2><span class="sec-num">6</span>Daily / weekly / monthly comparisons</h2>
+      <h2><span class="sec-num">5</span>Daily / weekly / monthly comparisons</h2>
       <div class="mini-kpi-grid" id="period-cards"></div>
       <h3>Daily volume stacked by sentiment (last 15 days)</h3>
       <div class="chart-box" id="daily-chart"></div>
       <div id="daily-note" style="margin-top:8px"></div>
     </section>
 
-    <!-- 7. Coverage & Data Quality -->
+    <!-- 6. Coverage & Data Quality -->
     <section class="card" id="coverage">
-      <h2><span class="sec-num">7</span>Source coverage &amp; data-quality indicators</h2>
+      <h2><span class="sec-num">6</span>Source coverage &amp; data-quality indicators</h2>
       <div class="mini-kpi-grid" id="dq-kpis"></div>
       <h3>Language mix</h3>
       <div id="lang-bar"></div>
@@ -288,10 +260,10 @@
       </p>
     </section>
 
-    <!-- 8. Latest Items -->
+    <!-- 7. Latest Items -->
     <section class="card" id="latest">
       <div class="card-head">
-        <h2><span class="sec-num">8</span>Latest collected items (with source links)</h2>
+        <h2><span class="sec-num">7</span>Latest collected items (with source links)</h2>
         <span class="muted small" id="items-count"></span>
       </div>
       <div class="controls">
