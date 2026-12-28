@@ -1,164 +1,352 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Nepal Election Intelligence — NEI Social Intelligence</title>
-<meta name="description" content="Nepal Election Intelligence (NEI): permitted public conversation from news RSS, YouTube, Bluesky and Mastodon — party mentions, issues, Nepali sentiment, geography and data quality. Sentiment is not voter intention.">
-<meta property="og:title" content="Nepal Election Intelligence — NEI Social Intelligence">
-<meta property="og:description" content="Live public-conversation intelligence for Nepal elections from permitted sources only. Online sentiment is not voter intention.">
-<meta property="og:type" content="website">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-:root{--bg:#070d1f;--card:#0d1526;--card2:#101a30;--text:#e8edf7;--muted:#94a3c0;--border:#1e2a47;--link:#38bdf8}
-*{box-sizing:border-box}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 500px at 20% -10%,#12224d 0,transparent 60%),radial-gradient(900px 500px at 90% -10%,#2a1245 0,transparent 55%),var(--bg);color:var(--text);margin:0;padding:20px}
-.wrap{max-width:1180px;margin:auto}
-.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 8px 30px rgba(0,0,0,.45)}
-h1{margin:0 0 4px;font-size:1.6rem;letter-spacing:.02em} .cc{font-size:.72rem;letter-spacing:.28em;color:#22d3ee;border:1px solid #22d3ee66;border-radius:999px;padding:4px 10px;vertical-align:middle;white-space:nowrap}
-h2{margin:0 0 12px;font-size:1.12rem} h3{margin:14px 0 6px;font-size:1rem;color:#c7d2e8}
-.muted{color:var(--muted)} .small{font-size:.82rem}
-table{width:100%;border-collapse:collapse;font-size:.9rem;display:block;overflow-x:auto}
-th,td{text-align:left;padding:8px;border-bottom:1px solid var(--border);vertical-align:top}
-th{color:#9fb4d8;text-transform:uppercase;font-size:.72rem;letter-spacing:.08em}
-.badge{padding:2px 9px;border-radius:999px;font-size:.78rem;background:#334155;color:#e2e8f0;white-space:nowrap}
-.st-ok{background:#065f46;color:#6ee7b7} .st-partial{background:#713f12;color:#fcd34d} .st-error{background:#7f1d1d;color:#fca5a5}
-.st-not_configured{background:#1e293b;color:#94a3b8} .st-never_run{background:#1e293b;color:#94a3b8}
-.bar-row{display:flex;align-items:center;gap:8px;margin:5px 0}
-.bar-label{width:220px;text-align:right;font-size:.88rem} .bar-track{flex:1;background:#16223f;border-radius:6px;height:15px;overflow:hidden}
-.bar{display:block;height:15px;border-radius:6px} .bar-val{width:48px;font-size:.88rem}
-.stack{width:100%;background:#16223f;border-radius:6px;overflow:hidden;line-height:0}
-.disclaimer{border:1px solid #f43f5e;background:rgba(244,63,94,.10);color:#fecdd3;border-radius:14px;padding:15px 16px;margin:14px 0;font-weight:600}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px} .grid>.card{margin:0}
-.grid{margin:14px 0}
-.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0}
-.kpi{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:16px;padding:16px;box-shadow:0 0 24px -6px var(--accent)}
-.kpi-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.kpi-label{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.pill{font-size:.64rem;letter-spacing:.14em;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 8px}
-.kpi-value{font-size:2.1rem;font-weight:800;margin-top:10px}
-.donut-wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.donut{width:190px;height:190px;flex:none}
-.donut-total{fill:#e8edf7;font-size:30px;font-weight:800} .donut-sub{fill:#94a3c0;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
-.legend{flex:1;min-width:180px} .legend-row{display:flex;align-items:center;gap:9px;margin:9px 0;font-size:.95rem}
-.dot{width:12px;height:12px;border-radius:50%;flex:none} .legend-name{flex:1;color:#c7d2e8}
-.warn-label{color:#fda4af;font-weight:700;font-size:.85rem;margin:0 0 12px}
-.rank-row{display:flex;align-items:center;gap:10px;margin:8px 0}
-.rank-name{width:190px;text-align:right;font-size:.88rem;color:#c7d2e8}
-.rank-track{flex:1;background:#16223f;border-radius:8px;height:24px;overflow:hidden}
-.rank-bar{display:flex;align-items:center;justify-content:flex-end;height:24px;border-radius:8px;padding-right:9px;font-size:.8rem;font-weight:700;color:#0b1120;min-width:38px}
-.rank-pct{width:52px;font-size:.86rem;color:var(--muted)}
-.feed{list-style:none;padding:0;margin:0}
-.feed-item{display:flex;gap:11px;padding:10px 0;border-bottom:1px solid var(--border)}
-.feed-item:last-child{border-bottom:none}
-.feed-dot{width:9px;height:9px;border-radius:50%;background:#22d3ee;box-shadow:0 0 10px #22d3ee;flex:none;margin-top:7px}
-li{margin:6px 0} a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
-@media(max-width:900px){.kpi-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.bar-label{width:120px}.rank-name{width:110px}body{padding:12px}}
-@media(max-width:480px){.kpi-grid{grid-template-columns:1fr}.kpi-value{font-size:1.8rem}}
-</style></head><body><div class="wrap">
-<h1>🇳🇵 Nepal Election Intelligence <span class="cc">COMMAND CENTER</span> <a class="cc" href="2027.html">2026 results · 2027 elections →</a></h1>
-<p class="muted">Social &amp; News Intelligence Dashboard · generated 2026-12-28T15:39:54+00:00 ·
-permitted public sources only (official APIs / RSS / GDELT) · 24/7 monitoring, collection every 1–6h per platform limits</p>
-<div class="disclaimer">⚠️ Social media and news sentiment is NOT voter intention. People posting online are not a representative sample of Nepal&#x27;s voters. NEI tracks public conversation from permitted sources only and must never be used alone to predict election results.</div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Nepal Election Intelligence — NEI Social Intelligence</title>
+  <meta name="description" content="Nepal Election Intelligence (NEI): permitted public conversation from news RSS, YouTube, Bluesky and Mastodon — party mentions, issues, Nepali sentiment, geography and data quality. Sentiment is not voter intention.">
+  <meta property="og:title" content="Nepal Election Intelligence — NEI Social Intelligence">
+  <meta property="og:description" content="Live public-conversation intelligence for Nepal elections from permitted sources only. Online sentiment is not voter intention.">
+  <meta property="og:type" content="website">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/nei.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-flag" aria-hidden="true">🇳🇵</span>
+        <span class="brand-title">Nepal Election Intelligence</span>
+        <span class="brand-pill">Command Center</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link active" href="index.html">Live Dashboard</a>
+        <a class="nav-link" href="2027.html">2026 Results &amp; 2027 Elections</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="kpi-grid"><div class="kpi" style="--accent:#22d3ee"><div class="kpi-top"><span class="kpi-label">Total items collected</span><span class="pill">LIVE</span></div><div class="kpi-value">6,073</div></div><div class="kpi" style="--accent:#34d399"><div class="kpi-top"><span class="kpi-label">Platforms live</span><span class="pill">ACTIVE</span></div><div class="kpi-value">6/15</div></div><div class="kpi" style="--accent:#f59e0b"><div class="kpi-top"><span class="kpi-label">People&#x27;s voice items</span><span class="pill">PEOPLE</span></div><div class="kpi-value">268</div></div><div class="kpi" style="--accent:#f43f5e"><div class="kpi-top"><span class="kpi-label">People need-language items</span><span class="pill">NEEDS</span></div><div class="kpi-value">8</div></div></div>
-<div class="grid">
-<div class="card"><h2>People's Voice layers</h2>
-<p class="muted small">News, people and creator content — always separate, never mixed.</p>
-<div class="donut-wrap"><svg viewBox="0 0 180 180" class="donut" role="img" aria-label="People's Voice layers donut"><circle cx="90" cy="90" r="70" fill="none" stroke="#1e2a47" stroke-width="26"/><circle cx="90" cy="90" r="70" fill="none" stroke="#22d3ee" stroke-width="26" stroke-dasharray="379.9 439.8" stroke-dashoffset="-0.0" transform="rotate(-90 90 90)"/><circle cx="90" cy="90" r="70" fill="none" stroke="#f59e0b" stroke-width="26" stroke-dasharray="19.4 439.8" stroke-dashoffset="-379.9" transform="rotate(-90 90 90)"/><circle cx="90" cy="90" r="70" fill="none" stroke="#a78bfa" stroke-width="26" stroke-dasharray="40.5 439.8" stroke-dashoffset="-399.3" transform="rotate(-90 90 90)"/><text x="90" y="86" text-anchor="middle" class="donut-total">6,062</text><text x="90" y="106" text-anchor="middle" class="donut-sub">layered items</text></svg><div class="legend"><div class="legend-row"><span class="dot" style="background:#22d3ee"></span><span class="legend-name">News</span><strong>5,236</strong><span class="muted">86.4%</span></div><div class="legend-row"><span class="dot" style="background:#f59e0b"></span><span class="legend-name">People</span><strong>268</strong><span class="muted">4.4%</span></div><div class="legend-row"><span class="dot" style="background:#a78bfa"></span><span class="legend-name">Creator</span><strong>558</strong><span class="muted">9.2%</span></div><div class="legend-row"><span class="dot" style="background:#64748b"></span><span class="legend-name">Other</span><strong>0</strong><span class="muted">0.0%</span></div></div></div></div>
-<div class="card"><h2>Top mentioned parties</h2>
-<p class="warn-label">Mention volume only — NOT votes, NOT voter intention</p>
-<div class="rank-row"><span class="rank-name">Nepali Congress</span><span class="rank-track"><span class="rank-bar" style="width:100%;background:#f43f5e">389</span></span><span class="rank-pct">42.9%</span></div><div class="rank-row"><span class="rank-name">Rastriya Swatantra Party</span><span class="rank-track"><span class="rank-bar" style="width:60%;background:#38bdf8">232</span></span><span class="rank-pct">25.6%</span></div><div class="rank-row"><span class="rank-name">CPN (Unified Marxist-Leninist)</span><span class="rank-track"><span class="rank-bar" style="width:44%;background:#818cf8">172</span></span><span class="rank-pct">19.0%</span></div><div class="rank-row"><span class="rank-name">Rastriya Prajatantra Party</span><span class="rank-track"><span class="rank-bar" style="width:15%;background:#f59e0b">60</span></span><span class="rank-pct">6.6%</span></div><div class="rank-row"><span class="rank-name">Janata Samajwadi Party</span><span class="rank-track"><span class="rank-bar" style="width:9%;background:#34d399">36</span></span><span class="rank-pct">4.0%</span></div><div class="rank-row"><span class="rank-name">Janamat Party</span><span class="rank-track"><span class="rank-bar" style="width:3%;background:#e879f9">10</span></span><span class="rank-pct">1.1%</span></div><div class="rank-row"><span class="rank-name">CPN (Maoist Centre)</span><span class="rank-track"><span class="rank-bar" style="width:3%;background:#fbbf24">7</span></span><span class="rank-pct">0.8%</span></div><div class="rank-row"><span class="rank-name">Nagarik Unmukti Party</span><span class="rank-track"><span class="rank-bar" style="width:3%;background:#94a3b8">1</span></span><span class="rank-pct">0.1%</span></div>
-<p class="muted small">Share of party mentions in collected permitted content.</p></div>
-</div>
-<div class="card"><h2>🔴 Live activity feed</h2><ul class="feed"><li class="feed-item"><span class="feed-dot"></span><div><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZRGRWTEw5cFl3V3FkSFZvU1NOVHRMaE84TWI5U1M1NjEtR3RQZFJ0c0pvWmtxdm4xZkE5RkZuMGVXcXJWbHNBbkxOS1dwOEJXOXc?oc=5" target="_blank" rel="noopener">Sad News: Bhishmaraj Angdembe, Nepali Congress Parliamentary Party Leader, has lost his mother. #News - Instagram</a><br><span class="muted small">social_discovery · Discovery: Instagram · 2026-12-28T14:06:11+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.ratopati.com/story/614784/instructions-to-remove-neck-seal-on-drinking-water-bottles-and-jars-recycled-water-to-be-discontinued-after-35-days" target="_blank" rel="noopener">पिउने पानीको बोतल र जारमा ‘नेक–सिल’ हटाउन निर्देशन, रि–साइकल पानी ३५ दिनपछि बन्द हुने</a><br><span class="muted small">news_rss · Ratopati · 2026-12-28T13:37:21+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.ratopati.com/story/614783/only-two-out-of-55-approved-projects-are-operational-965-percent-of-investment-is-stranded" target="_blank" rel="noopener">स्वीकृत ५५ आयोजनामध्ये दुई वटा मात्रै सञ्चालनमा, ९६.५ प्रतिशत लगानी अलपत्र</a><br><span class="muted small">news_rss · Ratopati · 2026-12-28T13:29:05+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.ratopati.com/story/614782/capital-max-had-filed-a-complaint-against-inam-for-fraud-of-rs-15-crore" target="_blank" rel="noopener">क्यापिटल म्याक्सले दिएको थियो इनमविरूद्ध १ करोड ५ लाख ठगीको जाहेरी</a><br><span class="muted small">news_rss · Ratopati · 2026-12-28T13:28:06+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.setopati.com/politics/405883" target="_blank" rel="noopener">पूर्वप्रधानन्यायाधीश चोलेन्द्रशमशेर र सुशील भट्टबीच सन्देश आदानप्रदान गर्थेँ– इनम सापकोटाको बयान</a><br><span class="muted small">news_rss · Setopati · 2026-12-28T13:23:10+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.setopati.com/politics/405884" target="_blank" rel="noopener">इनम फिक्सर, चोलेन्द्र स्याडो अपरेटर भनिएको मुद्दामा कसको भूमिका के?</a><br><span class="muted small">news_rss · Setopati · 2026-12-28T13:22:00+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.ratopati.com/story/614781/agreement-reached-on-sugarcane-price-fixing-and-task-force-formation-protest-withdrawn" target="_blank" rel="noopener">समर्थन मूल्यमा थप रकम दिने सहमति, उखु किसानको आन्दोलन फिर्ता</a><br><span class="muted small">news_rss · Ratopati · 2026-12-28T13:15:47+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.setopati.com/social/405865" target="_blank" rel="noopener">व्यवसायी दीपक मल्होत्राविरूद्ध भ्रष्टाचार मुद्दा दायर</a><br><span class="muted small">news_rss · Setopati · 2026-12-28T13:12:00+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://english.khabarhub.com/2026/28/581309/" target="_blank" rel="noopener">RSP lawmaker calls for probe into Education Minister over alleged Rs. 5 crore deal</a><br><span class="muted small">news_rss · Khabarhub (EN) · 2026-12-28T13:10:20+00:00</span></div></li><li class="feed-item"><span class="feed-dot"></span><div><a href="https://www.ratopati.com/story/614780/inam-sapkota-accused-of-laundering-rs-8112-crore" target="_blank" rel="noopener">इनम सापकोटाले ८ करोड १२ लाख सम्पत्ति शुद्धीकरण गरेको आरोप</a><br><span class="muted small">news_rss · Ratopati · 2026-12-28T13:10:04+00:00</span></div></li></ul></div>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Public Conversation &amp; Election Intelligence</h1>
+      <div class="hero-meta" id="hero-meta">
+        <span><span class="status-dot warn"></span>Snapshot 2026-12-28 15:39 UTC</span>
+        <span>Permitted public sources only (official APIs / RSS / GDELT)</span>
+        <span>6 ok · 1 error · 8 not configured</span>
+      </div>
+      <nav class="jump-nav" aria-label="Sections">
+        <a href="#overview">Overview</a>
+        <a href="#peoples-voice">People's Voice</a>
+        <a href="#platforms">1. Platforms</a>
+        <a href="#mentions">2. Parties &amp; Leaders</a>
+        <a href="#sentiment">3. Sentiment</a>
+        <a href="#issues">4. Issues &amp; Spikes</a>
+        <a href="#geography">5. Geography</a>
+        <a href="#trends">6. Daily Trends</a>
+        <a href="#coverage">7. Coverage &amp; Quality</a>
+        <a href="#latest">8. Latest Feed</a>
+      </nav>
+    </section>
 
+    <div class="disclaimer" id="disclaimer-box">
+      ⚠️ Social media and news sentiment is NOT voter intention. People posting online are not a representative sample of Nepal's voters. NEI tracks public conversation from permitted sources only and must never be used alone to predict election results.
+    </div>
+    <div class="callout warn" id="load-notice" hidden></div>
 
-<div class="card"><h2>🗣️ People's Voice — what public needs &amp; lacks</h2>
-<p class="muted small">People layer = public posts/comments (YouTube comments, Bluesky, Mastodon, Reddit, Telegram public channels, plus hand-picked posts supplied manually — not representative). News layer = RSS/GDELT. They are shown separately and never mixed: news decides topics, people express needs. Wada is shown only when explicitly stated in the text with a district. Aggregate only, no author profiling; conversation volume is not voter intention.</p>
-<p>People layer: <strong>268</strong> items ·
-News layer: <strong>5236</strong> ·
-Creator videos: <strong>558</strong> ·
-People items expressing need/lacking: <strong>8</strong></p>
-<div class="grid">
-<div><h3>Top needs (people, need-language)</h3><div class="bar-row"><span class="bar-label">Electricity</span><span class="bar-track"><span class="bar" style="width:100%;background:#c8102e"></span></span><span class="bar-val">1</span></div>
-<h3>People talking issues</h3><div class="bar-row"><span class="bar-label">Corruption</span><span class="bar-track"><span class="bar" style="width:100%;background:#1a9850"></span></span><span class="bar-val">4</span></div><div class="bar-row"><span class="bar-label">Agriculture</span><span class="bar-track"><span class="bar" style="width:100%;background:#1a9850"></span></span><span class="bar-val">4</span></div><div class="bar-row"><span class="bar-label">Jobs / employment</span><span class="bar-track"><span class="bar" style="width:50%;background:#1a9850"></span></span><span class="bar-val">2</span></div><div class="bar-row"><span class="bar-label">Roads / bridges</span><span class="bar-track"><span class="bar" style="width:50%;background:#1a9850"></span></span><span class="bar-val">2</span></div><div class="bar-row"><span class="bar-label">Citizenship</span><span class="bar-track"><span class="bar" style="width:25%;background:#1a9850"></span></span><span class="bar-val">1</span></div><div class="bar-row"><span class="bar-label">Electricity</span><span class="bar-track"><span class="bar" style="width:25%;background:#1a9850"></span></span><span class="bar-val">1</span></div></div>
-<div><h3>News talking issues (separate)</h3><div class="bar-row"><span class="bar-label">Roads / bridges</span><span class="bar-track"><span class="bar" style="width:100%;background:#8a8d93"></span></span><span class="bar-val">261</span></div><div class="bar-row"><span class="bar-label">Development</span><span class="bar-track"><span class="bar" style="width:100%;background:#8a8d93"></span></span><span class="bar-val">260</span></div><div class="bar-row"><span class="bar-label">Health</span><span class="bar-track"><span class="bar" style="width:87%;background:#8a8d93"></span></span><span class="bar-val">227</span></div><div class="bar-row"><span class="bar-label">Education</span><span class="bar-track"><span class="bar" style="width:67%;background:#8a8d93"></span></span><span class="bar-val">175</span></div><div class="bar-row"><span class="bar-label">Agriculture</span><span class="bar-track"><span class="bar" style="width:46%;background:#8a8d93"></span></span><span class="bar-val">120</span></div><div class="bar-row"><span class="bar-label">Jobs / employment</span><span class="bar-track"><span class="bar" style="width:21%;background:#8a8d93"></span></span><span class="bar-val">54</span></div><div class="bar-row"><span class="bar-label">Corruption</span><span class="bar-track"><span class="bar" style="width:19%;background:#8a8d93"></span></span><span class="bar-val">50</span></div><div class="bar-row"><span class="bar-label">Drinking water</span><span class="bar-track"><span class="bar" style="width:16%;background:#8a8d93"></span></span><span class="bar-val">43</span></div><div class="bar-row"><span class="bar-label">Electricity</span><span class="bar-track"><span class="bar" style="width:15%;background:#8a8d93"></span></span><span class="bar-val">38</span></div><div class="bar-row"><span class="bar-label">Inflation / prices</span><span class="bar-track"><span class="bar" style="width:14%;background:#8a8d93"></span></span><span class="bar-val">37</span></div><div class="bar-row"><span class="bar-label">Citizenship</span><span class="bar-track"><span class="bar" style="width:5%;background:#8a8d93"></span></span><span class="bar-val">13</span></div><div class="bar-row"><span class="bar-label">Migration</span><span class="bar-track"><span class="bar" style="width:2%;background:#8a8d93"></span></span><span class="bar-val">2</span></div>
-<h3>Rising issues — people, 7d</h3><ul><li><strong>Agriculture</strong>: 3 this week vs 1 prior week (people layer)</li></ul></div>
-</div>
-<h3>By province (people layer)</h3><table><tr><th>Place</th><th>People items</th><th>Need items</th><th>Top issues</th></tr><tr><td>Bagmati</td><td>3</td><td>0</td><td>—</td></tr><tr><td>Koshi</td><td>2</td><td>0</td><td>—</td></tr><tr><td>Sudurpashchim</td><td>1</td><td>0</td><td>—</td></tr><tr><td>Gandaki</td><td>1</td><td>0</td><td>—</td></tr></table>
-<h3>By district (people layer)</h3><table><tr><th>Place</th><th>People items</th><th>Need items</th><th>Top issues</th></tr><tr><td>Kathmandu</td><td>3</td><td>0</td><td>—</td></tr><tr><td>Jhapa</td><td>1</td><td>0</td><td>—</td></tr><tr><td>Kailali</td><td>1</td><td>0</td><td>—</td></tr><tr><td>Tanahun</td><td>1</td><td>0</td><td>—</td></tr></table>
-<h3>By wada / ward (people layer, explicitly stated only)</h3><p class="muted">No explicit place mentions in people-layer items yet.</p>
-<h3>Sample public words (need-language, no author shown)</h3><ul><li>“Yo kadapi huna sakdaina maushamle kahile bijuli ko prabhav pardaina yo aadhunik shikxiq computer internet mobile science technology ko yug ho yo desh vitra raheka sarkari nikayeharuko kamjori ho harek”<br><span class="muted">youtube · Electricity · <a href="https://www.youtube.com/watch?v=whJ7eB5cwK0&amp;lc=Ugy6TT0yVAomwrW0Ei14AaABAg" target="_blank" rel="noopener">source</a></span></li><li>“को हो ओली अलग अलग चुनाव माग्ने? हाम्रो काम छैन घरीघरी लाईन बसेर एमाले जस्तो फटाहा दललाई भोट नहाल्न? हाम्रो दैनिक खर्च एमालेले व्योहोर्ने हो? जाबो कामनपाले दरवार मार्गमा फोहोर गरे वापत जरिवाना गरेको डे”<br><span class="muted">youtube · <a href="https://www.youtube.com/watch?v=gzQO-mvyCpA&amp;lc=UgxcbQoyipi-gtGCv1F4AaABAg" target="_blank" rel="noopener">source</a></span></li><li>“अब ओलिको नाम सुन्न मन छैन ।”<br><span class="muted">youtube · <a href="https://www.youtube.com/watch?v=gzQO-mvyCpA&amp;lc=UgwYrMI1LPEVW_RrEAp4AaABAg" target="_blank" rel="noopener">source</a></span></li><li>“Lack of the poverty ❤❤❤”<br><span class="muted">youtube · <a href="https://www.youtube.com/watch?v=SDEgUpO0U90&amp;lc=UgzX0Fm0B0UR7lh29H14AaABAg" target="_blank" rel="noopener">source</a></span></li><li>“हाव दारी प्रशाई बाट जन्तालाई केही फाईदा भको छैन🙊”<br><span class="muted">youtube · <a href="https://www.youtube.com/watch?v=A9U9McdykgU&amp;lc=UgxT3-58e6opKYTWgrp4AaABAg" target="_blank" rel="noopener">source</a></span></li><li>“देशकाे समस्यानै पुरानाहरुहाे।”<br><span class="muted">youtube · <a href="https://www.youtube.com/watch?v=NkDQL6QGB_c&amp;lc=UgzYtK8AhC5MFE4sWtt4AaABAg" target="_blank" rel="noopener">source</a></span></li><li>“तिमीहरु आफुलाई कानून को विद्यार्थी हौं भन्छौ, यतिका वर्ष सम्म कानून बनाउने ठाँउमा बसेर काम गरेका छौ। तिमीहरूले नै बनाएको दल दर्ता सम्बन्धि कानूनले उही नाम भएको दोश्रो दल दर्ता हुन नसक्ने व्यवस्था थाह ”<br><span class="muted">youtube · <a href="https://www.youtube.com/watch?v=NkDQL6QGB_c&amp;lc=UgzURM8ga8FIbJ7A-jx4AaABAg" target="_blank" rel="noopener">source</a></span></li><li>“🗳️ तपाईंको वडाको सबैभन्दा ठूलो समस्या के हो? वडा नम्बर र पालिकासहित लेख्नुहोस्। शिष्ट भाषा प्रयोग गरौँ। 👇”<br><span class="muted">youtube · <a href="https://www.youtube.com/watch?v=eXSc9Baks-E&amp;lc=UgznN0w-x_mlWOCBAiR4AaABAg" target="_blank" rel="noopener">source</a></span></li></ul>
-</div>
+    <!-- Overview KPIs -->
+    <section id="overview" aria-label="Key metrics">
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi" style="--accent:#22d3ee">
+          <div class="kpi-top"><span class="kpi-label">Total items collected</span><span class="pill">LIVE</span></div>
+          <div class="kpi-value">6,073</div>
+          <div class="kpi-sub">86.4% dedupe rate</div>
+        </div>
+        <div class="kpi" style="--accent:#34d399">
+          <div class="kpi-top"><span class="kpi-label">Platforms ok</span><span class="pill">1 ERR</span></div>
+          <div class="kpi-value">6/15</div>
+          <div class="kpi-sub">5 collecting data · 8 awaiting credentials</div>
+        </div>
+        <div class="kpi" style="--accent:#f59e0b">
+          <div class="kpi-top"><span class="kpi-label">People's voice items</span><span class="pill">PEOPLE</span></div>
+          <div class="kpi-value">268</div>
+          <div class="kpi-sub">Separate from 5,236 news &amp; 558 creator</div>
+        </div>
+        <div class="kpi" style="--accent:#f43f5e">
+          <div class="kpi-top"><span class="kpi-label">People need-language</span><span class="pill">NEEDS</span></div>
+          <div class="kpi-value">8</div>
+          <div class="kpi-sub">News: 262 · Creator: 55</div>
+        </div>
+      </div>
 
-<div class="card"><h2>1. Platform-wise data collection status</h2>
-<table><tr><th>Platform</th><th>Availability</th><th>Status</th><th>Interval</th><th>Items</th><th>Last run</th><th>Detail</th></tr>
-<tr><td><strong>News websites (RSS)</strong><br><span class="muted">RSS feeds / permitted APIs</span></td><td>Often freely accessible<br><span class="muted">Free access: Many free</span></td><td><span class="badge st-ok">ok</span></td><td>1h</td><td>5173</td><td>2026-12-28T13:40:07+00:00<br><span class="muted">next due 2026-12-28T14:40:07+00:00</span></td><td class="small">Ratopati: ok (30 items)<br>Nepali Times: ok (30 items)<br>Online Khabar (EN): ok (20 items)<br>Khabarhub (EN): ok (12 items)<br>Setopati: ok (5 items)<br>Ujyalo Online: ok (5 items)<br>Google News: Nepal election: ok (100 items)<br>Google News: नेपाल निर्वाचन: ok (18 items)</td></tr><tr><td><strong>YouTube</strong><br><span class="muted">YouTube Data API v3 (search.list)</span></td><td>Available with quota limits<br><span class="muted">Free access: Quota-limited</span></td><td><span class="badge st-ok">ok</span></td><td>1h</td><td>372</td><td>2026-12-28T11:22:04+00:00<br><span class="muted">next due 2026-12-28T12:22:04+00:00</span></td><td class="small">Needs: YOUTUBE_API_KEY</td></tr><tr><td><strong>Facebook</strong><br><span class="muted">Meta Graph API (Page posts)</span></td><td>Restricted permissions<br><span class="muted">Free access: Restricted</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T14:39:44+00:00<br><span class="muted">next due 2026-12-28T20:39:44+00:00</span></td><td class="small">Needs: META_ACCESS_TOKEN, FB_PAGE_IDS</td></tr><tr><td><strong>Instagram</strong><br><span class="muted">Instagram Graph API (media)</span></td><td>Restricted permissions<br><span class="muted">Free access: Restricted</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T12:39:44+00:00<br><span class="muted">next due 2026-12-28T18:39:44+00:00</span></td><td class="small">Needs: META_ACCESS_TOKEN, IG_USER_IDS</td></tr><tr><td><strong>X (Twitter)</strong><br><span class="muted">X API v2 recent search</span></td><td>API access may require payment<br><span class="muted">Free access: Plan-dependent</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T12:39:44+00:00<br><span class="muted">next due 2026-12-28T18:39:44+00:00</span></td><td class="small">Needs: X_BEARER_TOKEN</td></tr><tr><td><strong>TikTok</strong><br><span class="muted">TikTok Research API (video query)</span></td><td>Restricted eligibility<br><span class="muted">Free access: Eligibility restricted</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T10:39:44+00:00<br><span class="muted">next due 2026-12-28T16:39:44+00:00</span></td><td class="small">Needs: TIKTOK_RESEARCH_TOKEN</td></tr><tr><td><strong>Telegram</strong><br><span class="muted">Telethon (MTProto, read-only public channels) or Telegram Bot API (getUpdates)</span></td><td>Public-channel access subject to rules<br><span class="muted">Free access: Generally available, with limits</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T10:39:44+00:00<br><span class="muted">next due 2026-12-28T16:39:44+00:00</span></td><td class="small">Needs: TELEGRAM_API_ID+TELEGRAM_API_HASH+TELEGRAM_CHANNELS or TELEGRAM_BOT_TOKEN</td></tr><tr><td><strong>Reddit</strong><br><span class="muted">Reddit API (OAuth client-credentials, subreddit search)</span></td><td>Subject to API terms<br><span class="muted">Free access: Subject to access rules</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T12:39:44+00:00<br><span class="muted">next due 2026-12-28T18:39:44+00:00</span></td><td class="small">Needs: REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USER_AGENT</td></tr><tr><td><strong>News monitoring (GDELT)</strong><br><span class="muted">GDELT DOC 2.0 API (ArtList, JSON)</span></td><td>Many news sources free; GDELT is a free public API<br><span class="muted">Free access: Free public API</span></td><td><span class="badge st-error">error</span></td><td>1h</td><td>63</td><td>2026-12-28T13:40:21+00:00<br><span class="muted">next due 2026-12-28T14:40:21+00:00</span></td><td class="small">HTTP Error 429: Too Many Requests</td></tr><tr><td><strong>Bluesky</strong><br><span class="muted">AT Protocol public AppView search (app.bsky.feed.searchPosts)</span></td><td>Public endpoints available<br><span class="muted">Free access: Public endpoints</span></td><td><span class="badge st-ok">ok</span></td><td>1h</td><td>61</td><td>2026-12-28T14:39:49+00:00<br><span class="muted">next due 2026-12-28T15:39:49+00:00</span></td><td class="small"></td></tr><tr><td><strong>Mastodon</strong><br><span class="muted">Instance public APIs (hashtag timeline / search)</span></td><td>Depends on instance<br><span class="muted">Free access: Depends on instance</span></td><td><span class="badge st-ok">ok</span></td><td>6h</td><td>4</td><td>2026-12-28T08:39:54+00:00<br><span class="muted">next due 2026-12-28T14:39:54+00:00</span></td><td class="small"></td></tr><tr><td><strong>Harken (external social listening)</strong><br><span class="muted">Optional external-source adapter: CSV/JSON export importer</span></td><td>Third-party subscription tool; access by Rajiv&#x27;s subscription<br><span class="muted">Free access: Paid subscription (external)</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T08:39:54+00:00<br><span class="muted">next due 2026-12-28T14:39:54+00:00</span></td><td class="small"></td></tr><tr><td><strong>Social Explorer (external research/topics)</strong><br><span class="muted">Optional external-source adapter: CSV/JSON export importer</span></td><td>Third-party subscription tool; access by Rajiv&#x27;s subscription<br><span class="muted">Free access: Paid subscription (external)</span></td><td><span class="badge st-not_configured">not_configured</span></td><td>6h</td><td>0</td><td>2026-12-28T08:39:54+00:00<br><span class="muted">next due 2026-12-28T14:39:54+00:00</span></td><td class="small"></td></tr><tr><td><strong>Social discovery (Google News RSS)</strong><br><span class="muted">Google News RSS search (site: queries for facebook.com / tiktok.com / instagram.com / x.com)</span></td><td>Free public RSS<br><span class="muted">Free access: Free public RSS</span></td><td><span class="badge st-ok">ok</span></td><td>6h</td><td>400</td><td>2026-12-28T15:22:58+00:00<br><span class="muted">next due 2026-12-28T21:22:58+00:00</span></td><td class="small">Discovery: Facebook: ok (100 items)<br>Discovery: TikTok: ok (100 items)<br>Discovery: Instagram: ok (100 items)<br>Discovery: X: ok (100 items)</td></tr><tr><td><strong>Manual intake (supplied posts)</strong><br><span class="muted">User-supplied public posts via nepal-social-intake skill CSV importer</span></td><td>Manual; posts Rajiv supplies by screenshot/text<br><span class="muted">Free access: Free (manual)</span></td><td><span class="badge st-ok">ok</span></td><td>6h</td><td>0</td><td>2026-12-28T15:38:41+00:00<br><span class="muted">next due 2026-12-28T21:38:41+00:00</span></td><td class="small"></td></tr></table>
-<p class="muted small">Architecture: Harken (social listening) + Social Explorer (research/topics) + Official APIs (authorized collection) + RSS/GDELT (news monitoring) → Python + Nepali NLP + optional local AI (Ollama) → PostgreSQL/PostGIS (SQLite MVP now). NEI is not built around any one listening app. Restricted platforms stay <em>not_configured</em> until credentials/eligibility exist — no data is invented for them.</p></div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>People's Voice layers</h2>
+              <p class="muted small" style="margin:4px 0 0">News, people and creator content — always separate, never mixed.</p>
+            </div>
+          </div>
+          <div id="donut-panel">
+            <div class="donut-wrap">
+              <svg viewBox="0 0 180 180" class="donut" role="img" aria-label="People's Voice layers donut">
+                <circle cx="90" cy="90" r="70" fill="none" stroke="#1e2a47" stroke-width="26"/>
+                <circle cx="90" cy="90" r="70" fill="none" stroke="#22d3ee" stroke-width="26" stroke-dasharray="379.9 439.8" stroke-dashoffset="0" transform="rotate(-90 90 90)"/>
+                <circle cx="90" cy="90" r="70" fill="none" stroke="#f59e0b" stroke-width="26" stroke-dasharray="19.4 439.8" stroke-dashoffset="-379.9" transform="rotate(-90 90 90)"/>
+                <circle cx="90" cy="90" r="70" fill="none" stroke="#a78bfa" stroke-width="26" stroke-dasharray="40.5 439.8" stroke-dashoffset="-399.3" transform="rotate(-90 90 90)"/>
+                <text x="90" y="86" text-anchor="middle" class="donut-total">6,062</text>
+                <text x="90" y="106" text-anchor="middle" class="donut-sub">layered items</text>
+              </svg>
+              <div class="legend">
+                <div class="legend-row"><span class="dot" style="background:#22d3ee"></span><span class="legend-name">News</span><strong>5,236</strong><span class="muted small">86.4%</span></div>
+                <div class="legend-row"><span class="dot" style="background:#f59e0b"></span><span class="legend-name">People</span><strong>268</strong><span class="muted small">4.4%</span></div>
+                <div class="legend-row"><span class="dot" style="background:#a78bfa"></span><span class="legend-name">Creator</span><strong>558</strong><span class="muted small">9.2%</span></div>
+                <div class="legend-row"><span class="dot" style="background:#64748b"></span><span class="legend-name">Other</span><strong>0</strong><span class="muted small">0.0%</span></div>
+                <p class="muted tiny" style="margin:10px 0 0">11 spam-flagged items excluded from layer totals.</p>
+              </div>
+            </div>
+          </div>
+        </div>
 
-<div class="grid">
-<div class="card"><h2>2. Party &amp; candidate public mention trends</h2>
-<h3>Parties</h3><div class="bar-row"><span class="bar-label">Nepali Congress</span><span class="bar-track"><span class="bar" style="width:100%;background:#c8102e"></span></span><span class="bar-val">389</span></div><div class="bar-row"><span class="bar-label">Rastriya Swatantra Party</span><span class="bar-track"><span class="bar" style="width:60%;background:#c8102e"></span></span><span class="bar-val">232</span></div><div class="bar-row"><span class="bar-label">CPN (Unified Marxist-Leninist)</span><span class="bar-track"><span class="bar" style="width:44%;background:#c8102e"></span></span><span class="bar-val">172</span></div><div class="bar-row"><span class="bar-label">Rastriya Prajatantra Party</span><span class="bar-track"><span class="bar" style="width:15%;background:#c8102e"></span></span><span class="bar-val">60</span></div><div class="bar-row"><span class="bar-label">Janata Samajwadi Party</span><span class="bar-track"><span class="bar" style="width:9%;background:#c8102e"></span></span><span class="bar-val">36</span></div><div class="bar-row"><span class="bar-label">Janamat Party</span><span class="bar-track"><span class="bar" style="width:3%;background:#c8102e"></span></span><span class="bar-val">10</span></div><div class="bar-row"><span class="bar-label">CPN (Maoist Centre)</span><span class="bar-track"><span class="bar" style="width:2%;background:#c8102e"></span></span><span class="bar-val">7</span></div><div class="bar-row"><span class="bar-label">Nagarik Unmukti Party</span><span class="bar-track"><span class="bar" style="width:2%;background:#c8102e"></span></span><span class="bar-val">1</span></div>
-<h3>Candidates / leaders</h3><div class="bar-row"><span class="bar-label">Balendra Shah</span><span class="bar-track"><span class="bar" style="width:100%;background:#003893"></span></span><span class="bar-val">349</span></div><div class="bar-row"><span class="bar-label">KP Sharma Oli</span><span class="bar-track"><span class="bar" style="width:34%;background:#003893"></span></span><span class="bar-val">119</span></div><div class="bar-row"><span class="bar-label">Sher Bahadur Deuba</span><span class="bar-track"><span class="bar" style="width:21%;background:#003893"></span></span><span class="bar-val">72</span></div><div class="bar-row"><span class="bar-label">Rabi Lamichhane</span><span class="bar-track"><span class="bar" style="width:19%;background:#003893"></span></span><span class="bar-val">65</span></div><div class="bar-row"><span class="bar-label">Pushpa Kamal Dahal</span><span class="bar-track"><span class="bar" style="width:18%;background:#003893"></span></span><span class="bar-val">64</span></div><div class="bar-row"><span class="bar-label">Gagan Thapa</span><span class="bar-track"><span class="bar" style="width:9%;background:#003893"></span></span><span class="bar-val">31</span></div><div class="bar-row"><span class="bar-label">Rajendra Lingden</span><span class="bar-track"><span class="bar" style="width:7%;background:#003893"></span></span><span class="bar-val">24</span></div><div class="bar-row"><span class="bar-label">Sushila Karki</span><span class="bar-track"><span class="bar" style="width:3%;background:#003893"></span></span><span class="bar-val">11</span></div><div class="bar-row"><span class="bar-label">Madhav Kumar Nepal</span><span class="bar-track"><span class="bar" style="width:2%;background:#003893"></span></span><span class="bar-val">4</span></div><div class="bar-row"><span class="bar-label">Upendra Yadav</span><span class="bar-track"><span class="bar" style="width:2%;background:#003893"></span></span><span class="bar-val">3</span></div><div class="bar-row"><span class="bar-label">CK Raut</span><span class="bar-track"><span class="bar" style="width:2%;background:#003893"></span></span><span class="bar-val">1</span></div>
-<p class="muted small">Mention counts in collected permitted content. Online mention volume ≠ vote share.</p></div>
+        <div class="card">
+          <h2>Top mentioned parties</h2>
+          <p class="warn-label" style="margin-top:4px">Mention volume only — NOT votes, NOT voter intention</p>
+          <div id="top-parties-bars">
+            <div class="rank-row"><span class="rank-name">Nepali Congress</span><span class="rank-track"><span class="rank-bar" style="width:100%;background:#f43f5e">389</span></span><span class="rank-pct">42.9%</span></div>
+            <div class="rank-row"><span class="rank-name">Rastriya Swatantra Party</span><span class="rank-track"><span class="rank-bar" style="width:60%;background:#38bdf8">232</span></span><span class="rank-pct">25.6%</span></div>
+            <div class="rank-row"><span class="rank-name">CPN (Unified Marxist-Leninist)</span><span class="rank-track"><span class="rank-bar" style="width:44%;background:#818cf8">172</span></span><span class="rank-pct">19.0%</span></div>
+            <div class="rank-row"><span class="rank-name">Rastriya Prajatantra Party</span><span class="rank-track"><span class="rank-bar" style="width:15%;background:#f59e0b">60</span></span><span class="rank-pct">6.6%</span></div>
+            <div class="rank-row"><span class="rank-name">Janata Samajwadi Party</span><span class="rank-track"><span class="rank-bar" style="width:9%;background:#34d399">36</span></span><span class="rank-pct">4.0%</span></div>
+          </div>
+          <p class="muted tiny" style="margin:10px 0 0">Share of party mentions in collected permitted content. <a href="#mentions">See full list + candidates ↓</a></p>
+        </div>
+      </div>
 
-<div class="card"><h2>4. Trending election topics / issues</h2>
-<div class="bar-row"><span class="bar-label">roads</span><span class="bar-track"><span class="bar" style="width:100%;background:#e6a817"></span></span><span class="bar-val">279</span></div><div class="bar-row"><span class="bar-label">development</span><span class="bar-track"><span class="bar" style="width:99%;background:#e6a817"></span></span><span class="bar-val">275</span></div><div class="bar-row"><span class="bar-label">health</span><span class="bar-track"><span class="bar" style="width:86%;background:#e6a817"></span></span><span class="bar-val">239</span></div><div class="bar-row"><span class="bar-label">education</span><span class="bar-track"><span class="bar" style="width:66%;background:#e6a817"></span></span><span class="bar-val">183</span></div><div class="bar-row"><span class="bar-label">agriculture</span><span class="bar-track"><span class="bar" style="width:54%;background:#e6a817"></span></span><span class="bar-val">152</span></div><div class="bar-row"><span class="bar-label">corruption</span><span class="bar-track"><span class="bar" style="width:34%;background:#e6a817"></span></span><span class="bar-val">95</span></div><div class="bar-row"><span class="bar-label">jobs</span><span class="bar-track"><span class="bar" style="width:30%;background:#e6a817"></span></span><span class="bar-val">84</span></div><div class="bar-row"><span class="bar-label">drinking_water</span><span class="bar-track"><span class="bar" style="width:22%;background:#e6a817"></span></span><span class="bar-val">61</span></div><div class="bar-row"><span class="bar-label">electricity</span><span class="bar-track"><span class="bar" style="width:20%;background:#e6a817"></span></span><span class="bar-val">55</span></div><div class="bar-row"><span class="bar-label">inflation</span><span class="bar-track"><span class="bar" style="width:14%;background:#e6a817"></span></span><span class="bar-val">39</span></div><div class="bar-row"><span class="bar-label">citizenship</span><span class="bar-track"><span class="bar" style="width:5%;background:#e6a817"></span></span><span class="bar-val">15</span></div><div class="bar-row"><span class="bar-label">migration</span><span class="bar-track"><span class="bar" style="width:2%;background:#e6a817"></span></span><span class="bar-val">4</span></div>
-<h3>Volume spike alerts (24h vs prior 24h)</h3><ul><li><strong>Balendra Shah</strong> (candidate): 144 mentions/24h vs 8 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>corruption</strong> (issue): 51 mentions/24h vs 0 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>Rastriya Swatantra Party</strong> (party): 36 mentions/24h vs 8 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>education</strong> (issue): 27 mentions/24h vs 3 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>Pushpa Kamal Dahal</strong> (candidate): 13 mentions/24h vs 2 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>inflation</strong> (issue): 11 mentions/24h vs 1 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>Sushila Karki</strong> (candidate): 8 mentions/24h vs 0 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>Rastriya Prajatantra Party</strong> (party): 7 mentions/24h vs 1 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li><li><strong>jobs</strong> (issue): 5 mentions/24h vs 1 prior. Conversation-volume spike in collected permitted sources; not a measure of voter intention.</li></ul></div>
-</div>
+      <div class="card">
+        <div class="card-head">
+          <h2>🔴 Live activity feed</h2>
+          <a class="small" href="#latest">Filter all 30 recent items ↓</a>
+        </div>
+        <ul class="feed" id="live-feed">
+          <li class="feed-item"><span class="feed-dot"></span><div class="feed-body"><span class="muted">Loading latest feed from <code>summary.json</code>…</span></div></li>
+        </ul>
+      </div>
+    </section>
 
-<div class="card"><h2>3 + 5. Sentiment trends — overall &amp; Nepali-language</h2>
-<h3>All collected content</h3><div class="stack"><span style="display:inline-block;height:18px;width:15.9%;background:#1a9850" title="positive"></span><span style="display:inline-block;height:18px;width:12.9%;background:#c8102e" title="negative"></span><span style="display:inline-block;height:18px;width:71.2%;background:#8a8d93" title="neutral"></span></div><p class="muted">positive: 967 (15.9%) · negative: 783 (12.9%) · neutral: 4323 (71.2%)</p>
-<h3>Nepali (Devanagari) only</h3><div class="stack"><span style="display:inline-block;height:18px;width:12.7%;background:#1a9850" title="positive"></span><span style="display:inline-block;height:18px;width:12.3%;background:#c8102e" title="negative"></span><span style="display:inline-block;height:18px;width:75.0%;background:#8a8d93" title="neutral"></span></div><p class="muted">positive: 529 (12.7%) · negative: 512 (12.3%) · neutral: 3115 (75.0%)</p>
-<h3>Romanized Nepali only</h3><div class="stack"><span style="display:inline-block;height:18px;width:0.0%;background:#1a9850" title="positive"></span><span style="display:inline-block;height:18px;width:0.0%;background:#c8102e" title="negative"></span><span style="display:inline-block;height:18px;width:100.0%;background:#8a8d93" title="neutral"></span></div><p class="muted">positive: 0 (0.0%) · negative: 0 (0.0%) · neutral: 1 (100.0%)</p>
-<p class="muted small">Transparent lexicon baseline (English + Devanagari + romanized Nepali word lists in
-config/watchlist.json) — NOT a trained ML model. Requires validation on a hand-labeled sample before
-published claims. Optional Ollama local-AI enrichment can be enabled by the operator; off by default.</p></div>
+    <!-- People's Voice -->
+    <section class="card" id="peoples-voice">
+      <h2>🗣️ People's Voice — what public needs &amp; lacks</h2>
+      <p class="muted small" style="margin:6px 0 12px">
+        People layer = public posts/comments (YouTube comments, Bluesky, Mastodon, Reddit, Telegram public channels, plus hand-picked posts supplied manually — not representative). News layer = RSS/GDELT. They are shown separately and never mixed: news decides topics, people express needs. Wada is shown only when explicitly stated in the text with a district. Aggregate only, no author profiling; conversation volume is not voter intention.
+      </p>
+      <div id="pv-summary"></div>
+      <div class="grid">
+        <div class="sub-card">
+          <h3>Top needs (people, need-language)</h3>
+          <div id="pv-top-needs"></div>
+          <h3 style="margin-top:18px">People talking issues</h3>
+          <div id="pv-people-issues"></div>
+          <h3 style="margin-top:18px">Rising issues — people, 7d</h3>
+          <div id="pv-rising"></div>
+        </div>
+        <div class="sub-card">
+          <h3>News talking issues (kept separate)</h3>
+          <div id="pv-news-issues"></div>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div>
+          <h3>By province (people)</h3>
+          <div id="pv-province-table"></div>
+        </div>
+        <div>
+          <h3>By district (people)</h3>
+          <div id="pv-district-table"></div>
+        </div>
+        <div>
+          <h3>By wada / ward (explicit only)</h3>
+          <div id="pv-wada-table"></div>
+        </div>
+      </div>
+      <h3>Sample public words (need-language, no author shown)</h3>
+      <div id="pv-words"></div>
+    </section>
 
-<div class="grid">
-<div class="card"><h2>6. Province &amp; district trends</h2>
-<p class="muted small">Explicit place-name mentions only; location is never inferred from author identity.
-Geo-matched 2362 of 6073 items (38.9%).</p>
-<h3>Provinces</h3><div class="bar-row"><span class="bar-label">Bagmati</span><span class="bar-track"><span class="bar" style="width:100%;background:#1a9850"></span></span><span class="bar-val">1438</span></div><div class="bar-row"><span class="bar-label">Koshi</span><span class="bar-track"><span class="bar" style="width:26%;background:#1a9850"></span></span><span class="bar-val">368</span></div><div class="bar-row"><span class="bar-label">Gandaki</span><span class="bar-track"><span class="bar" style="width:20%;background:#1a9850"></span></span><span class="bar-val">285</span></div><div class="bar-row"><span class="bar-label">Lumbini</span><span class="bar-track"><span class="bar" style="width:11%;background:#1a9850"></span></span><span class="bar-val">159</span></div><div class="bar-row"><span class="bar-label">Sudurpashchim</span><span class="bar-track"><span class="bar" style="width:9%;background:#1a9850"></span></span><span class="bar-val">134</span></div><div class="bar-row"><span class="bar-label">Madhesh</span><span class="bar-track"><span class="bar" style="width:9%;background:#1a9850"></span></span><span class="bar-val">133</span></div><div class="bar-row"><span class="bar-label">Karnali</span><span class="bar-track"><span class="bar" style="width:8%;background:#1a9850"></span></span><span class="bar-val">113</span></div>
-<h3>Districts (top 20)</h3><div class="bar-row"><span class="bar-label">Kathmandu</span><span class="bar-track"><span class="bar" style="width:100%;background:#1a9850"></span></span><span class="bar-val">1044</span></div><div class="bar-row"><span class="bar-label">Chitwan</span><span class="bar-track"><span class="bar" style="width:10%;background:#1a9850"></span></span><span class="bar-val">101</span></div><div class="bar-row"><span class="bar-label">Lalitpur</span><span class="bar-track"><span class="bar" style="width:7%;background:#1a9850"></span></span><span class="bar-val">73</span></div><div class="bar-row"><span class="bar-label">Rasuwa</span><span class="bar-track"><span class="bar" style="width:6%;background:#1a9850"></span></span><span class="bar-val">66</span></div><div class="bar-row"><span class="bar-label">Makwanpur</span><span class="bar-track"><span class="bar" style="width:6%;background:#1a9850"></span></span><span class="bar-val">66</span></div><div class="bar-row"><span class="bar-label">Jhapa</span><span class="bar-track"><span class="bar" style="width:5%;background:#1a9850"></span></span><span class="bar-val">56</span></div><div class="bar-row"><span class="bar-label">Dolakha</span><span class="bar-track"><span class="bar" style="width:4%;background:#1a9850"></span></span><span class="bar-val">43</span></div><div class="bar-row"><span class="bar-label">Kailali</span><span class="bar-track"><span class="bar" style="width:4%;background:#1a9850"></span></span><span class="bar-val">42</span></div><div class="bar-row"><span class="bar-label">Surkhet</span><span class="bar-track"><span class="bar" style="width:4%;background:#1a9850"></span></span><span class="bar-val">40</span></div><div class="bar-row"><span class="bar-label">Morang</span><span class="bar-track"><span class="bar" style="width:3%;background:#1a9850"></span></span><span class="bar-val">36</span></div><div class="bar-row"><span class="bar-label">Kaski</span><span class="bar-track"><span class="bar" style="width:3%;background:#1a9850"></span></span><span class="bar-val">35</span></div><div class="bar-row"><span class="bar-label">Bhaktapur</span><span class="bar-track"><span class="bar" style="width:3%;background:#1a9850"></span></span><span class="bar-val">34</span></div><div class="bar-row"><span class="bar-label">Nuwakot</span><span class="bar-track"><span class="bar" style="width:3%;background:#1a9850"></span></span><span class="bar-val">31</span></div><div class="bar-row"><span class="bar-label">Sunsari</span><span class="bar-track"><span class="bar" style="width:3%;background:#1a9850"></span></span><span class="bar-val">30</span></div><div class="bar-row"><span class="bar-label">Mustang</span><span class="bar-track"><span class="bar" style="width:3%;background:#1a9850"></span></span><span class="bar-val">29</span></div><div class="bar-row"><span class="bar-label">Myagdi</span><span class="bar-track"><span class="bar" style="width:2%;background:#1a9850"></span></span><span class="bar-val">26</span></div><div class="bar-row"><span class="bar-label">Gorkha</span><span class="bar-track"><span class="bar" style="width:2%;background:#1a9850"></span></span><span class="bar-val">25</span></div><div class="bar-row"><span class="bar-label">Tanahun</span><span class="bar-track"><span class="bar" style="width:2%;background:#1a9850"></span></span><span class="bar-val">24</span></div><div class="bar-row"><span class="bar-label">Dhading</span><span class="bar-track"><span class="bar" style="width:2%;background:#1a9850"></span></span><span class="bar-val">23</span></div><div class="bar-row"><span class="bar-label">Dang</span><span class="bar-track"><span class="bar" style="width:2%;background:#1a9850"></span></span><span class="bar-val">22</span></div></div>
+    <!-- 1. Platforms -->
+    <section class="card" id="platforms">
+      <div class="card-head">
+        <h2><span class="sec-num">1</span>Platform-wise data collection status</h2>
+        <div class="chip-group" id="platform-chips" role="group" aria-label="Filter platforms"></div>
+      </div>
+      <div id="platform-errors"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>Availability</th>
+              <th>Status</th>
+              <th>Cadence</th>
+              <th class="num">Items</th>
+              <th>Last run / next due</th>
+              <th>Detail</th>
+            </tr>
+          </thead>
+          <tbody id="platforms-tbody"></tbody>
+        </table>
+      </div>
+      <p class="muted tiny" style="margin:12px 0 0">
+        Architecture: Harken (social listening) + Social Explorer (research/topics) + Official APIs (authorized collection) + RSS/GDELT (news monitoring) → Python + Nepali NLP + optional local AI (Ollama) → PostgreSQL/PostGIS (SQLite MVP now). Restricted platforms stay <em>not_configured</em> until credentials/eligibility exist — no data is invented for them.
+      </p>
+    </section>
 
-<div class="card"><h2>7. Daily / weekly / monthly comparisons</h2>
-<table><tr><th>Period</th><th>Items</th><th>Prior period</th><th>Change</th></tr><tr><td>24h</td><td>841</td><td>340</td><td>+147.4%</td></tr><tr><td>7d</td><td>3125</td><td>2948</td><td>+6.0%</td></tr><tr><td>30d</td><td>6073</td><td>0</td><td>—%</td></tr></table>
-<h3>Daily volume (collected items)</h3><div class="bar-row"><span class="bar-label">2026-12-14</span><span class="bar-track"><span class="bar" style="width:23%;background:#003893"></span></span><span class="bar-val">181</span></div><div class="bar-row"><span class="bar-label">2026-12-15</span><span class="bar-track"><span class="bar" style="width:66%;background:#003893"></span></span><span class="bar-val">515</span></div><div class="bar-row"><span class="bar-label">2026-12-16</span><span class="bar-track"><span class="bar" style="width:51%;background:#003893"></span></span><span class="bar-val">398</span></div><div class="bar-row"><span class="bar-label">2026-12-17</span><span class="bar-track"><span class="bar" style="width:58%;background:#003893"></span></span><span class="bar-val">451</span></div><div class="bar-row"><span class="bar-label">2026-12-18</span><span class="bar-track"><span class="bar" style="width:49%;background:#003893"></span></span><span class="bar-val">379</span></div><div class="bar-row"><span class="bar-label">2026-12-19</span><span class="bar-track"><span class="bar" style="width:35%;background:#003893"></span></span><span class="bar-val">271</span></div><div class="bar-row"><span class="bar-label">2026-12-20</span><span class="bar-track"><span class="bar" style="width:46%;background:#003893"></span></span><span class="bar-val">358</span></div><div class="bar-row"><span class="bar-label">2026-12-21</span><span class="bar-track"><span class="bar" style="width:58%;background:#003893"></span></span><span class="bar-val">449</span></div><div class="bar-row"><span class="bar-label">2026-12-22</span><span class="bar-track"><span class="bar" style="width:60%;background:#003893"></span></span><span class="bar-val">467</span></div><div class="bar-row"><span class="bar-label">2026-12-23</span><span class="bar-track"><span class="bar" style="width:56%;background:#003893"></span></span><span class="bar-val">431</span></div><div class="bar-row"><span class="bar-label">2026-12-24</span><span class="bar-track"><span class="bar" style="width:50%;background:#003893"></span></span><span class="bar-val">384</span></div><div class="bar-row"><span class="bar-label">2026-12-25</span><span class="bar-track"><span class="bar" style="width:47%;background:#003893"></span></span><span class="bar-val">363</span></div><div class="bar-row"><span class="bar-label">2026-12-26</span><span class="bar-track"><span class="bar" style="width:37%;background:#003893"></span></span><span class="bar-val">286</span></div><div class="bar-row"><span class="bar-label">2026-12-27</span><span class="bar-track"><span class="bar" style="width:47%;background:#003893"></span></span><span class="bar-val">365</span></div><div class="bar-row"><span class="bar-label">2026-12-28</span><span class="bar-track"><span class="bar" style="width:100%;background:#003893"></span></span><span class="bar-val">775</span></div></div>
-</div>
+    <!-- 2. Parties & Candidates -->
+    <section class="card" id="mentions">
+      <h2><span class="sec-num">2</span>Party &amp; candidate public mention trends</h2>
+      <p class="warn-label" style="margin-top:4px">Mention counts in collected permitted content — online mention volume ≠ vote share.</p>
+      <div class="grid" style="margin:10px 0 0">
+        <div class="sub-card">
+          <h3>Parties</h3>
+          <div id="party-bars"></div>
+        </div>
+        <div class="sub-card">
+          <h3>Candidates / leaders</h3>
+          <div id="candidate-bars"></div>
+        </div>
+      </div>
+    </section>
 
-<div class="card"><h2>8. Source coverage &amp; data-quality indicators</h2>
-<ul>
-<li>Total items stored: <strong>6073</strong>; fetched across runs: 44546;
-duplicates skipped: 38473 (dedupe rate 86.4%)</li>
-<li>Spam-flagged items: 11</li>
-<li>Language mix: en: 1907, ne: 4156, ne-romanized: 1, unknown: 9</li>
-<li>Geography match rate: 38.9% (explicit mentions only)</li>
-</ul><h3>Active sources</h3><ul><li>Ratopati (news_rss): 2763</li><li>Online Khabar (EN) (news_rss): 605</li><li>Setopati (news_rss): 530</li><li>Khabarhub (EN) (news_rss): 466</li><li>Ujyalo Online (news_rss): 432</li><li>Google News: Nepal election (news_rss): 265</li><li>YouTube comments (youtube): 204</li><li>Discovery: Facebook (social_discovery): 100</li><li>Discovery: Instagram (social_discovery): 100</li><li>Discovery: TikTok (social_discovery): 100</li><li>Discovery: X (social_discovery): 100</li><li>Nepali Times (news_rss): 80</li><li>Bluesky public search (bluesky): 61</li><li>Google News: नेपाल निर्वाचन (news_rss): 32</li><li>ratopati.com (gdelt): 10</li><li>Nepal Times (youtube): 9</li><li>ImageKhabar (youtube): 7</li><li>ehimalayatimes.com (gdelt): 7</li><li>onlinekhabar.com (gdelt): 7</li><li>mastodon.social (mastodon): 4</li><li>BBC News Nepali (youtube): 3</li><li>Nepali Network TV (youtube): 3</li><li>Pressmandu TV (youtube): 3</li><li>Sagarmatha TV (youtube): 3</li><li>gorkhapatraonline.com (gdelt): 3</li><li>inewsgr.com (gdelt): 3</li><li> Nepal Gole Vlog (youtube): 2</li><li>12Khari (youtube): 2</li><li>Aajako Press (youtube): 2</li><li>Headline Nepal (youtube): 2</li><li>Info khabar (youtube): 2</li><li>Kantipur TV HD (youtube): 2</li><li>Lokantar TV (youtube): 2</li><li>Lp Ai Music (youtube): 2</li><li>Nagar Ko Khabar (youtube): 2</li><li>Nepal Raibar TV (youtube): 2</li><li>Prime Television (youtube): 2</li><li>Sutra News (youtube): 2</li><li>TV Today HD (youtube): 2</li><li>annapurnapost.com (gdelt): 2</li><li>2days bulletin (youtube): 1</li><li>AP1HD (youtube): 1</li><li>ART OF TEACHING (youtube): 1</li><li>Aarthik News (youtube): 1</li><li>AjitRay05 (youtube): 1</li><li>AparichitYatri (youtube): 1</li><li>Avenues Khabar (youtube): 1</li><li>BINAYA SAPKOTA (youtube): 1</li><li>Bhupal Bajgai  (youtube): 1</li><li>Bibek Adhikari (youtube): 1</li><li>Bindu Post - बिन्दु पोष्ट  (youtube): 1</li><li>Business Plus Television (youtube): 1</li><li>CAPITAL TV HD (youtube): 1</li><li>Chautari Khabar – चौतारी खबर (youtube): 1</li><li>Civic Unfiltered  (youtube): 1</li><li>DAINIK NEWS Nepal  (youtube): 1</li><li>DCnepal TV (youtube): 1</li><li>DNA MEDIA (youtube): 1</li><li>Decoding Chokepoints (youtube): 1</li><li>Des sanchar TV (youtube): 1</li><li>Dileep Kumar (youtube): 1</li><li>Dinesh Khabar (youtube): 1</li><li>Dipak Sharma ( NEA Tiyari) (youtube): 1</li><li>Engineering Yatra Nepal (youtube): 1</li><li>FactBerry Np (youtube): 1</li><li>Farakdhar  (youtube): 1</li><li>Fun with Sanu (youtube): 1</li><li>GenZ-Sarkar (youtube): 1</li><li>Gupta Sir G (youtube): 1</li><li>Hamro Panauti Ramro Panauti (youtube): 1</li><li>Harishankar Sah Official  (youtube): 1</li><li>Hillo (youtube): 1</li><li>Horizon TV (youtube): 1</li><li>ICT Frame (youtube): 1</li><li>Janabodh Media (youtube): 1</li><li>Janaboli (youtube): 1</li><li>Janrath Express (youtube): 1</li><li>K cha Khabar (youtube): 1</li><li>KN Krishi Nepal (youtube): 1</li><li>KTM DAINIK (youtube): 1</li><li>Kathmandu online news (youtube): 1</li><li>KiRan EnterTainMenT (youtube): 1</li><li>Kina Ra Kasari (youtube): 1</li><li>Ksav Bista (youtube): 1</li><li>LIFE OK TV (youtube): 1</li><li>Laxman ko kura  (youtube): 1</li><li>Maithili vlogger  (youtube): 1</li><li>Manoranjan Ghar (youtube): 1</li><li>Mass Media (youtube): 1</li><li>Mayorsap TV (youtube): 1</li><li>Medha (youtube): 1</li><li>Misguided Nepal (youtube): 1</li><li>Mountain TV (youtube): 1</li><li>Mr. krishal vlogger  (youtube): 1</li><li>MrPsr (youtube): 1</li><li>NN+ (youtube): 1</li><li>NTV WORLD (youtube): 1</li><li>Nawapath Media (youtube): 1</li><li>Nepal Janta (youtube): 1</li><li>Nepal Lead TV (youtube): 1</li><li>Nepal Mediciti (youtube): 1</li><li>Nepal Now (youtube): 1</li><li>Nepal World News (youtube): 1</li><li>Nepal kisan (youtube): 1</li><li>Nepali Paisa  (youtube): 1</li><li>Nepali Share Info (youtube): 1</li><li>Nepalkhabar (youtube): 1</li><li>News In Nepal Political (youtube): 1</li><li>News18 India (youtube): 1</li><li>News24 Nepal (youtube): 1</li><li>Nima.vlog1 (youtube): 1</li><li>NpTv  (youtube): 1</li><li>OB Magazine (youtube): 1</li><li>Obaba Studio (youtube): 1</li><li>Pahilo Click | Beyond the Headlines (youtube): 1</li><li>Prabesh Chaulagain (youtube): 1</li><li>RMT Media (youtube): 1</li><li>RS AI MUSIC NEPAL (youtube): 1</li><li>Radio Kantipur (youtube): 1</li><li>Red Confirm (youtube): 1</li><li>Reporters Nepal (youtube): 1</li><li>Right Sanchar Reports (youtube): 1</li><li>SBS South Asian (youtube): 1</li><li>Saam TV News (youtube): 1</li><li>SagAnkita Daily Blogs  (youtube): 1</li><li>Sah Gyan  (youtube): 1</li><li>Samaya Post (youtube): 1</li><li>Samrat Xetry 🇳🇵 (youtube): 1</li><li>Samriddha Nepal (youtube): 1</li><li>Sandar TV (youtube): 1</li><li>Sandarbha | सन्दर्भ (youtube): 1</li><li>Saugat zone (youtube): 1</li><li>Shankar On The Street (youtube): 1</li><li>Sigma Educational Hub (youtube): 1</li><li>Sparsha (youtube): 1</li><li>Srj Edu. (youtube): 1</li><li>Sunymagar YT (youtube): 1</li><li>Suraj Reporting (youtube): 1</li><li>Sutradhar News - सूत्रधार (youtube): 1</li><li>Tapaiko sahayatri  (youtube): 1</li><li>Tech Kura (youtube): 1</li><li>Technical Ujawal Np  (youtube): 1</li><li>TechnicalHemraj7 (youtube): 1</li><li>The Learning Planet  (youtube): 1</li><li>The Rising Youth Network (youtube): 1</li><li>United Sewa (youtube): 1</li><li>Vision Nepal HD (youtube): 1</li><li>Yadav boys (youtube): 1</li><li>Yoho Television HD (youtube): 1</li><li>aamuposti.fi (gdelt): 1</li><li>ara.cat (gdelt): 1</li><li>ata.gov.al (gdelt): 1</li><li>birgun.net (gdelt): 1</li><li>business-standard.com (gdelt): 1</li><li>cdt.ch (gdelt): 1</li><li>common voice (youtube): 1</li><li>cphpost.dk (gdelt): 1</li><li>dnews.gr (gdelt): 1</li><li>donga.com (gdelt): 1</li><li>efsyn.gr (gdelt): 1</li><li>ekantipur.com (gdelt): 1</li><li>hankookilbo.com (gdelt): 1</li><li>hespress.com (gdelt): 1</li><li>jagran.com (gdelt): 1</li><li>jitendra nepal vlogs (youtube): 1</li><li>karobardaily.com (gdelt): 1</li><li>kathmandupost.com (gdelt): 1</li><li>lokmat.com (gdelt): 1</li><li>mauritiustimes.com (gdelt): 1</li><li>mr. Rap  (youtube): 1</li><li>nepalitimes.com (gdelt): 1</li><li>news.livedoor.com (gdelt): 1</li><li>postcourier.com.pg (gdelt): 1</li><li>prabhasakshi.com (gdelt): 1</li><li>pratahkal.com (gdelt): 1</li><li>prokerala.com (gdelt): 1</li><li>protothema.gr (gdelt): 1</li><li>rappler.com (gdelt): 1</li><li>reviewnepal.com (gdelt): 1</li><li>saamana.com (gdelt): 1</li><li>thaipbs.or.th (gdelt): 1</li><li>theguardian.com (gdelt): 1</li><li>topontiki.gr (gdelt): 1</li><li>कडा खबर | Kada Khabar (youtube): 1</li><li>शब्द शिविर  (youtube): 1</li></ul>
-<p class="muted small">Coverage bias warning: sources that are live (RSS/GDELT/public endpoints) dominate
-until restricted-platform credentials exist. Always read trends alongside this coverage table.</p></div>
+    <!-- 3. Sentiment -->
+    <section class="card" id="sentiment">
+      <h2><span class="sec-num">3</span>Sentiment trends — overall &amp; Nepali-language</h2>
+      <div class="grid-3" id="sentiment-cards" style="margin-top:12px"></div>
+      <p class="muted tiny" style="margin:10px 0 0">
+        Transparent lexicon baseline (English + Devanagari + romanized Nepali word lists in <code>config/watchlist.json</code>) — NOT a trained ML model. Requires validation on a hand-labeled sample before published claims. Sarcasm, negation, and code-switching are known failure modes. Optional Ollama local-AI enrichment is off by default.
+      </p>
+    </section>
 
-<div class="card"><h2>Latest collected items (with source links)</h2><ul><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZRGRWTEw5cFl3V3FkSFZvU1NOVHRMaE84TWI5U1M1NjEtR3RQZFJ0c0pvWmtxdm4xZkE5RkZuMGVXcXJWbHNBbkxOS1dwOEJXOXc?oc=5" target="_blank" rel="noopener">Sad News: Bhishmaraj Angdembe, Nepali Congress Parliamentary Party Leader, has lost his mother. #News - Instagram</a><br><span class="muted">Discovery: Instagram · social_discovery · 2026-12-28T14:06:11+00:00 · en · neutral</span></li><li><a href="https://www.ratopati.com/story/614784/instructions-to-remove-neck-seal-on-drinking-water-bottles-and-jars-recycled-water-to-be-discontinued-after-35-days" target="_blank" rel="noopener">पिउने पानीको बोतल र जारमा ‘नेक–सिल’ हटाउन निर्देशन, रि–साइकल पानी ३५ दिनपछि बन्द हुने</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T13:37:21+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614783/only-two-out-of-55-approved-projects-are-operational-965-percent-of-investment-is-stranded" target="_blank" rel="noopener">स्वीकृत ५५ आयोजनामध्ये दुई वटा मात्रै सञ्चालनमा, ९६.५ प्रतिशत लगानी अलपत्र</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T13:29:05+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614782/capital-max-had-filed-a-complaint-against-inam-for-fraud-of-rs-15-crore" target="_blank" rel="noopener">क्यापिटल म्याक्सले दिएको थियो इनमविरूद्ध १ करोड ५ लाख ठगीको जाहेरी</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T13:28:06+00:00 · ne · neutral</span></li><li><a href="https://www.setopati.com/politics/405883" target="_blank" rel="noopener">पूर्वप्रधानन्यायाधीश चोलेन्द्रशमशेर र सुशील भट्टबीच सन्देश आदानप्रदान गर्थेँ– इनम सापकोटाको बयान</a><br><span class="muted">Setopati · news_rss · 2026-12-28T13:23:10+00:00 · ne · neutral</span></li><li><a href="https://www.setopati.com/politics/405884" target="_blank" rel="noopener">इनम फिक्सर, चोलेन्द्र स्याडो अपरेटर भनिएको मुद्दामा कसको भूमिका के?</a><br><span class="muted">Setopati · news_rss · 2026-12-28T13:22:00+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614781/agreement-reached-on-sugarcane-price-fixing-and-task-force-formation-protest-withdrawn" target="_blank" rel="noopener">समर्थन मूल्यमा थप रकम दिने सहमति, उखु किसानको आन्दोलन फिर्ता</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T13:15:47+00:00 · ne · positive</span></li><li><a href="https://www.setopati.com/social/405865" target="_blank" rel="noopener">व्यवसायी दीपक मल्होत्राविरूद्ध भ्रष्टाचार मुद्दा दायर</a><br><span class="muted">Setopati · news_rss · 2026-12-28T13:12:00+00:00 · ne · negative</span></li><li><a href="https://english.khabarhub.com/2026/28/581309/" target="_blank" rel="noopener">RSP lawmaker calls for probe into Education Minister over alleged Rs. 5 crore deal</a><br><span class="muted">Khabarhub (EN) · news_rss · 2026-12-28T13:10:20+00:00 · en · positive</span></li><li><a href="https://www.ratopati.com/story/614780/inam-sapkota-accused-of-laundering-rs-8112-crore" target="_blank" rel="noopener">इनम सापकोटाले ८ करोड १२ लाख सम्पत्ति शुद्धीकरण गरेको आरोप</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T13:10:04+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614779/government-talks-with-sugarcane-farmers-and-sugar-industry-workers-at-singha-durbar-for-7-hours" target="_blank" rel="noopener">सरकारको उखु किसान र चिनी उद्योगीसँग ७ घन्टादेखि सिंहदरबार वार्ता</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T13:04:08+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614778/indigenous-writers-say-lets-not-attack-the-self-respect-and-dignity-of-dalits" target="_blank" rel="noopener">आदिवासी जनजाति लेखकहरूले भने– दलितको आत्मसम्मान र मर्ममा प्रहार नगरौँ</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T13:02:12+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614777/the-investment-friendly-economy-sought-by-the-ordinance-the-path-to-reform-by-overcoming-legal-complexities" target="_blank" rel="noopener">अध्यादेशले खोजेको लगानीमैत्री अर्थतन्त्र : कानुनी जटिलता चिर्दै सुधारको बाटो</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:53:05+00:00 · ne · neutral</span></li><li><a href="https://www.setopati.com/politics/405857" target="_blank" rel="noopener">विपक्षीका प्रस्तावमा बोल्ने समय नमाग्न रास्वपाका मुख्य सचेतकले सांसदहरूलाई पठाएका थिए मेसेज</a><br><span class="muted">Setopati · news_rss · 2026-12-28T12:53:00+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614776/cuba-us-tensions-escalate-this-is-the-background-to-the-historical-relationship" target="_blank" rel="noopener">क्युबा–अमेरिका तनाव चर्कियो, यस्तो छ ऐतिहासिक सम्बन्धको पृष्ठभूमि</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:49:48+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614775/we-are-working-to-change-the-structure-that-creates-inflation-finance-minister" target="_blank" rel="noopener">महँगी सिर्जना गर्ने संरचना बदल्न काम गरिरहेका छौँ : अर्थमन्त्री</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:43:10+00:00 · ne · negative</span></li><li><a href="https://www.ratopati.com/story/614774/jai-trophy-army-has-a-strong-lead-sudurpaschim-is-under-pressure-from-apf" target="_blank" rel="noopener">जय ट्रफी : आर्मीको बलियो अग्रता, एपीएफसँग सुदूरपश्चिम दबाबमा</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:38:04+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614773/investigation-concludes-that-cholendra-received-money-in-a-foreign-bank-account-by-setting-up-the-case" target="_blank" rel="noopener">मुद्दाको सेटिङ गरेर चोलेन्द्रले विदेशको बैंक खातामा रकम बुझेको अनुसन्धान निष्कर्ष</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:37:48+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614771/what-are-the-charges-against-inam-sapkota-and-former-chief-justice-cholendra-jabra" target="_blank" rel="noopener">इनम सापकोटा, पूर्वप्रधान न्यायाधीश जबरासहित ११ विरूद्ध के-के अभियोग छ ?</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:31:37+00:00 · ne · neutral</span></li><li><a href="https://www.ujyaaloonline.com/detail/134911" target="_blank" rel="noopener">महँगीले जनजीवन कठिन भएको भन्दै विपक्षीको जरुरी प्रस्ताव</a><br><span class="muted">Ujyalo Online · news_rss · 2026-12-28T12:30:31+00:00 · ne · negative</span></li><li><a href="https://www.ratopati.com/story/614772/house-of-representatives-meeting-postponed-to-tomorrow" target="_blank" rel="noopener">प्रतिनिधि सभा बैठक भाेलि बस्ने गरी स्थगित</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:30:05+00:00 · ne · neutral</span></li><li><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ0t2M1ZFY05pMS0tMUhOLTdmWkowRHZyem5fRzR3amRqOENzWXhsd1RURkR3SWIyOVV4blZhelJEazNxQUJ0S3piNERHLUdYWmFPXzlBS1NVYXF0QWc5RERGNU9pbzBMdmwtU0s4Tnp0Z1lwUHNCMGF3NWRCVDEwNXI0R1JWbUY1ZVhkVXZxQTN4eG40?oc=5" target="_blank" rel="noopener">While you were busy surviving your 9 to 6, the world didn’t stop. From breaking headlines to viral moments and major updates, here are the things you might have missed during your corporate hours.Catch up in minutes, stay ahead every day. Top stories, fast updates, and everything that mattered today in one place. #nepal #news #nepalsjournal #todaysupdate #explorepageً - Facebook</a><br><span class="muted">Discovery: Facebook · social_discovery · 2026-12-28T12:22:43+00:00 · en · neutral</span></li><li><a href="https://www.ujyaaloonline.com/detail/134910" target="_blank" rel="noopener">इनम प्रकरण : पूर्वप्रधानन्यायाधीश जबरासहित १० जना र १ कम्पनीविरुद्ध मुद्दा दायर</a><br><span class="muted">Ujyalo Online · news_rss · 2026-12-28T12:21:00+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614770/alex-and-arsana-win-gold-in-mayors-cup-table-tennis" target="_blank" rel="noopener">मेयर कप टेबलटेनिसमा एलेक्स र अर्सनालाई स्वर्ण</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:19:49+00:00 · ne · neutral</span></li><li><a href="https://english.khabarhub.com/2026/28/581303/" target="_blank" rel="noopener">Nanda Bahadur Singh alleges Rs. 5 crore demanded for TU vice-chancellor post</a><br><span class="muted">Khabarhub (EN) · news_rss · 2026-12-28T12:19:34+00:00 · en · neutral</span></li><li><a href="https://www.ratopati.com/story/614769/congress-lumbini-convention-excitement-increases-with-announcement-of-election-date" target="_blank" rel="noopener">कांग्रेस लुम्बिनी अधिवेशन : निर्वाचन मिति घोषणासँगै सरगर्मी बढ्यो</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:16:01+00:00 · ne · neutral</span></li><li><a href="https://english.onlinekhabar.com/what-are-the-charges-against-the-10-defendants-including-former-chief-justice-cholendra-shumsher-rana.html" target="_blank" rel="noopener">What are the charges against the 10 defendants, including former chief justice Cholendra Shumsher Rana?</a><br><span class="muted">Online Khabar (EN) · news_rss · 2026-12-28T12:15:36+00:00 · en · negative</span></li><li><a href="https://www.ratopati.com/story/614747/sheikh-hasinas-historic-comeback-in-1981-and-todays-bangladesh" target="_blank" rel="noopener">सन् १९८१ को शेख हसिनाको ऐतिहासिक फिर्ती र आजको बंगलादेश</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:15:00+00:00 · ne · neutral</span></li><li><a href="https://www.ujyaaloonline.com/detail/134909" target="_blank" rel="noopener">जय ट्रफी क्रिकेट : पहिलो दिन बलर हाबी</a><br><span class="muted">Ujyalo Online · news_rss · 2026-12-28T12:11:00+00:00 · ne · neutral</span></li><li><a href="https://www.ratopati.com/story/614768/decision-to-send-file-to-judicial-council-for-investigation-of-judges" target="_blank" rel="noopener">न्यायाधीशहरूमाथि छानबिन गर्न फाइल न्यायपरिषद् पठाउने निर्णय</a><br><span class="muted">Ratopati · news_rss · 2026-12-28T12:09:27+00:00 · ne · neutral</span></li></ul></div>
+    <!-- 4. Issues & Spikes -->
+    <section class="card" id="issues">
+      <h2><span class="sec-num">4</span>Trending election topics / issues &amp; spike alerts</h2>
+      <div class="grid" style="margin:12px 0 0">
+        <div class="sub-card">
+          <h3>Topic volume (all collected items)</h3>
+          <div id="issue-bars"></div>
+        </div>
+        <div class="sub-card">
+          <h3>Volume spike alerts (24h vs prior 24h)</h3>
+          <div id="spike-alerts"></div>
+        </div>
+      </div>
+    </section>
 
-<div class="card"><h2>Methodology &amp; boundaries</h2>
-<ul>
-<li><strong>Permitted sources only:</strong> official APIs, published RSS, GDELT, public AT Protocol / Mastodon public endpoints, and operator-provided exports (Harken / Social Explorer). No scraping, no login automation, no bypassing terms, rate limits, or access controls.</li>
-<li><strong>Aggregate only:</strong> no individual voter profiling, no inferring a named person's political preference, no voter-roll extraction, no surveillance of gatherings.</li>
-<li><strong>Provenance:</strong> every item stores source URL, published/collected timestamps, language, sentiment + score, topics, geography + confidence, and the raw payload.</li>
-<li><strong>Processing:</strong> Nepali (Devanagari) + romanized Nepali + English language detection, romanized→Devanagari normalization for matching (original preserved), dedupe by URL/content hash, spam heuristics.</li>
-<li><strong>Sentiment:</strong> lexicon baseline, labeled as such; sarcasm/negation/code-switching are known failure modes.</li>
-</ul></div>
+    <!-- 5. Geography -->
+    <section class="card" id="geography">
+      <div class="card-head">
+        <div>
+          <h2><span class="sec-num">5</span>Province &amp; district trends</h2>
+          <p class="muted small" id="geo-summary" style="margin:4px 0 0">Explicit place-name mentions only; location is never inferred from author identity.</p>
+        </div>
+        <div class="chip-group" id="geo-tabs" role="tablist" aria-label="Geography level">
+          <button type="button" class="tab-btn active" data-tab="provinces">Provinces (7)</button>
+          <button type="button" class="tab-btn" data-tab="districts">Districts (Top 20)</button>
+        </div>
+      </div>
+      <div id="geo-bars"></div>
+    </section>
 
-<div class="card"><h2>NEI roadmap (PDF blueprint) — phase 2+, no data yet</h2>
-<p class="muted">The full NEI blueprint adds modules that require official datasets. They are shown here as
-roadmap only — this dashboard contains <strong>no fabricated data</strong> for them.</p>
-<ul>
-<li><strong>Official election results</strong> (Election Commission Nepal): historical party/candidate votes, turnout, margins, swing — phase 2.</li>
-<li><strong>Census / demographics</strong> (National Statistics Office 2021): aggregate indicators by geography — phase 2.</li>
-<li><strong>GIS / satellite explorer</strong> (PostGIS boundaries, Sentinel-2 indicators): land-cover/built-up change at district level — phase 3.</li>
-<li><strong>Transparent forecasting</strong>: interpretable baselines first, backtested, probability ranges with uncertainty — phase 3. Social sentiment is never a standalone predictor.</li>
-<li><strong>Stack evolution:</strong> SQLite MVP → PostgreSQL/PostGIS; stdlib dashboard → Next.js + FastAPI; scheduler → APScheduler/Celery; Docker local first, VPS after MVP is stable.</li>
-</ul></div>
+    <!-- 6. Trends -->
+    <section class="card" id="trends">
+      <h2><span class="sec-num">6</span>Daily / weekly / monthly comparisons</h2>
+      <div class="mini-kpi-grid" id="period-cards"></div>
+      <h3>Daily volume stacked by sentiment (last 15 days)</h3>
+      <div class="chart-box" id="daily-chart"></div>
+      <div id="daily-note" style="margin-top:8px"></div>
+    </section>
 
-<p class="muted small">Nepal Election Intelligence MVP · neutral, evidence-based, aggregate public data ·
-generated 2026-12-28T15:39:54+00:00</p>
-</div></body></html>
+    <!-- 7. Coverage & Data Quality -->
+    <section class="card" id="coverage">
+      <h2><span class="sec-num">7</span>Source coverage &amp; data-quality indicators</h2>
+      <div class="mini-kpi-grid" id="dq-kpis"></div>
+      <h3>Language mix</h3>
+      <div id="lang-bar"></div>
+      <h3 style="margin-top:18px">Active sources</h3>
+      <div class="controls">
+        <input id="source-search" type="search" placeholder="Search source name or platform…" aria-label="Search sources" style="min-width:240px;flex:1">
+        <select id="source-platform" aria-label="Filter source platform">
+          <option value="all">All platforms</option>
+        </select>
+        <button type="button" class="btn btn-sm" id="sources-toggle">Show all</button>
+      </div>
+      <p class="muted tiny" id="sources-count" style="margin:0 0 8px"></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Source</th><th>Platform</th><th class="num">Items</th></tr></thead>
+          <tbody id="sources-tbody"></tbody>
+        </table>
+      </div>
+      <p class="muted tiny" style="margin:10px 0 0">
+        Coverage bias warning: sources that are live (RSS/GDELT/public endpoints) dominate until restricted-platform credentials exist. Always read trends alongside this coverage table.
+      </p>
+    </section>
+
+    <!-- 8. Latest Items -->
+    <section class="card" id="latest">
+      <div class="card-head">
+        <h2><span class="sec-num">8</span>Latest collected items (with source links)</h2>
+        <span class="muted small" id="items-count"></span>
+      </div>
+      <div class="controls">
+        <input id="item-search" type="search" placeholder="Search headline, text, or source…" aria-label="Search collected items" style="min-width:220px;flex:1">
+        <select id="item-platform" aria-label="Filter item platform">
+          <option value="all">All platforms</option>
+        </select>
+        <select id="item-lang" aria-label="Filter item language">
+          <option value="all">All languages</option>
+          <option value="ne">Nepali (ne)</option>
+          <option value="en">English (en)</option>
+          <option value="ne-romanized">Romanized (ne-romanized)</option>
+        </select>
+        <select id="item-sent" aria-label="Filter item sentiment">
+          <option value="all">All sentiment</option>
+          <option value="positive">Positive</option>
+          <option value="neutral">Neutral</option>
+          <option value="negative">Negative</option>
+        </select>
+      </div>
+      <div id="items-list"></div>
+    </section>
+
+    <!-- Methodology & Roadmap -->
+    <div class="grid">
+      <section class="card">
+        <h2>Methodology &amp; boundaries</h2>
+        <ul class="clean small">
+          <li><strong>Permitted sources only:</strong> official APIs, published RSS, GDELT, public AT Protocol / Mastodon endpoints, and operator-provided exports (Harken / Social Explorer / manual intake). No scraping, no login automation, no bypassing limits.</li>
+          <li><strong>Aggregate only:</strong> no individual voter profiling, no inferring a named person's political preference, no voter-roll extraction, no surveillance of gatherings.</li>
+          <li><strong>Provenance:</strong> every item stores source URL, published/collected timestamps, language, sentiment + score, topics, geography + confidence, and the raw payload.</li>
+          <li><strong>Processing:</strong> Devanagari + romanized Nepali + English detection, romanized→Devanagari normalization for matching (original preserved), dedupe by URL/content hash, spam heuristics.</li>
+          <li><strong>Sentiment:</strong> lexicon baseline, labeled as such; sarcasm/negation/code-switching are known failure modes.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>NEI roadmap (phase 2+, no data yet)</h2>
+        <p class="muted small" style="margin:6px 0 8px">Modules requiring official datasets are shown as roadmap only — this dashboard contains <strong>no fabricated data</strong> for them.</p>
+        <ul class="clean small">
+          <li><strong>Official election results</strong> (Election Commission Nepal): historical party/candidate votes, turnout, margins, swing — phase 2.</li>
+          <li><strong>Census / demographics</strong> (National Statistics Office 2021): aggregate indicators by geography — phase 2.</li>
+          <li><strong>GIS / satellite explorer</strong> (PostGIS boundaries, Sentinel-2 indicators): land-cover/built-up change at district level — phase 3.</li>
+          <li><strong>Transparent forecasting:</strong> interpretable baselines first, backtested, probability ranges with uncertainty — phase 3.</li>
+          <li><strong>Stack evolution:</strong> SQLite MVP → PostgreSQL/PostGIS; static dashboard → Next.js + FastAPI; Docker local first, VPS once stable.</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <span>Nepal Election Intelligence MVP · neutral, evidence-based, aggregate public data</span>
+      <span id="footer-stamp">Generated 2026-12-28T15:39:53+00:00</span>
+    </footer>
+  </main>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
