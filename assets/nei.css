@@ -222,6 +222,7 @@ code, .mono {
 }
 
 /* Cards & Grids */
+[hidden] { display: none !important; } /* e.g. Phase 3 GIS section, hidden 2026-12-28 */
 .card {
   background: linear-gradient(180deg, var(--card2), var(--card));
   border: 1px solid var(--border);
