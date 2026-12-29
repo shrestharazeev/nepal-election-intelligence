@@ -230,6 +230,55 @@
     </table></div>`;
   }
 
+  function renderPhase2(p2) {
+    if (!p2 || !p2.swing_table) {
+      setHtml("phase2-note", "Awaiting official dataset.");
+      return;
+    }
+    const signed = (v, suffix = "") => v == null ? "—" :
+      `${v > 0 ? "+" : ""}${v}${suffix}`;
+    setHtml("phase2-note", esc(p2.note || ""));
+    const e26 = p2.election_2026 || {}, e22 = p2.election_2022 || {};
+    setHtml("phase2-turnout",
+      `<p class="small">Turnout: <strong>2026</strong> ${pct(e26.turnout_fptp_pct)} FPTP / ${pct(e26.turnout_pr_pct)} PR of ${num(e26.registered_voters)} registered · ` +
+      `<strong>2022</strong> ${pct(e22.turnout_fptp_pct)} FPTP / ${pct(e22.turnout_pr_pct)} PR of ${num(e22.registered_voters)} registered.</p>`);
+    setHtml("phase2-swing-table", `<div class="table-wrap"><table>
+      <thead><tr><th>Party</th><th class="num">FPTP seats</th><th class="num">PR seats</th>
+      <th class="num">Total 2026</th><th class="num">Total 2022</th><th class="num">Seat change</th>
+      <th class="num">PR vote 2026</th><th class="num">PR vote 2022</th><th class="num">Swing (pp)</th></tr></thead>
+      <tbody>${p2.swing_table.map((r) => `<tr>
+        <td><strong>${esc(r.party)}</strong></td>
+        <td class="num">${num(r.fptp_seats)}</td><td class="num">${num(r.pr_seats)}</td>
+        <td class="num"><strong>${num(r.total_seats)}</strong></td>
+        <td class="num">${r.total_seats_2022 == null ? "new" : num(r.total_seats_2022)}</td>
+        <td class="num">${signed(r.seat_change)}</td>
+        <td class="num">${pct(r.pr_vote_pct)}</td>
+        <td class="num">${pct(r.pr_vote_pct_2022)}</td>
+        <td class="num">${signed(r.pr_swing_pp)}</td></tr>`).join("")}</tbody>
+    </table></div>`);
+    setHtml("phase2-province-table", `<div class="table-wrap"><table>
+      <thead><tr><th>Province</th><th class="num">Population 2021</th><th class="num">Share</th>
+      <th class="num">Literacy 5+</th><th class="num">People's Voice items</th>
+      <th class="num">Need items</th><th class="num">Items / 100k pop.</th></tr></thead>
+      <tbody>${(p2.province_context || []).map((r) => `<tr>
+        <td><strong>${esc(r.province)}</strong></td>
+        <td class="num">${num(r.population)}</td>
+        <td class="num">${pct(r.population_share_pct)}</td>
+        <td class="num">${pct(r.literacy_5plus_pct)}</td>
+        <td class="num">${num(r.pv_items)}</td>
+        <td class="num">${num(r.pv_need_items)}</td>
+        <td class="num">${r.pv_items_per_100k == null ? "—" : r.pv_items_per_100k}</td></tr>`).join("")}</tbody>
+    </table></div>`);
+    const src = [...(p2.results_sources || []), ...(p2.census_sources || [])]
+      .map((s) => { const u = safeUrl(s.url);
+        return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a>` : esc(s.name); })
+      .join(" · ");
+    setHtml("phase2-sources",
+      `<p>${esc(p2.results_status_note || "")}</p><p>Sources: ${src}</p>` +
+      ((p2.pending || []).length
+        ? `<p>Pending: ${esc(p2.pending.join("; "))}</p>` : ""));
+  }
+
   function hydrate(data) {
     const dq = data.data_quality || {};
     const pv = data.peoples_voice || {};
@@ -321,6 +370,7 @@
     setHtml("pv-province-table", renderPlaceTable(pv.by_province));
     setHtml("pv-district-table", renderPlaceTable(pv.by_district));
     setHtml("pv-wada-table", renderPlaceTable(pv.by_wada));
+    renderPhase2(data.phase2);
 
     const words = pv.sample_public_words || [];
     setHtml("pv-words", words.length
