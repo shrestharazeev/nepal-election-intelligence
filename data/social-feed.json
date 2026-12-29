@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-29T14:43:37.440Z",
+  "generated_at": "2026-12-29T23:14:58.999Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 229,
+  "total_items": 236,
   "by_layer": {
-    "people": 130,
-    "discovery": 99,
+    "people": 132,
+    "discovery": 104,
     "manual": 0
   },
   "by_sentiment": {
     "positive": 9,
-    "neutral": 115,
+    "neutral": 117,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 75
+      "count": 77
     },
     {
       "name": "Mastodon",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Web mentions",
-      "count": 99
+      "count": 104
     },
     {
       "name": "YouTube",
@@ -33,7 +33,7 @@
   "party_counts_alpha": [
     {
       "name": "CPN (Maoist Centre)",
-      "count": 1
+      "count": 2
     },
     {
       "name": "CPN (UML)",
@@ -53,13 +53,13 @@
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 20
+      "count": 21
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 77
+      "count": 78
     },
     {
       "name": "Gagan Thapa",
@@ -101,7 +101,7 @@
     },
     {
       "name": "education",
-      "count": 2
+      "count": 3
     },
     {
       "name": "electricity",
@@ -166,6 +166,46 @@
   ],
   "items": [
     {
+      "id": "4f7ddb3d1e1964ef",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/anecdotas.substack.com/post/3n5tqzhh5yk2t",
+      "published_at": "2026-12-29T22:59:41.442Z",
+      "text": "👀 En #GOOGLE: \"Gold rate today\", \"Iran\", \"Hantavirus\", \"Election Results\" y \"Epstein files\". Detrás, del sexto al décimo, aparecen \"Silver price today\", \"Nancy Guthrie update\", \"Mississippi senate race\", \"Winter storm watch\" y \"Nepal\". 🔴 acortar.link/PHEFgO 🔎",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "d95f6dac04e7ff0b",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n5t4tzyd3i22",
+      "published_at": "2026-12-29T16:58:41.999Z",
+      "text": "The Rastriya Swatantra Party (RSP) has formed seven specialized sub-committees to oversee the selection of candidates for the forthcoming local elections. #NepalPolitics https://nepalreadout.com/en/st/5EKteKQhmBFEFoJmikbGTl",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "04af207d732e507a",
       "platform": "Bluesky",
       "via": "",
@@ -198,6 +238,25 @@
       "issues": [],
       "district": "",
       "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "78b3174b4588938e",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DVXMzQ1dQTEJhNjh1WmVPdHA0eC1oUnBscl9fWm11d0tNZmJpQXdsdUNPSnBZUVVaelN2eml1cG13bE90em5IaEdLUjY5RDBvalE?oc=5",
+      "published_at": "2026-12-29T12:48:55.000Z",
+      "text": "Demonstration Alert - U.S. Embassy Kathmandu, Nepal Location: Kathmandu, Nepal Event: Nepali political and youth groups have organized demonstrations in Kathmandu related to heightened U.S. tensions with Cuba. Additional demonstrations are expecte - Instagram",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "Kathmandu",
+      "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -293,6 +352,27 @@
       "layer": "discovery",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObW9XOElHQjlOWkVEQkJqaHJURXBvczQ0Q2tBMUVTOEtaVEVXT0RHbkh1RTVCSEtjT0wyYjY5NldUa2YwZkwtZXlzU0o1bzJEcmlyYXVtNDJmdWlqMzZTZmx2ZFI0QWtTQnZmTS0tcXNZSjVLOFlhRFdlRXZ2OXFlN3pacHFUUWlFR21jMkxXbTdjV2hwOHVCNVVpaFZvSlI5d094VjJpNUdIdmJVYWNURXoxZE9aT3N1UkVhWG5uNHNmZXFic19TVDJCeS1oa1dYb3BORTR1N1Y?oc=5",
       "published_at": "2026-12-28T18:39:03.000Z",
+      "text": "Today In History: On December 28, 2007, Nepal's parliament voted overwhelmingly to abolish the country's centuries-old monarchy and declare it a republic. The decision, part of a deal with former Maoist rebels, marked a historic step towards ending royal rule. King Gyanendra was to remain on the throne until the first meeting of the newly elected Constituent Assembly. | #VantageOnFirstpost with [user] - Facebook",
+      "parties": [
+        "CPN (Maoist Centre)"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "5d4a6a3c0158b81a",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNk1QNlJQc19MT0xnenBEZWN0M1R0NlZQblVVSEdxVnRjSkRJd21ETkJhM0JRaUJKcC1PZDg2T0RJVElsVnNTSE0xSTJoS2RTZXVEQXNMZVp5MnY0dFN4VXppV1NjYXlxSWExbU9Qd1VWWXIwZGdZa29UTGQxMHV1MzRsMVFzaEVXMGEwYXlLRW9HV1VyZkdiS1hDNWxRclZVU2dya2RwejAxNDlSODdXTnBmNHhabG44c09mRGtEV3MzVlVVUi1VSTk0Wk5zbkZmdFFYSlBFYUYxQQ?oc=5",
+      "published_at": "2026-12-28T18:35:45.000Z",
       "text": "Today In History: On December 28, 2007, Nepal's parliament voted overwhelmingly to abolish the country's centuries-old monarchy and declare it a republic. The decision, part of a deal with former Maoist rebels, marked a historic step towards ending royal rule. King Gyanendra was to remain on the throne until the first meeting of the newly elected Constituent Assembly. | #VantageOnFirstpost with [user] - Facebook",
       "parties": [
         "CPN (Maoist Centre)"
@@ -1157,6 +1237,27 @@
       "leaders": [],
       "issues": [
         "jobs"
+      ],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "4338a9a35361c3f5",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMmhOMEY4cDNfZXJIWGdTSmJwdjdrTHZ6aDFHb2lqVlc0bVJsOGVDVFlYUGVOMEVwbjgySlJlakt0bXFnS0NVRUVxODh6cl9mMTRuNldwT0p4Q0tWa0w0NE1DbndPaUVEQUhJRGFXaHpvUXBBSDY4d05Udw?oc=5",
+      "published_at": "2026-12-27T13:23:26.000Z",
+      "text": "Remittance paisa aayo, bikas | Dr. Uddhav Sigdel | Sushant Pradhan Podcast Our Australian Higher Education Partner \"Kaplan Business School Australia\" Our Automobile Partner \"Kia Nepal\" #learnontiktok - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [
+        "education"
       ],
       "district": "",
       "sentiment": "neutral",
@@ -3403,6 +3504,25 @@
       "views": 0
     },
     {
+      "id": "b2f7adfff7c6a43b",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kNGx4elFxeDQzQ2dGYTV3ZUNOVWxXUTkyRXhxOWxzZjJMQVlNOS0xVVdFTkZqNjdYMmM1ekRxbGtzbFVtNVZzWVhnRGU5UkFpZkR5b21fazFDMXN0ZDVFRkhJd1pkcUVN?oc=5",
+      "published_at": "2026-12-20T11:11:56.000Z",
+      "text": "#nepalpoliticalnew - X",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "2259c5ff44d7c13a",
       "platform": "Bluesky",
       "via": "",
@@ -4732,6 +4852,27 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMdlNIbFc0T1NWcVhnY0VRdExkMWptTDNoZkVSbnNmZXcwMWUydDhobE02YkNQek12RzB0Z2pWYWdXWjRxN1FnZEY5SVg1MVRjd0VfUWc0VTZNQ1E3OHVLbjE2a012OF90dEpubnFB?oc=5",
       "published_at": "2026-11-23T08:00:00.000Z",
       "text": "स्वदेश फर्किए प्रधानमन्त्री बालेन शाह #BalenShah #PrimeMinister #IndiaVisit #baahrakharinews #newscapsule - TikTok",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "ad29967c6665267f",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZHJLVlQ3NHM1VVNOZ0I1MlJnbU9rT0ZEdmk3amhOVHh2dFJaejBIMFV1cXhqQ1Joc0FfVzQydzNXS0ltUFhKcHFWRURBa3FOSXl2NDZYUkhTdkk0R0JDRmF1dTdZY1ZBRTVtVEpENHkyUQ?oc=5",
+      "published_at": "2026-11-23T08:00:00.000Z",
+      "text": "मोदीले बालेनलाई दिेको भाषण: भारत सशक्त नेपालको पक्षमा छ - TikTok",
       "parties": [],
       "leaders": [
         "Balendra Shah"
