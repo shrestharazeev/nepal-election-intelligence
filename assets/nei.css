@@ -945,6 +945,16 @@ ul.clean li { margin: 7px 0; color: var(--text-soft); }
   font-size: 0.8rem;
 }
 
+/* Phase 3 map */
+.map-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 10px 0; }
+.phase3-map { background: #0b1220; border: 1px solid rgba(148,163,184,.25); border-radius: 12px; padding: 8px; }
+.phase3-svg { width: 100%; height: auto; display: block; }
+.map-region { cursor: pointer; outline: none; }
+.map-region:hover, .map-region:focus { stroke: #f8fafc; stroke-width: 1.6; }
+.map-legend { margin: 8px 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.legend-swatch { display: inline-block; width: 14px; height: 10px; border-radius: 2px; border: 1px solid rgba(148,163,184,.4); vertical-align: middle; }
+.map-detail { background: rgba(34,211,238,.07); border: 1px solid rgba(34,211,238,.25); border-radius: 10px; padding: 10px 12px; margin: 8px 0 14px; line-height: 1.55; }
+
 /* Responsive */
 @media (max-width: 960px) {
   .kpi-grid { grid-template-columns: 1fr 1fr; }
