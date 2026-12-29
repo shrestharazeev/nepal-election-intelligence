@@ -279,6 +279,175 @@
         ? `<p>Pending: ${esc(p2.pending.join("; "))}</p>` : ""));
   }
 
+  // 9. Phase 3 GIS / satellite explorer: SVG choropleth drawn from open
+  // HDX GeoJSON (no tile CDN; static-site friendly). Values are rates/
+  // shares; missing = unpainted. Land/coverage context, not intention.
+  const PHASE3_LAYERS = {
+    built_share: { level: "district", label: "Built-up share 2020", unit: "%",
+      value: (r) => r.built_up_share_2020_pct, stops: [0, 0.25, 0.75, 1.5, 3, 6] },
+    built_change: { level: "district", label: "Built-up growth 1990→2020", unit: "%",
+      value: (r) => r.built_up_change_1990_2020_pct, stops: [0, 75, 125, 175, 250, 400] },
+    pv_density: { level: "district", label: "People's Voice items / 1,000 km²", unit: "",
+      value: (r) => r.area_km2 ? (r.pv_items || 0) / r.area_km2 * 1000 : null,
+      stops: [0, 0.5, 1.5, 3, 6, 12] },
+    pop_density: { level: "province", label: "Population density 2021", unit: "/km²",
+      value: (r) => r.population_density_km2, stops: [0, 75, 150, 300, 450, 650] },
+    literacy: { level: "province", label: "Literacy 5+ 2021", unit: "%",
+      value: (r) => r.literacy_5plus_pct, stops: [60, 70, 76, 79, 81, 83] }
+  };
+  const PHASE3_COLORS = ["#1e293b", "#164e63", "#0e7490", "#0891b2", "#22d3ee", "#a5f3fc"];
+  let phase3State = null;
+
+  function phase3Color(layer, v) {
+    if (v == null || Number.isNaN(Number(v))) return "#111827";
+    let idx = 0;
+    layer.stops.forEach((s, i) => { if (Number(v) >= s) idx = i; });
+    return PHASE3_COLORS[Math.min(idx, PHASE3_COLORS.length - 1)];
+  }
+
+  function geomToPath(geom, proj) {
+    const ring = (coords) => coords.map((c, i) => {
+      const [x, y] = proj(c[0], c[1]);
+      return `${i ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`;
+    }).join("") + "Z";
+    if (geom.type === "Polygon") return geom.coordinates.map(ring).join("");
+    if (geom.type === "MultiPolygon")
+      return geom.coordinates.map((p) => p.map(ring).join("")).join("");
+    return "";
+  }
+
+  function renderPhase3Map() {
+    const st = phase3State;
+    if (!st) return;
+    const key = document.getElementById("phase3-layer")?.value || "built_share";
+    const layer = PHASE3_LAYERS[key];
+    const fc = layer.level === "district" ? st.districts : st.provinces;
+    const rows = layer.level === "district" ? st.districtRows : st.provinceRows;
+    if (!fc) {
+      setHtml("phase3-map", '<p class="muted small">Map geometry could not be loaded — see the table below.</p>');
+      return;
+    }
+    // equirectangular fit, lon scaled by cos(28°) for Nepal's latitude
+    const W = 960, H = 520, kx = Math.cos(28 * Math.PI / 180);
+    let minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9;
+    const scan = (coords) => {
+      if (typeof coords[0] === "number") {
+        minX = Math.min(minX, coords[0] * kx); maxX = Math.max(maxX, coords[0] * kx);
+        minY = Math.min(minY, coords[1]); maxY = Math.max(maxY, coords[1]);
+      } else coords.forEach(scan);
+    };
+    fc.features.forEach((f) => scan(f.geometry.coordinates));
+    const scale = Math.min(W / (maxX - minX), H / (maxY - minY));
+    const ox = (W - (maxX - minX) * scale) / 2, oy = (H - (maxY - minY) * scale) / 2;
+    const proj = (lon, lat) => [ox + (lon * kx - minX) * scale,
+                                oy + (maxY - lat) * scale];
+    const paths = fc.features.map((f) => {
+      const name = f.properties.name;
+      const row = rows[name] || {};
+      const v = layer.value(row);
+      const shown = v == null ? "no data" : `${Number(v).toFixed(v < 10 ? 2 : 0)}${layer.unit}`;
+      return `<path d="${geomToPath(f.geometry, proj)}" fill="${phase3Color(layer, v)}"
+        stroke="#0b1220" stroke-width="0.7" class="map-region"
+        data-name="${esc(name)}" tabindex="0" role="button"
+        aria-label="${esc(name)}: ${esc(layer.label)} ${esc(shown)}">
+        <title>${esc(name)} — ${esc(layer.label)}: ${esc(shown)}</title></path>`;
+    }).join("");
+    setHtml("phase3-map",
+      `<svg viewBox="0 0 ${W} ${H}" class="phase3-svg" aria-hidden="false">${paths}</svg>`);
+    setHtml("phase3-legend",
+      `<strong>${esc(layer.label)}</strong> ` +
+      layer.stops.map((s, i) =>
+        `<span class="legend-swatch" style="background:${PHASE3_COLORS[i]}"></span> ≥${s}${layer.unit}`
+      ).join(" ") +
+      ` <span class="legend-swatch" style="background:#111827"></span> no data` +
+      ` · ${layer.level === "district" ? "77 districts" : "7 provinces"} · click a region for details`);
+    document.querySelectorAll("#phase3-map .map-region").forEach((el) => {
+      const show = () => renderPhase3Detail(layer.level, el.dataset.name);
+      el.addEventListener("click", show);
+      el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } });
+    });
+  }
+
+  function renderPhase3Detail(level, name) {
+    const st = phase3State;
+    const r = (level === "district" ? st.districtRows : st.provinceRows)[name];
+    if (!r) { setHtml("phase3-detail", `${esc(name)} — no data loaded.`); return; }
+    const bu = r.built_up_km2 || {};
+    const issues = (r.pv_top_issues || []).map((i) => esc(i.name || i)).join(", ");
+    setHtml("phase3-detail",
+      `<strong>${esc(name)}</strong>${r.province ? ` · ${esc(r.province)} Province` : ""}` +
+      ` · area ${num(Math.round(r.area_km2 || 0))} km²` +
+      (r.population_2021 ? ` · population 2021 ${num(r.population_2021)} · literacy ${pct(r.literacy_5plus_pct)}` : "") +
+      `<br>Built-up (GHSL satellite estimate): 1990 ${bu["1990"] ?? "—"} km² → 2020 ${bu["2020"] ?? "—"} km²` +
+      ` (${r.built_up_change_1990_2020_pct == null ? "—" : "+" + r.built_up_change_1990_2020_pct + "%"},` +
+      ` ${r.built_up_share_2020_pct ?? "—"}% of area in 2020)` +
+      `<br>People's Voice conversation: ${num(r.pv_items)} items, ${num(r.pv_need_items)} need-language` +
+      (issues ? ` · top issues: ${issues}` : "") +
+      ` <span class="muted">(coverage only — not need prevalence, not voter intention)</span>`);
+  }
+
+  async function renderPhase3(p3) {
+    if (!p3 || !p3.district_rows) {
+      setHtml("phase3-note", "Awaiting open boundary/satellite dataset.");
+      return;
+    }
+    setHtml("phase3-note", esc(p3.note || ""));
+    const nat = p3.national_built_up_km2 || {};
+    setHtml("phase3-national",
+      `<p class="small">Nepal built-up surface (GHSL): <strong>${num(Math.round(nat["1990"] || 0))} km² in 1990 → ` +
+      `${num(Math.round(nat["2020"] || 0))} km² in 2020</strong> across 77 districts. ` +
+      `District census population is not loaded yet, so population layers are province-level only.</p>`);
+    const top = [...p3.district_rows]
+      .sort((a, b) => (b.built_up_km2["2020"] || 0) - (a.built_up_km2["2020"] || 0))
+      .slice(0, 10);
+    setHtml("phase3-table", `<div class="table-wrap"><table>
+      <thead><tr><th>District</th><th>Province</th><th class="num">Built-up 1990 km²</th>
+      <th class="num">Built-up 2020 km²</th><th class="num">Growth</th>
+      <th class="num">Share of area 2020</th><th class="num">PV items</th></tr></thead>
+      <tbody>${top.map((r) => `<tr><td><strong>${esc(r.district)}</strong></td>
+        <td>${esc(r.province)}</td><td class="num">${r.built_up_km2["1990"]}</td>
+        <td class="num"><strong>${r.built_up_km2["2020"]}</strong></td>
+        <td class="num">${r.built_up_change_1990_2020_pct == null ? "—" : "+" + r.built_up_change_1990_2020_pct + "%"}</td>
+        <td class="num">${r.built_up_share_2020_pct}%</td>
+        <td class="num">${num(r.pv_items)}</td></tr>`).join("")}</tbody>
+    </table></div>`);
+    const b = p3.boundaries || {};
+    const sat = (p3.satellite_sources || [])[0] || {};
+    const satUrl = safeUrl(sat.url), bUrl = safeUrl(b.source_url);
+    setHtml("phase3-sources",
+      `<p>${esc(b.attribution || "")}${bUrl ? ` (<a href="${esc(bUrl)}" target="_blank" rel="noopener noreferrer">HDX COD-AB</a>)` : ""}` +
+      ` · ${esc(sat.name || "")} (${esc(sat.license || "")})${satUrl ? ` <a href="${esc(satUrl)}" target="_blank" rel="noopener noreferrer">GHSL</a>` : ""}` +
+      ` · Boundaries display-simplified, not for surveying/legal use.</p>` +
+      `<p>${esc(p3.satellite_method || "")}</p>` +
+      ((p3.pending || []).length ? `<p>Pending: ${esc(p3.pending.join("; "))}</p>` : ""));
+    phase3State = {
+      districts: null, provinces: null,
+      districtRows: Object.fromEntries(p3.district_rows.map((r) => [r.district, r])),
+      provinceRows: Object.fromEntries((p3.province_rows || []).map((r) => [r.province, r]))
+    };
+    const load = async (url) => {
+      try { const r = await fetch(url); return r.ok ? await r.json() : null; }
+      catch { return null; }
+    };
+    const loadDistricts = async () => {
+      const single = await load(p3.geojson?.districts_url || "data/geo/nepal-districts.geojson");
+      if (single?.features?.length) return single;
+      // Published site splits districts into parts (upload size limit);
+      // geometry is identical, merged here in order.
+      const parts = await Promise.all([1, 2, 3, 4].map((i) =>
+        load(`data/geo/nepal-districts-${i}.geojson`)));
+      const features = parts.flatMap((p) => p?.features || []);
+      return features.length ? { type: "FeatureCollection", features } : null;
+    };
+    [phase3State.districts, phase3State.provinces] = await Promise.all([
+      loadDistricts(),
+      load(p3.geojson?.provinces_url || "data/geo/nepal-provinces.geojson")
+    ]);
+    renderPhase3Map();
+    document.getElementById("phase3-layer")
+      ?.addEventListener("change", renderPhase3Map);
+  }
+
   function hydrate(data) {
     const dq = data.data_quality || {};
     const pv = data.peoples_voice || {};
@@ -371,6 +540,7 @@
     setHtml("pv-district-table", renderPlaceTable(pv.by_district));
     setHtml("pv-wada-table", renderPlaceTable(pv.by_wada));
     renderPhase2(data.phase2);
+    renderPhase3(data.phase3);
 
     const words = pv.sample_public_words || [];
     setHtml("pv-words", words.length
