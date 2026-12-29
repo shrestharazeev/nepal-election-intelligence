@@ -32,6 +32,7 @@ const FEED_PATH = path.join(ROOT, "data", "social-feed.json");
 const SUMMARY_PATH = path.join(ROOT, "summary.json");
 const MANUAL_DIR = path.join(ROOT, "data", "imports", "manual");
 const MAX_ITEMS = 500;
+const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS) || 90;
 const SEED_ONLY = process.argv.includes("--seed-summary");
 const USER_AGENT = "NepalElectionIntelligence/1.0 (+https://shrestharazeev.github.io/nepal-election-intelligence/)";
 
@@ -104,6 +105,25 @@ const DISTRICTS = {
 // Transparent baseline lexicon (NOT a trained ML model)
 const POS_RE = /\b(good|great|support|progress|agreement|success|reform|win|wins|won|thank|hope|better|strong|approved)\b|राम्रो|समर्थन|सहमति|सफल|सुधार|जित|प्रगति|आशा|स्वागत/i;
 const NEG_RE = /\b(bad|corrupt|corruption|fraud|crisis|fail|failed|protest|problem|lack|shortage|angry|scam|worst|alleged|accused)\b|भ्रष्टाचार|समस्या|आन्दोलन|ठगी|महँगी|महंगी|अलपत्र|फटाहा|कमजोरी|खराब|आरोप|कमी|विरोध/i;
+
+// Relevance: a Nepal anchor is required. Bare "congress", "oli" or shared
+// Devanagari words also match US, Indian Hindi and Marathi posts.
+const NEPAL_RE = /nepal|kathmandu|pokhara|\bbalen\b|balendra|lamichhane|deuba|prachanda|\bUML\b|swatantra party|नेपाल|काठमाडौ|पोखरा|बालेन|रास्वपा|एमाले|देउवा|प्रचण्ड|लामिछाने|(छैन|भएको|गर्ने|गर्न|हुन्छ|लाई)/i;
+// YouTube comments and r/Nepal come from Nepal-specific searches, and manual
+// rows were chosen by a person, so their short text needs no anchor.
+const TRUSTED_PLATFORMS = new Set(["YouTube", "Reddit"]);
+
+function isRelevant(item) {
+  if (item.layer === "manual") return true;
+  if (item.layer === "people" && TRUSTED_PLATFORMS.has(item.platform)) return true;
+  return NEPAL_RE.test(item.text);
+}
+
+function isRecent(item, now = Date.now()) {
+  return now - Date.parse(item.published_at) <= MAX_AGE_DAYS * 86400000;
+}
+
+const keep = (item) => Boolean(item) && isRelevant(item) && isRecent(item);
 
 function scrubPii(text) {
   return String(text || "")
@@ -194,10 +214,15 @@ function normalizeItem(raw) {
   const published = raw.published_at || raw.post_date || new Date().toISOString();
   const parsedDate = new Date(published);
   const iso = Number.isNaN(parsedDate.getTime()) ? new Date().toISOString() : parsedDate.toISOString();
+  // Discovery items are Google News headlines, not posts collected from the
+  // platform: label them "Web mentions" and keep the searched site in "via".
+  const isDiscovery = raw.layer === "discovery";
+  const platform = String(raw.platform || "Other");
   return {
     id: itemId(url, text),
-    platform: String(raw.platform || "Other"),
-    source_name: String(raw.source_name || raw.platform || "Public source"),
+    platform: isDiscovery ? "Web mentions" : platform,
+    via: isDiscovery ? String(raw.via || platform) : "",
+    source_name: isDiscovery ? "Web mentions (Google News RSS)" : String(raw.source_name || raw.platform || "Public source"),
     layer: ["people", "discovery", "manual"].includes(raw.layer) ? raw.layer : "people",
     url,
     published_at: iso,
@@ -588,7 +613,8 @@ function buildSummary(items, sources) {
   const bySentiment = { positive: 0, neutral: 0, negative: 0 };
   for (const i of items) {
     byLayer[i.layer] = (byLayer[i.layer] || 0) + 1;
-    bySentiment[i.sentiment] = (bySentiment[i.sentiment] || 0) + 1;
+    // Headlines are not public opinion, so they are not counted as sentiment.
+    if (i.layer !== "discovery") bySentiment[i.sentiment] = (bySentiment[i.sentiment] || 0) + 1;
   }
   return {
     generated_at: new Date().toISOString(),
@@ -651,7 +677,7 @@ async function main() {
   const map = new Map();
   for (const raw of [...existing, ...incoming]) {
     const norm = normalizeItem(raw);
-    if (!norm) continue;
+    if (!keep(norm)) continue;
     map.set(norm.id, norm);
   }
   const merged = [...map.values()]
@@ -660,8 +686,10 @@ async function main() {
 
   // Failure preservation: a run where every live collector errored (or the
   // existing feed failed to parse) must never shrink the published feed.
+  // Compare with what survives the filters, so intended removals do not trip the guard.
+  const retained = new Set(existing.map(normalizeItem).filter(keep).map((i) => i.id)).size;
   const liveOk = sources.some((s) => s.status === "ok" && s.fetched > 0);
-  if (existing.length && merged.length < existing.length && !liveOk) {
+  if (merged.length < Math.min(retained, MAX_ITEMS) && !liveOk) {
     console.error(`Refusing to shrink feed ${existing.length} -> ${merged.length} on a failed run; keeping existing file.`);
     process.exit(1);
   }
