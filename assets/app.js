@@ -282,6 +282,10 @@
   // 9. Phase 3 GIS / satellite explorer: SVG choropleth drawn from open
   // HDX GeoJSON (no tile CDN; static-site friendly). Values are rates/
   // shares; missing = unpainted. Land/coverage context, not intention.
+  // HIDDEN 2026-12-28 at Rajiv's request — code + geo data kept dormant.
+  // To restore: SHOW_PHASE3 = true, remove `hidden` from #phase3 in
+  // index.html, and uncomment the "9. GIS / Satellite" jump-nav link.
+  const SHOW_PHASE3 = false;
   const PHASE3_LAYERS = {
     built_share: { level: "district", label: "Built-up share 2020", unit: "%",
       value: (r) => r.built_up_share_2020_pct, stops: [0, 0.25, 0.75, 1.5, 3, 6] },
@@ -540,7 +544,7 @@
     setHtml("pv-district-table", renderPlaceTable(pv.by_district));
     setHtml("pv-wada-table", renderPlaceTable(pv.by_wada));
     renderPhase2(data.phase2);
-    renderPhase3(data.phase3);
+    if (SHOW_PHASE3) renderPhase3(data.phase3); // hidden 2026-12-28, see flag above
 
     const words = pv.sample_public_words || [];
     setHtml("pv-words", words.length
