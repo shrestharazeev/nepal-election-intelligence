@@ -23,6 +23,223 @@
   };
   const titleCase = (s) => String(s || "").replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 
+  /* ---------- UI language (EN / नेपाली), tabs, shareable URL state ----------
+     Note: ?lang= is shared by design — lang=ne means Nepali UI labels AND
+     the Nepali item-language filter; lang=ne-romanized filters items only. */
+  const I18N = {
+    en: {
+      nav_dashboard: "Live Dashboard", nav_2027: "2026 Results & 2027 Elections",
+      hero_title: "Public Conversation & Election Intelligence",
+      tab_overview: "Overview", tab_conversation: "Conversation",
+      tab_results: "Results", tab_about: "About & trust",
+      jump_peoples_voice: "People's Voice", jump_mentions: "1. Parties & Leaders",
+      jump_sentiment: "2. Sentiment", jump_issues: "3. Issues & Spikes",
+      jump_geography: "4. Geography", jump_trends: "5. Daily Trends",
+      jump_coverage: "6. Coverage & Quality", jump_latest: "7. Latest Feed",
+      jump_phase2: "8. Results & Census",
+      disclaimer_heading: "Important:",
+      pv_layers: "People's Voice layers", top_parties: "Top mentioned parties",
+      live_feed: "🔴 Live activity feed",
+      what_changed: "What changed today — and why",
+      what_changed_sub: "Biggest 24-hour moves in collected conversation vs the prior 24 hours, with source links. Volume change is not voter intention.",
+      peoples_voice: "🗣️ People's Voice — what public needs & lacks",
+      mentions: "Party & candidate public mention trends",
+      sentiment: "Sentiment trends — overall & Nepali-language",
+      issues: "Trending election topics / issues & spike alerts",
+      geography: "Province & district trends",
+      trends: "Daily / weekly / monthly comparisons",
+      coverage: "Source coverage & data-quality indicators",
+      latest: "Latest collected items (with source links)",
+      phase2: "Phase 2 — Official results & census (ground-truth context)",
+      local_2027: "2027 local elections — structure",
+      about: "About NEI & trust", who_runs: "Who runs this",
+      corrections: "Corrections", how_to_read: "How to read these numbers",
+      methodology: "Methodology & boundaries", roadmap: "NEI roadmap",
+      daily_sentiment: "Daily volume stacked by sentiment (last 15 days)",
+      experimental: "EXPERIMENTAL",
+      exp_title: "Experimental lexicon sentiment — not validated, not voter intention",
+      from_date: "From", to_date: "To", clear_filters: "Clear filters",
+      search_items: "Search headline, text, or source…",
+      share_hint: "Filters are saved in the page URL — copy the link to share this exact view.",
+      footer_note: "Nepal Election Intelligence MVP · neutral, evidence-based, aggregate public data",
+      kpi_archive: "Archive total (all collected)", kpi_total: "Total items collected",
+      kpi_platforms: "Platforms ok", kpi_people: "People's voice items",
+      kpi_needs: "People need-language",
+      web_mentions: "Web mentions (discovery)",
+      web_mention_tag: "Web mention — discovery link, not a verified social post",
+      no_what_changed: "No notable 24-hour changes flagged in the latest data."
+    },
+    ne: {
+      nav_dashboard: "प्रत्यक्ष ड्यासबोर्ड", nav_2027: "२०२६ नतिजा र २०२७ निर्वाचन",
+      hero_title: "सार्वजनिक छलफल र निर्वाचन जानकारी",
+      tab_overview: "सिंहावलोकन", tab_conversation: "छलफल",
+      tab_results: "नतिजा", tab_about: "बारेमा र विश्वास",
+      jump_peoples_voice: "जनताको आवाज", jump_mentions: "१. दल र नेता",
+      jump_sentiment: "२. भावना", jump_issues: "३. मुद्दा र वृद्धि",
+      jump_geography: "४. भूगोल", jump_trends: "५. दैनिक प्रवृत्ति",
+      jump_coverage: "६. कभरेज र गुणस्तर", jump_latest: "७. पछिल्लो फिड",
+      jump_phase2: "८. नतिजा र जनगणना",
+      disclaimer_heading: "महत्त्वपूर्ण:",
+      pv_layers: "जनताको आवाजका तहहरू", top_parties: "सबैभन्दा बढी उल्लेखित दलहरू",
+      live_feed: "🔴 प्रत्यक्ष गतिविधि फिड",
+      what_changed: "आज के परिवर्तन भयो — र किन",
+      what_changed_sub: "अघिल्लो २४ घण्टाको तुलनामा सङ्कलित छलफलमा भएका ठूला परिवर्तनहरू, स्रोत लिङ्कसहित। छलफलको मात्रा मतदाताको मनसाय होइन।",
+      peoples_voice: "🗣️ जनताको आवाज — जनतालाई के चाहिन्छ, के छैन",
+      mentions: "दल र उम्मेदवारको सार्वजनिक उल्लेख प्रवृत्ति",
+      sentiment: "भावना प्रवृत्ति — समग्र र नेपाली भाषा",
+      issues: "चर्चित निर्वाचन विषय / मुद्दा र वृद्धि सूचना",
+      geography: "प्रदेश र जिल्ला प्रवृत्ति",
+      trends: "दैनिक / साप्ताहिक / मासिक तुलना",
+      coverage: "स्रोत कभरेज र तथ्याङ्क गुणस्तर",
+      latest: "पछिल्ला सङ्कलित सामग्री (स्रोत लिङ्कसहित)",
+      phase2: "चरण २ — आधिकारिक नतिजा र जनगणना",
+      local_2027: "२०२७ स्थानीय निर्वाचन — संरचना",
+      about: "NEI बारेमा र विश्वास", who_runs: "यो कसले चलाउँछ",
+      corrections: "सुधार", how_to_read: "यी अङ्कहरू कसरी बुझ्ने",
+      methodology: "विधि र सीमा", roadmap: "NEI योजना",
+      daily_sentiment: "भावनाअनुसार दैनिक मात्रा (पछिल्ला १५ दिन)",
+      experimental: "प्रयोगात्मक",
+      exp_title: "प्रयोगात्मक शब्द-आधारित भावना — प्रमाणित छैन, मतदाताको मनसाय होइन",
+      from_date: "देखि", to_date: "सम्म", clear_filters: "फिल्टर हटाउनुहोस्",
+      search_items: "शीर्षक, पाठ वा स्रोत खोज्नुहोस्…",
+      share_hint: "फिल्टरहरू पृष्ठको URL मा सुरक्षित छन् — यही दृश्य साझा गर्न लिङ्क प्रतिलिपि गर्नुहोस्।",
+      footer_note: "नेपाल निर्वाचन जानकारी MVP · तटस्थ, प्रमाण-आधारित, समग्र सार्वजनिक तथ्याङ्क",
+      kpi_archive: "अभिलेख कुल (सबै सङ्कलित)", kpi_total: "कुल सङ्कलित सामग्री",
+      kpi_platforms: "सक्रिय प्लेटफर्म", kpi_people: "जनताको आवाज सामग्री",
+      kpi_needs: "जनताको आवश्यकता-भाषा",
+      web_mentions: "वेब उल्लेख (खोज)",
+      web_mention_tag: "वेब उल्लेख — खोज लिङ्क, प्रमाणित सामाजिक पोस्ट होइन",
+      no_what_changed: "पछिल्लो तथ्याङ्कमा उल्लेखनीय २४-घण्टे परिवर्तन देखिएन।"
+    }
+  };
+  const params0 = new URLSearchParams(location.search);
+  let uiLang = (params0.get("lang") === "ne" || params0.get("lang") === "en")
+    ? params0.get("lang")
+    : (localStorage.getItem("nei-lang") === "ne" ? "ne" : "en");
+  let currentTab = ["overview", "conversation", "results", "about"].includes(params0.get("tab"))
+    ? params0.get("tab") : "overview";
+  let lastData = null;
+  let filtersReady = false;
+  const t = (key) => (I18N[uiLang] && I18N[uiLang][key]) || I18N.en[key] || key;
+
+  const isDiscovery = (item) => item && (item.platform === "social_discovery"
+    || item.discovery === true || item.kind === "web_mention");
+  const platformLabel = (pl) => pl === "social_discovery" ? t("web_mentions") : String(pl || "—");
+  const webMentionTag = (item) => isDiscovery(item)
+    ? ` <span class="tag web-mention" title="${esc(t("web_mention_tag"))}">${esc(t("web_mention_tag"))}</span>` : "";
+  const sentBadge = (item) => {
+    const sent = ["positive", "negative", "neutral"].includes(item?.sentiment) ? item.sentiment : "neutral";
+    return `<span class="badge sent-${sent}" title="${esc(t("exp_title"))}" aria-label="${sent} sentiment (experimental)">${sent} · exp.</span>`;
+  };
+  const bindOnce = (el, event, fn) => {
+    if (!el || el.dataset.bound) return;
+    el.dataset.bound = "1";
+    el.addEventListener(event, fn);
+  };
+
+  function syncUrl() {
+    const params = new URLSearchParams(location.search);
+    params.set("tab", currentTab);
+    if (filtersReady) {
+      const setOrDel = (key, val, dflt) => {
+        if (val && val !== dflt) params.set(key, val); else params.delete(key);
+      };
+      setOrDel("q", $("#item-search")?.value.trim(), "");
+      setOrDel("platform", $("#item-platform")?.value, "all");
+      setOrDel("sent", $("#item-sent")?.value, "all");
+      setOrDel("from", $("#item-from")?.value, "");
+      setOrDel("to", $("#item-to")?.value, "");
+      const itemLang = $("#item-lang")?.value;
+      if (itemLang && itemLang !== "all") params.set("lang", itemLang);
+      else if (uiLang === "ne") params.set("lang", "ne");
+      else params.delete("lang");
+    } else if (uiLang === "ne") {
+      params.set("lang", "ne");
+    } else if (params.get("lang") === "ne" || params.get("lang") === "en") {
+      params.delete("lang");
+    }
+    history.replaceState(null, "", `${location.pathname}?${params.toString()}${location.hash}`);
+  }
+
+  function applyTab(tab, { scrollTo = null } = {}) {
+    if (!["overview", "conversation", "results", "about"].includes(tab)) tab = "overview";
+    currentTab = tab;
+    document.querySelectorAll("[data-tab-group]").forEach((el) => {
+      el.hidden = el.dataset.tabGroup !== tab;
+    });
+    document.querySelectorAll("[data-main-tab]").forEach((btn) => {
+      const active = btn.dataset.mainTab === tab;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+    syncUrl();
+    if (scrollTo) document.getElementById(scrollTo)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function applyLang(lang, { rerender = true } = {}) {
+    uiLang = lang === "ne" ? "ne" : "en";
+    document.documentElement.lang = uiLang;
+    try { localStorage.setItem("nei-lang", uiLang); } catch { /* private mode */ }
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      el.textContent = t(el.dataset.i18n);
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      el.placeholder = t(el.dataset.i18nPlaceholder);
+    });
+    [["lang-en", "en"], ["lang-ne", "ne"]].forEach(([id, l]) => {
+      const btn = document.getElementById(id);
+      if (btn) {
+        btn.classList.toggle("active", uiLang === l);
+        btn.setAttribute("aria-pressed", String(uiLang === l));
+      }
+    });
+    syncUrl();
+    if (rerender && lastData) {
+      const keep = {};
+      ["item-search", "item-platform", "item-lang", "item-sent", "item-from", "item-to",
+       "source-search", "source-platform"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) keep[id] = el.value;
+      });
+      hydrate(lastData);
+      Object.entries(keep).forEach(([id, v]) => {
+        const el = document.getElementById(id);
+        if (el && [...(el.options || [])].every((o) => o.value !== v) && el.tagName === "SELECT") return;
+        if (el) el.value = v;
+      });
+      document.getElementById("item-search")?.dispatchEvent(new Event("input"));
+      document.getElementById("source-search")?.dispatchEvent(new Event("input"));
+      applyTab(currentTab);
+    }
+  }
+
+  function setupChrome() {
+    document.querySelectorAll("[data-main-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => applyTab(btn.dataset.mainTab));
+    });
+    document.getElementById("lang-en")?.addEventListener("click", () => applyLang("en"));
+    document.getElementById("lang-ne")?.addEventListener("click", () => applyLang("ne"));
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const id = a.getAttribute("href").slice(1);
+      const target = document.getElementById(id);
+      const group = target?.dataset?.tabGroup
+        || target?.closest("[data-tab-group]")?.dataset?.tabGroup;
+      if (!target || !group) return;
+      e.preventDefault();
+      history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
+      applyTab(group, { scrollTo: id });
+    });
+    const hashId = location.hash.slice(1);
+    const hashEl = hashId && document.getElementById(hashId);
+    const hashGroup = hashEl?.dataset?.tabGroup
+      || hashEl?.closest?.("[data-tab-group]")?.dataset?.tabGroup;
+    if (hashGroup) currentTab = hashGroup;
+    applyLang(uiLang, { rerender: false });
+    applyTab(currentTab);
+  }
+
   const PARTY_COLORS = [
     "#f43f5e", "#38bdf8", "#818cf8", "#f59e0b",
     "#34d399", "#e879f9", "#fbbf24", "#94a3b8"
@@ -115,6 +332,7 @@
     return `<div class="sub-card">
       <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px">
         <strong>${esc(title)}</strong>
+        <span class="exp-badge" title="${esc(t("exp_title"))}">${esc(t("experimental"))}</span>
         <span class="muted tiny">${num(pos.count + neg.count + neu.count)} items</span>
       </div>
       <div class="stack" role="img" aria-label="${esc(title)} sentiment distribution">
@@ -186,6 +404,7 @@
       <span class="stack-legend-item"><span class="dot" style="background:#f43f5e"></span>Negative</span>
       <span class="stack-legend-item"><span class="dot" style="background:#475569"></span>Neutral</span>
       <span class="stack-legend-item"><span style="display:inline-block;width:16px;border-top:2px dashed #22d3ee"></span>15-day average</span>
+      <span class="exp-badge" title="${esc(t("exp_title"))}">${esc(t("experimental"))} sentiment</span>
     </div>
     <div class="chart-tooltip" id="daily-tooltip"></div>`;
 
@@ -453,6 +672,7 @@
   }
 
   function hydrate(data) {
+    lastData = data;
     const dq = data.data_quality || {};
     const pv = data.peoples_voice || {};
     const layers = pv.layer_items || {};
@@ -469,25 +689,40 @@
       + `<span>${okPlatforms.length} ok · ${errPlatforms.length} error · ${ncPlatforms.length} not configured</span>`
     );
     setHtml("footer-stamp", `Generated ${esc(data.generated_at)}`);
-    if (data.disclaimer) setHtml("disclaimer-box", `⚠️ ${esc(data.disclaimer)}`);
+    if (data.disclaimer) setHtml("disclaimer-text", esc(data.disclaimer));
+    renderTrust(data);
 
-    // KPI Grid
+    // KPI Grid (archive total vs live-feed total, explained — never conflated)
+    const unified = (data.unified && typeof data.unified === "object") ? data.unified : null;
+    const archiveTotal = unified?.archive_total ?? dq.total_items;
+    const feedTotal = unified?.feed_total ?? (data.latest_items || []).length;
+    const numbersBox = document.getElementById("numbers-explained");
+    if (numbersBox) {
+      numbersBox.hidden = false;
+      numbersBox.innerHTML = `<strong>${esc(t("kpi_archive"))}: ${num(archiveTotal)}</strong>`
+        + (unified?.archive_generated_at ? ` <span class="muted">(${esc(fmtUtc(unified.archive_generated_at))})</span>` : "")
+        + ` · <strong>Live feed shown here: ${num(feedTotal)} items</strong>`
+        + (unified?.feed_generated_at ? ` <span class="muted">(${esc(fmtUtc(unified.feed_generated_at))})</span>` : "")
+        + `<br><span class="muted">${esc(unified?.explanation
+            || "The archive total counts every item ever collected and stored; the live feed is only the most recent items shown on this page. The two numbers measure different things and will not match.")}</span>`;
+    }
     setHtml("kpi-grid", [
       {
-        accent: "#22d3ee", label: "Total items collected", pill: "LIVE",
-        val: num(dq.total_items), sub: `${pct(dq.dedupe_rate_pct)} dedupe rate`
+        accent: "#22d3ee", label: unified ? t("kpi_archive") : t("kpi_total"), pill: "LIVE",
+        val: num(archiveTotal),
+        sub: `Live feed: ${num(feedTotal)} items · ${pct(dq.dedupe_rate_pct)} dedupe rate`
       },
       {
-        accent: "#34d399", label: "Platforms ok", pill: errPlatforms.length ? `${errPlatforms.length} ERR` : "ACTIVE",
+        accent: "#34d399", label: t("kpi_platforms"), pill: errPlatforms.length ? `${errPlatforms.length} ERR` : "ACTIVE",
         val: `${okPlatforms.length}/${platforms.length}`,
         sub: `${activeWithData} collecting data · ${ncPlatforms.length} awaiting credentials`
       },
       {
-        accent: "#f59e0b", label: "People's voice items", pill: "PEOPLE",
+        accent: "#f59e0b", label: t("kpi_people"), pill: "PEOPLE",
         val: num(layers.people), sub: `Separate from ${num(layers.news)} news & ${num(layers.creator)} creator`
       },
       {
-        accent: "#f43f5e", label: "People need-language", pill: "NEEDS",
+        accent: "#f43f5e", label: t("kpi_needs"), pill: "NEEDS",
         val: num(pv.need_items_by_layer?.people), sub: `News: ${num(pv.need_items_by_layer?.news)} · Creator: ${num(pv.need_items_by_layer?.creator)}`
       }
     ].map((k) => `<div class="kpi" style="--accent:${k.accent}">
@@ -510,15 +745,14 @@
       const linkHtml = url
         ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${title}</a>`
         : title;
-      const sent = ["positive", "negative", "neutral"].includes(item.sentiment) ? item.sentiment : "neutral";
       return `<li class="feed-item">
         <span class="feed-dot"></span>
         <div class="feed-body">
           ${linkHtml}
           <div class="feed-meta">
-            <span>${esc(item.platform)} · ${esc(item.source_name)}</span>
+            <span>${esc(platformLabel(item.platform))} · ${esc(item.source_name)}</span>
             <span>${esc(fmtUtc(item.published_at || item.collected_at))}</span>
-            <span class="badge sent-${sent}">${sent}</span>
+            ${sentBadge(item)}${webMentionTag(item)}
           </div>
         </div>
       </li>`;
@@ -554,7 +788,7 @@
           return `<div class="quote-card">
             <p class="quote-text">“${esc(w.text)}”</p>
             <div class="feed-meta">
-              <span class="tag">${esc(w.platform)}</span>
+              <span class="tag">${esc(platformLabel(w.platform))}</span>${webMentionTag(w)}
               ${issues}
               ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">source ↗</a>` : ""}
             </div>
@@ -572,6 +806,8 @@
       + renderSentimentBlock("Nepali (Devanagari) only", data.sentiment_nepali)
       + renderSentimentBlock("Romanized Nepali only", data.sentiment_nepali_romanized)
     );
+
+    renderSentimentEval(data.sentiment_eval);
 
     // 3. Trending Issues + Spike Alerts
     setHtml("issue-bars", renderBars(data.trending_issues, {
@@ -602,7 +838,7 @@
       setHtml("geo-bars", renderBars(rows, { color: geoTab === "provinces" ? "#34d399" : "#22d3ee" }));
     };
     document.querySelectorAll("#geo-tabs .tab-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
+      bindOnce(btn, "click", () => {
         geoTab = btn.dataset.tab;
         document.querySelectorAll("#geo-tabs .tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
         drawGeo();
@@ -676,7 +912,7 @@
       setHtml("sources-tbody", shown.length
         ? shown.map((s) => `<tr>
             <td>${esc(s.source_name)}</td>
-            <td><span class="tag">${esc(s.platform)}</span></td>
+            <td><span class="tag">${esc(platformLabel(s.platform))}</span>${s.platform === "social_discovery" ? webMentionTag({ platform: s.platform }) : ""}</td>
             <td class="num"><strong>${num(s.c)}</strong></td>
           </tr>`).join("")
         : '<tr><td colspan="3" class="muted">No sources match that filter.</td></tr>');
@@ -686,9 +922,9 @@
         toggleBtn.textContent = showAllSources ? "Show top 15" : `Show all ${filtered.length} sources`;
       }
     };
-    $("#source-search")?.addEventListener("input", drawSources);
-    $("#source-platform")?.addEventListener("change", drawSources);
-    $("#sources-toggle")?.addEventListener("click", () => {
+    bindOnce($("#source-search"), "input", drawSources);
+    bindOnce($("#source-platform"), "change", drawSources);
+    bindOnce($("#sources-toggle"), "click", () => {
       showAllSources = !showAllSources;
       drawSources();
     });
@@ -700,17 +936,35 @@
     const itemPlatSel = $("#item-platform");
     if (itemPlatSel) {
       itemPlatSel.innerHTML = '<option value="all">All platforms</option>'
-        + itemPlatforms.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join("");
+        + itemPlatforms.map((p) => `<option value="${esc(p)}">${esc(platformLabel(p))}</option>`).join("");
+    }
+    if (!filtersReady) {
+      const q0 = params0.get("q"); if (q0 && $("#item-search")) $("#item-search").value = q0;
+      const pf0 = params0.get("platform");
+      if (pf0 && itemPlatforms.includes(pf0) && itemPlatSel) itemPlatSel.value = pf0;
+      const lf0 = params0.get("lang");
+      if (["ne", "en", "ne-romanized"].includes(lf0) && $("#item-lang")) $("#item-lang").value = lf0;
+      const sf0 = params0.get("sent");
+      if (["positive", "neutral", "negative"].includes(sf0) && $("#item-sent")) $("#item-sent").value = sf0;
+      const dateOk = (v) => /^\d{4}-\d{2}-\d{2}$/.test(v || "");
+      if (dateOk(params0.get("from")) && $("#item-from")) $("#item-from").value = params0.get("from");
+      if (dateOk(params0.get("to")) && $("#item-to")) $("#item-to").value = params0.get("to");
+      filtersReady = true;
     }
     const drawItems = () => {
       const q = ($("#item-search")?.value || "").trim().toLowerCase();
       const pf = $("#item-platform")?.value || "all";
       const lf = $("#item-lang")?.value || "all";
       const sf = $("#item-sent")?.value || "all";
+      const from = $("#item-from")?.value || "";
+      const to = $("#item-to")?.value || "";
       const filtered = items.filter((i) => {
         if (pf !== "all" && i.platform !== pf) return false;
         if (lf !== "all" && i.language !== lf) return false;
         if (sf !== "all" && i.sentiment !== sf) return false;
+        const day = String(i.published_at || i.collected_at || "").slice(0, 10);
+        if (from && (!day || day < from)) return false;
+        if (to && (!day || day > to)) return false;
         if (q) {
           const hay = `${i.title || ""} ${i.text || ""} ${i.source_name || ""}`.toLowerCase();
           if (!hay.includes(q)) return false;
@@ -718,6 +972,7 @@
         return true;
       });
       setHtml("items-count", `Showing ${num(filtered.length)} of ${num(items.length)} latest items`);
+      syncUrl();
       setHtml("items-list", filtered.length
         ? `<ul class="feed">${filtered.map((item) => {
             const url = safeUrl(item.source_url);
@@ -725,7 +980,6 @@
             const linkHtml = url
               ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${title}</a>`
               : title;
-            const sent = ["positive", "negative", "neutral"].includes(item.sentiment) ? item.sentiment : "neutral";
             const topics = (item.topics || []).map((t) => `<span class="tag issue">${esc(t)}</span>`).join("");
             const places = [
               ...(item.geography?.provinces || []),
@@ -736,10 +990,10 @@
               <div class="feed-body">
                 ${linkHtml}
                 <div class="feed-meta">
-                  <span>${esc(item.source_name)} · ${esc(item.platform)}</span>
+                  <span>${esc(item.source_name)} · ${esc(platformLabel(item.platform))}</span>
                   <span>${esc(fmtUtc(item.published_at || item.collected_at))}</span>
                   <span>${esc(item.language || "—")}</span>
-                  <span class="badge sent-${sent}">${sent}</span>
+                  ${sentBadge(item)}${webMentionTag(item)}
                   ${topics}${places}
                 </div>
               </div>
@@ -747,14 +1001,130 @@
           }).join("")}</ul>`
         : '<div class="empty-state">No latest items match your current filters.</div>');
     };
-    $("#item-search")?.addEventListener("input", drawItems);
-    $("#item-platform")?.addEventListener("change", drawItems);
-    $("#item-lang")?.addEventListener("change", drawItems);
-    $("#item-sent")?.addEventListener("change", drawItems);
+    bindOnce($("#item-search"), "input", drawItems);
+    bindOnce($("#item-platform"), "change", drawItems);
+    bindOnce($("#item-lang"), "change", drawItems);
+    bindOnce($("#item-sent"), "change", drawItems);
+    bindOnce($("#item-from"), "change", drawItems);
+    bindOnce($("#item-to"), "change", drawItems);
+    bindOnce($("#items-clear"), "click", () => {
+      ["item-search", "item-from", "item-to"].forEach((id) => {
+        const el = document.getElementById(id); if (el) el.value = "";
+      });
+      ["item-platform", "item-lang", "item-sent"].forEach((id) => {
+        const el = document.getElementById(id); if (el) el.value = "all";
+      });
+      drawItems();
+    });
     drawItems();
   }
 
+  /* What changed today: prefer data.what_changed; fall back to spike
+     alerts, linking to matching latest items when available. */
+  function renderWhatChanged(data) {
+    let rows = Array.isArray(data.what_changed) ? data.what_changed : null;
+    if (!rows || !rows.length) {
+      rows = (data.alerts || []).slice(0, 5).map((a) => {
+        const needle = String(a.subject || "").toLowerCase();
+        const links = (data.latest_items || [])
+          .filter((i) => needle && `${i.title || ""} ${i.text || ""}`.toLowerCase().includes(needle))
+          .slice(0, 2)
+          .map((i) => ({ title: i.title || i.source_name || "source", url: i.source_url }));
+        return { ...a, links };
+      });
+    }
+    setHtml("what-changed-list", rows.length ? `<div class="alert-list">${rows.map((r) => {
+      const cur = Number(r.current_24h || 0), prior = Number(r.prior_24h || 0);
+      const delta = cur - prior;
+      const mult = prior > 0 ? `${(cur / prior).toFixed(1)}×` : "NEW";
+      const links = (r.links || []).map((l) => {
+        const u = safeUrl(l.url);
+        return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(l.title || u)} ↗</a>` : "";
+      }).filter(Boolean).join(" · ");
+      return `<div class="alert-item what-changed-item">
+        <div>
+          <strong>${esc(r.subject)}</strong> ${r.kind ? `<span class="tag">${esc(r.kind)}</span>` : ""}
+          <span class="muted tiny">${num(cur)} mentions/24h vs ${num(prior)} prior (${delta >= 0 ? "+" : ""}${num(delta)})</span>
+          ${r.note ? `<br><span class="muted tiny">${esc(r.note)}</span>` : ""}
+          ${links ? `<br><span class="tiny">${links}</span>` : ""}
+        </div>
+        <span class="alert-mult">${mult}</span>
+      </div>`;
+    }).join("")}</div>`
+      : `<p class="muted small">${esc(t("no_what_changed"))}</p>`);
+  }
+
+  /* Stale banner + About freshness + local-2027 (all defensive). */
+  function renderTrust(data) {
+    const fresh = (data.freshness && typeof data.freshness === "object") ? data.freshness : null;
+    const generatedAt = fresh?.generated_at || data.generated_at;
+    const staleAfterH = Number(fresh?.stale_after_hours) > 0 ? Number(fresh.stale_after_hours) : 12;
+    const errSources = (fresh?.sources || []).filter((src) =>
+      ["error", "failed", "stale", "down"].includes(String(src.status || "").toLowerCase()));
+    const genMs = Date.parse(generatedAt || "");
+    const ageH = Number.isNaN(genMs) ? null : (Date.now() - genMs) / 3600000;
+    const banner = document.getElementById("stale-banner");
+    if (banner) {
+      const problems = [];
+      if (ageH == null) problems.push("the data timestamp is missing or unreadable");
+      else if (ageH > staleAfterH) problems.push(`this data is ${Math.floor(ageH)} hours old (generated ${fmtUtc(generatedAt)})`);
+      if (errSources.length) problems.push(`source error: ${errSources.map((src) => src.name || "unknown source").join(", ")}`);
+      banner.hidden = !problems.length;
+      if (problems.length) {
+        banner.textContent = `⚠️ Stale data warning: ${problems.join("; ")}. Treat the numbers below as the last verified snapshot, not live.`;
+      }
+    }
+    setHtml("about-last-verified", esc(fmtUtc(generatedAt)));
+    if (fresh?.sources?.length) {
+      setHtml("about-freshness", fresh.sources.map((src) =>
+        `<div>${esc(src.name)}: <strong>${esc(src.status || "unknown")}</strong>`
+        + (src.last_run_at ? ` · last run ${esc(fmtUtc(src.last_run_at))}` : "") + `</div>`).join(""));
+    }
+    const local = (data.local_2027 && typeof data.local_2027 === "object") ? data.local_2027 : null;
+    if (local && (local.note || local.status || local.local_governments
+        || local.total_local_governments || local.local_governments_total)) {
+      const total = local.local_governments_total ?? local.total_local_governments
+        ?? local.local_governments ?? 753;
+      const wardNote = (local.wards && typeof local.wards === "object")
+        ? (local.wards.note || local.wards.status) : local.ward_status;
+      const provinces = Array.isArray(local.provinces) ? local.provinces : [];
+      setHtml("local-2027-body",
+        `<p class="muted small" style="margin:6px 0 8px">${esc(local.note || local.status || "")}</p>`
+        + `<div class="mini-kpi-grid">`
+        + `<div class="mini-kpi"><div class="label">Local governments</div><div class="val">${num(total)}</div></div>`
+        + (typeof local.wards === "number" ? `<div class="mini-kpi"><div class="label">Wards</div><div class="val">${num(local.wards)}</div></div>` : "")
+        + `<div class="mini-kpi"><div class="label">Ward views</div><div class="val" style="font-size:1rem;padding-top:6px">Pending data</div></div>`
+        + `</div>`
+        + (provinces.length ? `<div class="table-wrap"><table><thead><tr><th>Province</th><th class="num">Districts</th></tr></thead><tbody>`
+            + provinces.map((pr) => `<tr><td><strong>${esc(pr.name)}</strong></td><td class="num">${num(pr.districts_count ?? pr.districts)}</td></tr>`).join("")
+            + `</tbody></table></div>` : "")
+        + (wardNote ? `<p class="muted tiny" style="margin:8px 0 0">${esc(wardNote)}</p>` : ""));
+    }
+    renderWhatChanged(data);
+  }
+
+  function renderSentimentEval(ev) {
+    const box = document.getElementById("sentiment-eval");
+    if (!box) return;
+    if (!ev || typeof ev !== "object" || (ev.n == null && ev.accuracy == null)) {
+      box.innerHTML = `<p class="muted tiny" style="margin:8px 0 0"><span class="exp-badge">${esc(t("experimental"))}</span>
+        No hand-labeled validation results published yet — sentiment accuracy is unknown.</p>`;
+      return;
+    }
+    const acc = ev.accuracy == null ? "—"
+      : (Number(ev.accuracy) <= 1 ? pct(Number(ev.accuracy) * 100) : pct(ev.accuracy));
+    const perClass = ev.per_class && typeof ev.per_class === "object"
+      ? Object.entries(ev.per_class).map(([k, v]) =>
+          `<span class="tag">${esc(k)}: ${typeof v === "object" ? esc(JSON.stringify(v)) : esc(v)}</span>`).join(" ")
+      : "";
+    box.innerHTML = `<p class="small" style="margin:10px 0 0"><span class="exp-badge">${esc(t("experimental"))}</span>
+      Validation on hand-labeled sample: <strong>n=${num(ev.n)}</strong> · accuracy <strong>${acc}</strong>`
+      + (ev.method ? ` · ${esc(ev.method)}` : "") + `</p>`
+      + (perClass ? `<p style="margin:6px 0 0">${perClass}</p>` : "");
+  }
+
   async function init() {
+    setupChrome();
     try {
       const res = await fetch("./summary.json", { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
