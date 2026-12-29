@@ -44,7 +44,10 @@
         <a href="#coverage">6. Coverage &amp; Quality</a>
         <a href="#latest">7. Latest Feed</a>
         <a href="#phase2">8. Results &amp; Census</a>
-        <a href="#phase3">9. GIS / Satellite</a>
+        <!-- Phase 3 GIS/Satellite hidden 2026-12-28 at Rajiv's request (not needed).
+             To restore: uncomment nav link + remove hidden from #phase3 section
+             + set SHOW_PHASE3 = true in assets/app.js.
+        <a href="#phase3">9. GIS / Satellite</a> -->
       </nav>
     </section>
 
@@ -302,8 +305,11 @@
       <div id="phase2-sources" class="muted tiny" style="margin-top:10px"></div>
     </section>
 
-    <!-- 9. Phase 3: GIS / satellite explorer -->
-    <section class="card" id="phase3">
+    <!-- 9. Phase 3: GIS / satellite explorer — HIDDEN 2026-12-28 at Rajiv's
+         request ("we don't need phase 3 GIS Satellite hide it"). Markup, geo
+         data files and summary phase3 data kept dormant; rendering gated by
+         SHOW_PHASE3 in assets/app.js. Remove `hidden` to restore. -->
+    <section class="card" id="phase3" hidden>
       <h2><span class="sec-num">9</span>Phase 3 — GIS / satellite explorer (open boundaries + built-up change)</h2>
       <p class="muted small" id="phase3-note" style="margin:6px 0 8px"></p>
       <div id="phase3-national"></div>
@@ -344,7 +350,7 @@
         <ul class="clean small">
           <li><strong>Official election results</strong> (Election Commission Nepal): party totals, turnout, swing — phase 2 v1 done; candidate/margins pending EC dataset.</li>
           <li><strong>Census / demographics</strong> (National Statistics Office 2021): province indicators — phase 2 v1 done; district table next.</li>
-          <li><strong>GIS / satellite explorer</strong>: open HDX boundaries (7 provinces / 77 districts) + GHSL Sentinel-2/Landsat built-up change by district — phase 3 v1 above; ESA WorldCover land-cover shares + PostGIS server next.</li>
+          <li><strong>GIS / satellite explorer</strong>: open HDX boundaries (7 provinces / 77 districts) + GHSL Sentinel-2/Landsat built-up change by district — phase 3 v1 built, currently hidden (not needed for now).</li>
           <li><strong>Transparent forecasting:</strong> interpretable baselines first, backtested, probability ranges with uncertainty — phase 3.</li>
           <li><strong>Stack evolution:</strong> SQLite MVP → PostgreSQL/PostGIS; static dashboard → Next.js + FastAPI; Docker local first, VPS once stable.</li>
         </ul>
