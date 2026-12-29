@@ -287,6 +287,19 @@
       <div id="items-list"></div>
     </section>
 
+    <!-- 8. Phase 2: Official results & census -->
+    <section class="card" id="phase2">
+      <h2><span class="sec-num">8</span>Phase 2 — Official results &amp; census (ground-truth context)</h2>
+      <p class="muted small" id="phase2-note" style="margin:6px 0 8px"></p>
+      <div id="phase2-turnout"></div>
+      <h3>House of Representatives — 2026 result vs 2022 (seats &amp; PR vote swing)</h3>
+      <div id="phase2-swing-table"></div>
+      <h3>Census 2021 by province — beside People's Voice conversation</h3>
+      <p class="muted tiny">Conversation items per 100k population shows how thin online coverage is — it is not need prevalence and not voter intention.</p>
+      <div id="phase2-province-table"></div>
+      <div id="phase2-sources" class="muted tiny" style="margin-top:10px"></div>
+    </section>
+
     <!-- Methodology & Roadmap -->
     <div class="grid">
       <section class="card">
@@ -301,11 +314,11 @@
       </section>
 
       <section class="card">
-        <h2>NEI roadmap (phase 2+, no data yet)</h2>
-        <p class="muted small" style="margin:6px 0 8px">Modules requiring official datasets are shown as roadmap only — this dashboard contains <strong>no fabricated data</strong> for them.</p>
+        <h2>NEI roadmap</h2>
+        <p class="muted small" style="margin:6px 0 8px"><strong>Phase 2 v1 is live above</strong> (party-level 2026 vs 2022 results + Census 2021 province indicators, sources cited). Constituency/candidate data awaits an official EC downloadable dataset — <strong>no fabricated data</strong>.</p>
         <ul class="clean small">
-          <li><strong>Official election results</strong> (Election Commission Nepal): historical party/candidate votes, turnout, margins, swing — phase 2.</li>
-          <li><strong>Census / demographics</strong> (National Statistics Office 2021): aggregate indicators by geography — phase 2.</li>
+          <li><strong>Official election results</strong> (Election Commission Nepal): party totals, turnout, swing — phase 2 v1 done; candidate/margins pending EC dataset.</li>
+          <li><strong>Census / demographics</strong> (National Statistics Office 2021): province indicators — phase 2 v1 done; district table next.</li>
           <li><strong>GIS / satellite explorer</strong> (PostGIS boundaries, Sentinel-2 indicators): land-cover/built-up change at district level — phase 3.</li>
           <li><strong>Transparent forecasting:</strong> interpretable baselines first, backtested, probability ranges with uncertainty — phase 3.</li>
           <li><strong>Stack evolution:</strong> SQLite MVP → PostgreSQL/PostGIS; static dashboard → Next.js + FastAPI; Docker local first, VPS once stable.</li>
