@@ -43,6 +43,8 @@
         <a href="#trends">5. Daily Trends</a>
         <a href="#coverage">6. Coverage &amp; Quality</a>
         <a href="#latest">7. Latest Feed</a>
+        <a href="#phase2">8. Results &amp; Census</a>
+        <a href="#phase3">9. GIS / Satellite</a>
       </nav>
     </section>
 
@@ -300,6 +302,29 @@
       <div id="phase2-sources" class="muted tiny" style="margin-top:10px"></div>
     </section>
 
+    <!-- 9. Phase 3: GIS / satellite explorer -->
+    <section class="card" id="phase3">
+      <h2><span class="sec-num">9</span>Phase 3 — GIS / satellite explorer (open boundaries + built-up change)</h2>
+      <p class="muted small" id="phase3-note" style="margin:6px 0 8px"></p>
+      <div id="phase3-national"></div>
+      <div class="map-controls">
+        <label for="phase3-layer">Map layer</label>
+        <select id="phase3-layer" aria-label="Map layer">
+          <option value="built_share">Built-up share of district area, 2020 (%)</option>
+          <option value="built_change">Built-up growth 1990 → 2020 (%)</option>
+          <option value="pv_density">People's Voice coverage (items / 1,000 km², district)</option>
+          <option value="pop_density">Population density 2021 (people / km², province)</option>
+          <option value="literacy">Literacy 5+ 2021 (%, province)</option>
+        </select>
+      </div>
+      <div id="phase3-map" class="phase3-map" role="img" aria-label="Choropleth map of Nepal provinces and districts"></div>
+      <div id="phase3-legend" class="map-legend muted tiny"></div>
+      <div id="phase3-detail" class="map-detail small">Select a district or province on the map for details.</div>
+      <h3>Top districts by built-up surface, 2020 (GHSL satellite estimate)</h3>
+      <div id="phase3-table"></div>
+      <div id="phase3-sources" class="muted tiny" style="margin-top:10px"></div>
+    </section>
+
     <!-- Methodology & Roadmap -->
     <div class="grid">
       <section class="card">
@@ -319,7 +344,7 @@
         <ul class="clean small">
           <li><strong>Official election results</strong> (Election Commission Nepal): party totals, turnout, swing — phase 2 v1 done; candidate/margins pending EC dataset.</li>
           <li><strong>Census / demographics</strong> (National Statistics Office 2021): province indicators — phase 2 v1 done; district table next.</li>
-          <li><strong>GIS / satellite explorer</strong> (PostGIS boundaries, Sentinel-2 indicators): land-cover/built-up change at district level — phase 3.</li>
+          <li><strong>GIS / satellite explorer</strong>: open HDX boundaries (7 provinces / 77 districts) + GHSL Sentinel-2/Landsat built-up change by district — phase 3 v1 above; ESA WorldCover land-cover shares + PostGIS server next.</li>
           <li><strong>Transparent forecasting:</strong> interpretable baselines first, backtested, probability ranges with uncertainty — phase 3.</li>
           <li><strong>Stack evolution:</strong> SQLite MVP → PostgreSQL/PostGIS; static dashboard → Next.js + FastAPI; Docker local first, VPS once stable.</li>
         </ul>
