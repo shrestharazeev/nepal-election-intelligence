@@ -8,6 +8,7 @@
   <meta property="og:description" content="Live public-conversation intelligence for Nepal elections from permitted sources only. Online sentiment is not voter intention.">
   <meta property="og:type" content="website">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇳🇵</text></svg>">
   <link rel="stylesheet" href="assets/nei.css">
 </head>
 <body>
@@ -19,31 +20,41 @@
         <span class="brand-pill">Command Center</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="nav-link active" href="index.html">Live Dashboard</a>
-        <a class="nav-link" href="2027.html">2026 Results &amp; 2027 Elections</a>
+        <a class="nav-link active" href="index.html" data-i18n="nav_dashboard">Live Dashboard</a>
+        <a class="nav-link" href="2027.html" data-i18n="nav_2027">2026 Results &amp; 2027 Elections</a>
+        <span class="lang-toggle" role="group" aria-label="Language / भाषा">
+          <button type="button" id="lang-en" class="lang-btn active" aria-pressed="true">EN</button>
+          <button type="button" id="lang-ne" class="lang-btn" aria-pressed="false">नेपाली</button>
+        </span>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <h1>Public Conversation &amp; Election Intelligence</h1>
+      <h1 data-i18n="hero_title">Public Conversation &amp; Election Intelligence</h1>
       <div class="hero-meta" id="hero-meta">
         <span><span class="status-dot warn"></span>Snapshot 2026-12-28 15:39 UTC</span>
         <span>Permitted public sources only (official APIs / RSS / GDELT)</span>
         <span>6 ok · 1 error · 8 not configured</span>
       </div>
+      <nav class="main-tabs" role="tablist" aria-label="Dashboard views">
+        <button type="button" class="main-tab active" role="tab" aria-selected="true" data-main-tab="overview" data-i18n="tab_overview">Overview</button>
+        <button type="button" class="main-tab" role="tab" aria-selected="false" data-main-tab="conversation" data-i18n="tab_conversation">Conversation</button>
+        <button type="button" class="main-tab" role="tab" aria-selected="false" data-main-tab="results" data-i18n="tab_results">Results</button>
+        <button type="button" class="main-tab" role="tab" aria-selected="false" data-main-tab="about" data-i18n="tab_about">About &amp; trust</button>
+      </nav>
       <nav class="jump-nav" aria-label="Sections">
-        <a href="#overview">Overview</a>
-        <a href="#peoples-voice">People's Voice</a>
-        <a href="#mentions">1. Parties &amp; Leaders</a>
-        <a href="#sentiment">2. Sentiment</a>
-        <a href="#issues">3. Issues &amp; Spikes</a>
-        <a href="#geography">4. Geography</a>
-        <a href="#trends">5. Daily Trends</a>
-        <a href="#coverage">6. Coverage &amp; Quality</a>
-        <a href="#latest">7. Latest Feed</a>
-        <a href="#phase2">8. Results &amp; Census</a>
+        <a href="#overview" data-i18n="tab_overview">Overview</a>
+        <a href="#peoples-voice" data-i18n="jump_peoples_voice">People's Voice</a>
+        <a href="#mentions" data-i18n="jump_mentions">1. Parties &amp; Leaders</a>
+        <a href="#sentiment" data-i18n="jump_sentiment">2. Sentiment</a>
+        <a href="#issues" data-i18n="jump_issues">3. Issues &amp; Spikes</a>
+        <a href="#geography" data-i18n="jump_geography">4. Geography</a>
+        <a href="#trends" data-i18n="jump_trends">5. Daily Trends</a>
+        <a href="#coverage" data-i18n="jump_coverage">6. Coverage &amp; Quality</a>
+        <a href="#latest" data-i18n="jump_latest">7. Latest Feed</a>
+        <a href="#phase2" data-i18n="jump_phase2">8. Results &amp; Census</a>
         <!-- Phase 3 GIS/Satellite hidden 2026-12-28 at Rajiv's request (not needed).
              To restore: uncomment nav link + remove hidden from #phase3 section
              + set SHOW_PHASE3 = true in assets/app.js.
@@ -52,12 +63,14 @@
     </section>
 
     <div class="disclaimer" id="disclaimer-box">
-      ⚠️ Social media and news sentiment is NOT voter intention. People posting online are not a representative sample of Nepal's voters. NEI tracks public conversation from permitted sources only and must never be used alone to predict election results.
+      ⚠️ <strong data-i18n="disclaimer_heading">Important:</strong>
+      <span id="disclaimer-text">Social media and news sentiment is NOT voter intention. People posting online are not a representative sample of Nepal's voters. NEI tracks public conversation from permitted sources only and must never be used alone to predict election results.</span>
     </div>
+    <div class="stale-banner" id="stale-banner" role="alert" hidden></div>
     <div class="callout warn" id="load-notice" hidden></div>
 
     <!-- Overview KPIs -->
-    <section id="overview" aria-label="Key metrics">
+    <section id="overview" data-tab-group="overview" aria-label="Key metrics">
       <div class="kpi-grid" id="kpi-grid">
         <div class="kpi" style="--accent:#22d3ee">
           <div class="kpi-top"><span class="kpi-label">Total items collected</span><span class="pill">LIVE</span></div>
@@ -81,11 +94,13 @@
         </div>
       </div>
 
+      <div class="callout numbers-explained" id="numbers-explained" hidden></div>
+
       <div class="grid">
         <div class="card">
           <div class="card-head">
             <div>
-              <h2>People's Voice layers</h2>
+              <h2 data-i18n="pv_layers">People's Voice layers</h2>
               <p class="muted small" style="margin:4px 0 0">News, people and creator content — always separate, never mixed.</p>
             </div>
           </div>
@@ -111,7 +126,7 @@
         </div>
 
         <div class="card">
-          <h2>Top mentioned parties</h2>
+          <h2 data-i18n="top_parties">Top mentioned parties</h2>
           <p class="warn-label" style="margin-top:4px">Mention volume only — NOT votes, NOT voter intention</p>
           <div id="top-parties-bars">
             <div class="rank-row"><span class="rank-name">Nepali Congress</span><span class="rank-track"><span class="rank-bar" style="width:100%;background:#f43f5e">389</span></span><span class="rank-pct">42.9%</span></div>
@@ -126,7 +141,7 @@
 
       <div class="card">
         <div class="card-head">
-          <h2>🔴 Live activity feed</h2>
+          <h2 data-i18n="live_feed">🔴 Live activity feed</h2>
           <a class="small" href="#latest">Filter all 30 recent items ↓</a>
         </div>
         <ul class="feed" id="live-feed">
@@ -135,9 +150,16 @@
       </div>
     </section>
 
+    <!-- What changed today -->
+    <section class="card" id="what-changed" data-tab-group="overview">
+      <h2 data-i18n="what_changed">What changed today — and why</h2>
+      <p class="muted small" style="margin:6px 0 12px" data-i18n="what_changed_sub">Biggest 24-hour moves in collected conversation vs the prior 24 hours, with source links. Volume change is not voter intention.</p>
+      <div id="what-changed-list"><p class="muted small">Loading…</p></div>
+    </section>
+
     <!-- People's Voice -->
-    <section class="card" id="peoples-voice">
-      <h2>🗣️ People's Voice — what public needs &amp; lacks</h2>
+    <section class="card" id="peoples-voice" data-tab-group="overview">
+      <h2 data-i18n="peoples_voice">🗣️ People's Voice — what public needs &amp; lacks</h2>
       <p class="muted small" style="margin:6px 0 12px">
         People layer = public posts/comments (YouTube comments, Bluesky, Mastodon, Reddit, Telegram public channels, plus hand-picked posts supplied manually — not representative). News layer = RSS/GDELT. They are shown separately and never mixed: news decides topics, people express needs. Wada is shown only when explicitly stated in the text with a district. Aggregate only, no author profiling; conversation volume is not voter intention.
       </p>
@@ -176,8 +198,8 @@
 
 
     <!-- 1. Parties & Candidates -->
-    <section class="card" id="mentions">
-      <h2><span class="sec-num">1</span>Party &amp; candidate public mention trends</h2>
+    <section class="card" id="mentions" data-tab-group="conversation">
+      <h2><span class="sec-num">1</span><span data-i18n="mentions">Party &amp; candidate public mention trends</span></h2>
       <p class="warn-label" style="margin-top:4px">Mention counts in collected permitted content — online mention volume ≠ vote share.</p>
       <div class="grid" style="margin:10px 0 0">
         <div class="sub-card">
@@ -192,17 +214,19 @@
     </section>
 
     <!-- 2. Sentiment -->
-    <section class="card" id="sentiment">
-      <h2><span class="sec-num">2</span>Sentiment trends — overall &amp; Nepali-language</h2>
+    <section class="card" id="sentiment" data-tab-group="conversation">
+      <h2><span class="sec-num">2</span><span data-i18n="sentiment">Sentiment trends — overall &amp; Nepali-language</span>
+      <span class="exp-badge" data-i18n="experimental" title="Experimental lexicon baseline — not validated, not voter intention">EXPERIMENTAL</span></h2>
       <div class="grid-3" id="sentiment-cards" style="margin-top:12px"></div>
       <p class="muted tiny" style="margin:10px 0 0">
         Transparent lexicon baseline (English + Devanagari + romanized Nepali word lists in <code>config/watchlist.json</code>) — NOT a trained ML model. Requires validation on a hand-labeled sample before published claims. Sarcasm, negation, and code-switching are known failure modes. Optional Ollama local-AI enrichment is off by default.
       </p>
+      <div id="sentiment-eval"></div>
     </section>
 
     <!-- 3. Issues & Spikes -->
-    <section class="card" id="issues">
-      <h2><span class="sec-num">3</span>Trending election topics / issues &amp; spike alerts</h2>
+    <section class="card" id="issues" data-tab-group="conversation">
+      <h2><span class="sec-num">3</span><span data-i18n="issues">Trending election topics / issues &amp; spike alerts</span></h2>
       <div class="grid" style="margin:12px 0 0">
         <div class="sub-card">
           <h3>Topic volume (all collected items)</h3>
@@ -216,10 +240,10 @@
     </section>
 
     <!-- 4. Geography -->
-    <section class="card" id="geography">
+    <section class="card" id="geography" data-tab-group="conversation">
       <div class="card-head">
         <div>
-          <h2><span class="sec-num">4</span>Province &amp; district trends</h2>
+          <h2><span class="sec-num">4</span><span data-i18n="geography">Province &amp; district trends</span></h2>
           <p class="muted small" id="geo-summary" style="margin:4px 0 0">Explicit place-name mentions only; location is never inferred from author identity.</p>
         </div>
         <div class="chip-group" id="geo-tabs" role="tablist" aria-label="Geography level">
@@ -231,17 +255,17 @@
     </section>
 
     <!-- 5. Trends -->
-    <section class="card" id="trends">
-      <h2><span class="sec-num">5</span>Daily / weekly / monthly comparisons</h2>
+    <section class="card" id="trends" data-tab-group="conversation">
+      <h2><span class="sec-num">5</span><span data-i18n="trends">Daily / weekly / monthly comparisons</span></h2>
       <div class="mini-kpi-grid" id="period-cards"></div>
-      <h3>Daily volume stacked by sentiment (last 15 days)</h3>
+      <h3><span data-i18n="daily_sentiment">Daily volume stacked by sentiment (last 15 days)</span> <span class="exp-badge" data-i18n="experimental">EXPERIMENTAL</span></h3>
       <div class="chart-box" id="daily-chart"></div>
       <div id="daily-note" style="margin-top:8px"></div>
     </section>
 
     <!-- 6. Coverage & Data Quality -->
-    <section class="card" id="coverage">
-      <h2><span class="sec-num">6</span>Source coverage &amp; data-quality indicators</h2>
+    <section class="card" id="coverage" data-tab-group="conversation">
+      <h2><span class="sec-num">6</span><span data-i18n="coverage">Source coverage &amp; data-quality indicators</span></h2>
       <div class="mini-kpi-grid" id="dq-kpis"></div>
       <h3>Language mix</h3>
       <div id="lang-bar"></div>
@@ -266,13 +290,13 @@
     </section>
 
     <!-- 7. Latest Items -->
-    <section class="card" id="latest">
+    <section class="card" id="latest" data-tab-group="conversation">
       <div class="card-head">
-        <h2><span class="sec-num">7</span>Latest collected items (with source links)</h2>
+        <h2><span class="sec-num">7</span><span data-i18n="latest">Latest collected items (with source links)</span></h2>
         <span class="muted small" id="items-count"></span>
       </div>
       <div class="controls">
-        <input id="item-search" type="search" placeholder="Search headline, text, or source…" aria-label="Search collected items" style="min-width:220px;flex:1">
+        <input id="item-search" type="search" data-i18n-placeholder="search_items" placeholder="Search headline, text, or source…" aria-label="Search collected items" style="min-width:220px;flex:1">
         <select id="item-platform" aria-label="Filter item platform">
           <option value="all">All platforms</option>
         </select>
@@ -282,19 +306,25 @@
           <option value="en">English (en)</option>
           <option value="ne-romanized">Romanized (ne-romanized)</option>
         </select>
-        <select id="item-sent" aria-label="Filter item sentiment">
-          <option value="all">All sentiment</option>
+        <select id="item-sent" aria-label="Filter item sentiment (experimental)">
+          <option value="all">All sentiment (experimental)</option>
           <option value="positive">Positive</option>
-          <option value="neutral">Neutral</option>
           <option value="negative">Negative</option>
+          <option value="neutral">Neutral</option>
         </select>
+        <label class="date-field"><span data-i18n="from_date">From</span>
+          <input id="item-from" type="date" aria-label="Items from date"></label>
+        <label class="date-field"><span data-i18n="to_date">To</span>
+          <input id="item-to" type="date" aria-label="Items to date"></label>
+        <button type="button" class="btn btn-sm" id="items-clear" data-i18n="clear_filters">Clear filters</button>
       </div>
+      <p class="muted tiny" style="margin:0 0 10px" data-i18n="share_hint">Filters are saved in the page URL — copy the link to share this exact view.</p>
       <div id="items-list"></div>
     </section>
 
     <!-- 8. Phase 2: Official results & census -->
-    <section class="card" id="phase2">
-      <h2><span class="sec-num">8</span>Phase 2 — Official results &amp; census (ground-truth context)</h2>
+    <section class="card" id="phase2" data-tab-group="results">
+      <h2><span class="sec-num">8</span><span data-i18n="phase2">Phase 2 — Official results &amp; census (ground-truth context)</span></h2>
       <p class="muted small" id="phase2-note" style="margin:6px 0 8px"></p>
       <div id="phase2-turnout"></div>
       <h3>House of Representatives — 2026 result vs 2022 (seats &amp; PR vote swing)</h3>
@@ -303,6 +333,56 @@
       <p class="muted tiny">Conversation items per 100k population shows how thin online coverage is — it is not need prevalence and not voter intention.</p>
       <div id="phase2-province-table"></div>
       <div id="phase2-sources" class="muted tiny" style="margin-top:10px"></div>
+    </section>
+
+    <!-- 2027 local elections structure (pending official data) -->
+    <section class="card" id="local-2027" data-tab-group="results">
+      <h2 data-i18n="local_2027">2027 local elections — structure</h2>
+      <div id="local-2027-body">
+        <p class="muted small" style="margin:6px 0 8px">
+          Nepal has <strong>753 local governments</strong> (6 metropolitan cities, 11 sub-metropolitan cities,
+          276 municipalities and 460 rural municipalities) across 7 provinces and 77 districts, each divided
+          into wards. Ward-level and local-government views are <strong>pending official data</strong> —
+          candidate lists, ward boundaries and results will appear here only when the Election Commission
+          publishes them. Nothing here is estimated or fabricated.
+        </p>
+        <div class="mini-kpi-grid">
+          <div class="mini-kpi"><div class="label">Provinces</div><div class="val">7</div></div>
+          <div class="mini-kpi"><div class="label">Districts</div><div class="val">77</div></div>
+          <div class="mini-kpi"><div class="label">Local governments</div><div class="val">753</div></div>
+          <div class="mini-kpi"><div class="label">Ward views</div><div class="val" style="font-size:1rem;padding-top:6px">Pending data</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & trust -->
+    <section class="card" id="about" data-tab-group="about">
+      <h2 data-i18n="about">About NEI &amp; trust</h2>
+      <div class="grid" style="margin:12px 0 0">
+        <div class="sub-card">
+          <h3 data-i18n="who_runs">Who runs this</h3>
+          <p class="small">Nepal Election Intelligence (NEI) is operated by the NEI project team.
+          It is a neutral, evidence-based public-conversation tracker — not a political party,
+          campaign, or polling firm, and it does not publish predictions from social data.</p>
+          <p class="small">Last verified / data generated: <strong id="about-last-verified">—</strong></p>
+          <div id="about-freshness" class="small muted"></div>
+        </div>
+        <div class="sub-card">
+          <h3 data-i18n="corrections">Corrections</h3>
+          <p class="small">Spotted a wrong number, a mislabeled source, or a broken link?
+          Please report it so it can be checked against the source and fixed in the open:</p>
+          <p class="small"><a href="https://github.com/shrestharazeev/nepal-election-intelligence/issues" target="_blank" rel="noopener noreferrer">github.com/shrestharazeev/nepal-election-intelligence/issues ↗</a></p>
+          <p class="small muted">Include the page link (filters are in the URL) and the source link for the item in question.</p>
+        </div>
+      </div>
+      <h3 data-i18n="how_to_read">How to read these numbers</h3>
+      <ul class="clean small">
+        <li><strong>Conversation, not votes:</strong> mention and sentiment counts describe collected online/news content only — never voter intention or election outcomes.</li>
+        <li><strong>Layers stay separate:</strong> news, people and creator content are counted separately and never mixed into one score.</li>
+        <li><strong>Web mentions:</strong> items labeled “Web mention (discovery)” are titles/links found via Google News RSS search for social pages — the social pages themselves are never fetched, and these are not verified social posts.</li>
+        <li><strong>Sentiment is experimental:</strong> a transparent word-list baseline, not a trained model; treat every sentiment label as provisional.</li>
+        <li><strong>Permitted sources only:</strong> official APIs, published RSS and public endpoints. No scraping, no login automation, no individual profiling.</li>
+      </ul>
     </section>
 
     <!-- 9. Phase 3: GIS / satellite explorer — HIDDEN 2026-12-28 at Rajiv's
@@ -332,9 +412,9 @@
     </section>
 
     <!-- Methodology & Roadmap -->
-    <div class="grid">
+    <div class="grid" id="methodology" data-tab-group="results">
       <section class="card">
-        <h2>Methodology &amp; boundaries</h2>
+        <h2 data-i18n="methodology">Methodology &amp; boundaries</h2>
         <ul class="clean small">
           <li><strong>Permitted sources only:</strong> official APIs, published RSS, GDELT, public AT Protocol / Mastodon endpoints, and operator-provided exports (Harken / Social Explorer / manual intake). No scraping, no login automation, no bypassing limits.</li>
           <li><strong>Aggregate only:</strong> no individual voter profiling, no inferring a named person's political preference, no voter-roll extraction, no surveillance of gatherings.</li>
@@ -345,7 +425,7 @@
       </section>
 
       <section class="card">
-        <h2>NEI roadmap</h2>
+        <h2 data-i18n="roadmap">NEI roadmap</h2>
         <p class="muted small" style="margin:6px 0 8px"><strong>Phase 2 v1 is live above</strong> (party-level 2026 vs 2022 results + Census 2021 province indicators, sources cited). Constituency/candidate data awaits an official EC downloadable dataset — <strong>no fabricated data</strong>.</p>
         <ul class="clean small">
           <li><strong>Official election results</strong> (Election Commission Nepal): party totals, turnout, swing — phase 2 v1 done; candidate/margins pending EC dataset.</li>
@@ -358,7 +438,7 @@
     </div>
 
     <footer class="site-footer">
-      <span>Nepal Election Intelligence MVP · neutral, evidence-based, aggregate public data</span>
+      <span data-i18n="footer_note">Nepal Election Intelligence MVP · neutral, evidence-based, aggregate public data</span>
       <span id="footer-stamp">Generated 2026-12-28T15:39:53+00:00</span>
     </footer>
   </main>
