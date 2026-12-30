@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T23:14:58.999Z",
+  "generated_at": "2026-12-30T05:30:16.046Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 236,
+  "total_items": 245,
   "by_layer": {
-    "people": 132,
-    "discovery": 104,
+    "people": 133,
+    "discovery": 112,
     "manual": 0
   },
   "by_sentiment": {
     "positive": 9,
-    "neutral": 117,
+    "neutral": 118,
     "negative": 6
   },
   "by_platform": [
@@ -23,11 +23,11 @@
     },
     {
       "name": "Web mentions",
-      "count": 104
+      "count": 112
     },
     {
       "name": "YouTube",
-      "count": 54
+      "count": 55
     }
   ],
   "party_counts_alpha": [
@@ -53,13 +53,13 @@
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 21
+      "count": 22
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 78
+      "count": 80
     },
     {
       "name": "Gagan Thapa",
@@ -83,7 +83,7 @@
     },
     {
       "name": "Sushila Karki",
-      "count": 1
+      "count": 2
     }
   ],
   "issue_counts_alpha": [
@@ -93,7 +93,7 @@
     },
     {
       "name": "corruption",
-      "count": 4
+      "count": 5
     },
     {
       "name": "development",
@@ -125,8 +125,8 @@
       "id": "bluesky",
       "name": "Bluesky (AT Protocol)",
       "status": "ok",
-      "fetched": 90,
-      "error": null
+      "fetched": 75,
+      "error": "CPN UML: HTTP 403"
     },
     {
       "id": "mastodon",
@@ -166,6 +166,25 @@
   ],
   "items": [
     {
+      "id": "a36ad15debda071c",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54Rk1ZUWpHRnhLZmdQY1lUaXh5dmVjZU9kQndEQk1xZ3NxcUFhM1FHT012Q19vaVJoRVYzaVpteUlNNENySFpaZnBRajF4bW8ybGxHWVQxTWdMU1Y1OVZvWFE2Yw?oc=5",
+      "published_at": "2026-12-30T04:53:53.000Z",
+      "text": "Ambassador [user] met the Chief Election Commissioner (CEC) of Nepal, Mr. Man Bahadur Karki and Election Commissioner, Mr. Rajib Subba. CEC Nepal thanked the Government of India for the consistent support both in terms of logistical assist - X",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "4f7ddb3d1e1964ef",
       "platform": "Bluesky",
       "via": "",
@@ -196,6 +215,25 @@
       "parties": [
         "Rastriya Swatantra Party"
       ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "231e6bc6be5c4379",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KSTZGNkQ5QTlEY2xfQ2drdU9wNzA2eDVfLWRoaVdMY3ZLMWVQU2Y0OUJYQmhfUFdkT3M4MzdIdkQ1LWtNcmwwNHVfWFh4dE5VSmxTNm9NOFZIbXo0OUMwaFZtaGFjNDdad2JpWDBvVQ?oc=5",
+      "published_at": "2026-12-29T15:15:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
       "leaders": [],
       "issues": [],
       "district": "",
@@ -244,6 +282,25 @@
       "views": 0
     },
     {
+      "id": "923df9b11a7e909e",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81SW9aS1NuTENTazhacVBPRldRM0psZ3J0Z2FORTdqRmNYRGNvRnQ3YXQ2X0dBTzd6UzI1eWk0NlVOSXA1WTBjV0dRSi13Z3VkcWRFU0hsXy04bzlWR242Y1BuSW1Nb1dyRzB0M1h2dw?oc=5",
+      "published_at": "2026-12-29T13:20:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "78b3174b4588938e",
       "platform": "Web mentions",
       "via": "Instagram",
@@ -256,6 +313,29 @@
       "leaders": [],
       "issues": [],
       "district": "Kathmandu",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "d4fcdd534559ce28",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OMGhvT01WYmhSNUdPOUV6NTY1VlcyRURwTWdHVTFJeXJGdEt3cktCa2VZbEFWLWh1djh1al9mdDZtaGg5c3lrWmdBNDBXaXZaWVJOQW9PV3BVRGtGQjRXUk0zY3k4cnJaeTJuanR1bkc4UQ?oc=5",
+      "published_at": "2026-12-29T12:35:00.000Z",
+      "text": "६० घण्टापछि बालेन सिंहदरबारमा, पुराना नेताहरु टा*र्गेटमा, आउनसक्छ ठुलै भु*कम्प, यस्तो छ योजना #uskhabar #news #foryoupageofficiall #viral #fyp #foryoupage #reels #nepal #Balenshah #rabilamichhane #rsp - TikTok",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
       "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
@@ -336,6 +416,25 @@
       "leaders": [
         "Balendra Shah"
       ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "4526a1a788bd831e",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMWY0bFh5ZWpLQy1SY2FYcUNvM2RXVzROeWxMMXN1czhMVEZsa0NFYUlRREJOVlJpQ0hmYmFfbmhjZFpXT1FpeFN0WEFCd1RVRDVZYnA1UGZtTjU5dFRzZzI5ZU1BdlhTMXBMM1Z3aw?oc=5",
+      "published_at": "2026-12-29T08:00:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -1313,6 +1412,25 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85T1M5S1VwYlJmUllicEZTSlVod1RXOFBJMDZnNHJSelVWWGZBQVZKcGFmekRScWNybnVmSGZJdlpaNV9ZTlYwZ1ZIT0hGX1NxSXc?oc=5",
       "published_at": "2026-12-27T03:55:30.000Z",
       "text": "Home Minister Sudan Gurung says, “कति कुराहरू तपाईंले भनिराख्नु भाछ कि चाँडो भएन, यसलाई समा’तेन, उसलाई समा’तेन। कसैको इच्छाका लागि हामीले समा’त्ने हैन। साँच्चिकै हामीले निष्पक्ष अनुसन्धान गर - Instagram",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "fec2cda65712a5a6",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=gzQO-mvyCpA&lc=UgxkYiLO6Dna8KJauwR4AaABAg",
+      "published_at": "2026-12-27T02:47:26.000Z",
+      "text": "Swasth Bima bat eportal hataunu pr6 😢😮😅😊",
       "parties": [],
       "leaders": [],
       "issues": [],
@@ -3090,6 +3208,25 @@
       "views": 0
     },
     {
+      "id": "2792ad356be2a6ca",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcFRQUmJTb3hZMU0xcklaLW9EaV9Yb09zLW02VVd5UTFHZmhTdUlFdGNMQjlwcllUaXNPbHdkQmpLZkpvRm9JRXo2YUZTOWRKY1BaNnN4aWZvTC1scVh4bVdVZ3I1N2JJMUNJMjNzWFdmQzlBTy0ybHc4NHNpRkplc1RvMnFYeFNKdG0zdWFaU050WmVGSVBtNzAzUXA0NlZscFZUSkpQc3V2TDIyb2s2SF9QdmVybHEwN1JnRXlBMWxkeURqUmRFaFJCcUx4Z0dUd3Rza2xPMkZoQlk?oc=5",
+      "published_at": "2026-12-23T10:47:13.000Z",
+      "text": "Fifteen Ordinances Presented in Nepal’s House of Representatives During Special Session - Facebook",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "e86ccf19dd134810",
       "platform": "Web mentions",
       "via": "Facebook",
@@ -4449,6 +4586,29 @@
       "views": 0
     },
     {
+      "id": "394cc11213601dae",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQODBtS3Vmak0ybUZHeF9UMkdZSEZSbHQxU0dzN25kaW0wM3l1VFVjWUNGV28tMkpkeE1kc25KVTRXVnhLYTVSS2FxTkFZWXozMGJ5WGZKUkFycUxvNzVTM29yamZURVNjSno4ZEJ6VFFyeDFUZDl3X2RxUkRmTVY1ZkZTXy1uekc5TWFKSnpTalZOTVZsS2Zva0lMbUFwZlNlSzFIMVc5UEw5S2UwSWRhUWwtZnMxbFBheThVWnFhUHVBeWpXNXBpejhEMjVvTHZyUzNndVBhM1JDOE9xcXFuU1JVcw?oc=5",
+      "published_at": "2026-12-05T08:00:00.000Z",
+      "text": "Following the September 8, 2025, Gen Z Movement in Nepal, the elected parliament was dissolved, and a new government was formed under the leadership of former Chief Justice Sushila Karki. The Gen Z Movement began as a youth-led initiative against corruption in Nepal, but the subsequent events have raised several serious questions. The most critical issue revolves around the military's intervention in politics. In the days following the movement, the army's actions revealed a breach of constitutional norms. Its role in several decisions has been questioned, raising concerns that this could be d",
+      "parties": [],
+      "leaders": [
+        "Sushila Karki"
+      ],
+      "issues": [
+        "corruption"
+      ],
+      "district": "",
+      "sentiment": "negative",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "2f3ddf658471b298",
       "platform": "Web mentions",
       "via": "Facebook",
@@ -4873,6 +5033,27 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZHJLVlQ3NHM1VVNOZ0I1MlJnbU9rT0ZEdmk3amhOVHh2dFJaejBIMFV1cXhqQ1Joc0FfVzQydzNXS0ltUFhKcHFWRURBa3FOSXl2NDZYUkhTdkk0R0JDRmF1dTdZY1ZBRTVtVEpENHkyUQ?oc=5",
       "published_at": "2026-11-23T08:00:00.000Z",
       "text": "मोदीले बालेनलाई दिेको भाषण: भारत सशक्त नेपालको पक्षमा छ - TikTok",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "a0d46f33a55cc35f",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3MV94VGdCZnFuVGR4VS1ubU9BS0w0VmxsZkhYM2h3TklMbDdsR2NVaTdIV2pnb0pLNXp4ODdBNmpCdEZJb01oVy1oV1MxMDd2X3FRVXZKYkVfT2JBRkM5a0ZlTVMwLVBMRDBMRQ?oc=5",
+      "published_at": "2026-11-23T08:00:00.000Z",
+      "text": "Nepal's Prime Minister Balendra Shah has arrived in New Delhi to meet his Indian counterpart, Narendra Modi. The two-day visit is expected to see several deals announced between the South Asian neighbours, including on trade, cross-border infrastructure - TikTok",
       "parties": [],
       "leaders": [
         "Balendra Shah"
