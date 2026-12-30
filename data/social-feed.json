@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-30T13:50:59.205Z",
+  "generated_at": "2026-12-30T23:24:05.001Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 257,
+  "total_items": 268,
   "by_layer": {
-    "people": 139,
-    "discovery": 118,
+    "people": 141,
+    "discovery": 127,
     "manual": 0
   },
   "by_sentiment": {
     "positive": 9,
-    "neutral": 124,
+    "neutral": 126,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 82
+      "count": 83
     },
     {
       "name": "Mastodon",
@@ -23,11 +23,11 @@
     },
     {
       "name": "Web mentions",
-      "count": 118
+      "count": 127
     },
     {
       "name": "YouTube",
-      "count": 56
+      "count": 57
     }
   ],
   "party_counts_alpha": [
@@ -53,13 +53,13 @@
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 23
+      "count": 25
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 81
+      "count": 83
     },
     {
       "name": "Gagan Thapa",
@@ -146,7 +146,7 @@
       "id": "youtube",
       "name": "YouTube Data API v3",
       "status": "ok",
-      "fetched": 11,
+      "fetched": 2,
       "error": null
     },
     {
@@ -165,6 +165,48 @@
     }
   ],
   "items": [
+    {
+      "id": "26b46a99fa65c1b3",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=igyVXjkvAac&lc=Ugxh1W0-YWdMlcL_s1B4AaABAg",
+      "published_at": "2026-12-30T22:44:58.000Z",
+      "text": "तपाईंहरूका प्रस्ताव देश र जनताको हितमा थिएनन्, बरु उल्टै देशको उन्नतिका लागि ल्याएको अध्यादेशको विरुद्ध थिए। तपाईंहरू देश र जनताका अपराधी हो। त्यसैले रास्वपाले छलफलमा भाग नलिएर धेरै राम्रो गर्‍यो। देश र जनताको समृद्धिका राम्रा-राम्रा प्लान, मोडल लिएर आउनुहोस्। कुनै क्रिएटिभ प्लान लिएर प्रस्तुत गर्नुहोस्, तब ती कुराहरू राष्ट्रिय योजनामा समावेश हुन्छन्। तपाईंहरूको प्रस्ताव केवल विरोधका लागि विरोध गर्ने र सत्ता खोसिएको आक्रोश मात्र थियो।",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "6cd36d8ff02a3213",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n5vngcdkn42i",
+      "published_at": "2026-12-30T17:00:35.623Z",
+      "text": "The Rastriya Swatantra Party (RSP) has initiated a nationwide grassroots campaign, ‘Hami Aaudaichhau; Tol Tolma RaSwaPa’, which began on December 30, 2026, and will run until January 14, 2027, spanning all 77 districts. #NepalPolitics https://nepalreadout.com/en/st/51FDEG5QHTbOBgiLABt16N",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
     {
       "id": "4c7cad1394a06ceb",
       "platform": "YouTube",
@@ -254,6 +296,25 @@
       "leaders": [],
       "issues": [],
       "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "18eb6c025531d088",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3T3l1dTYydEY1ajZKekM4OUhDN3BudXkxQTRTN1UzbXNDdzNTMGx0N01YXzBTSUZzQzJtOUhrejExVE1KdWE4TG9VYjJXME4zWUE?oc=5",
+      "published_at": "2026-12-30T10:01:35.000Z",
+      "text": "Tamu Lhosar celebrations at Khulamanch, Kathmandu. ❤️ Pic: Prabin Ranabhat / NPL - Instagram",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "Kathmandu",
       "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
@@ -638,6 +699,27 @@
         "CPN (Maoist Centre)"
       ],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "e8c5f7630314b162",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DekpCLWhkVGVsYkhJUWpWSmdfX0JkNUgzaGpQamZZZkxja3lwXzZ5TUFCaHdVSHpyZjJ1c2tjUmlVdVk2UDA2T0t5RF9KNThTRjQ3OEY3YU5qRDd5aEhuMmRLSWg?oc=5",
+      "published_at": "2026-12-28T16:48:55.000Z",
+      "text": "7) Nepal-India relations in uncertain territory as new government charts assertive course Prime Minister Balendra Shah’s break from Nepal’s tradition of diplomatic deference has unsettled New Delhi and raised a question his government cannot yet answer: is - X",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -1380,6 +1462,25 @@
       "views": 0
     },
     {
+      "id": "73b94edfd853783a",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXNG9UbHNTRmtqc0IwUUFOT0dGTmtjTTVlZ3JJY3VHNTRqb2xCVGZyWUJ1RDY0TmpBdU5HTTZBZ21rcWRwTmRCNER5UGpqWVhwUTROM09uUHhzMkFDSnBKUHltMkhKYl9qTnBXOW9UUlhONHZFcEZhcXNB?oc=5",
+      "published_at": "2026-12-28T08:00:00.000Z",
+      "text": "Nfl Highest Paid Player Nepal - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "7e00d10082b2e11a",
       "platform": "Web mentions",
       "via": "X",
@@ -1544,6 +1645,25 @@
       "views": 0
     },
     {
+      "id": "64f4f73eb1f68f3e",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yeUE5T2RXdEJnVjlidlQyWDRWRDhNajM3RTMtMy15TEwtS0U3ZDBSNVE4c1N1NU9fcmpFV0EyUlR6cWVORS1GUFZsR3YtY1RoUGk3VWJwc0h5QXRVUzdxR21KWjkzWUtEYWNEbmVOdw?oc=5",
+      "published_at": "2026-12-27T14:15:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "4338a9a35361c3f5",
       "platform": "Web mentions",
       "via": "TikTok",
@@ -1592,6 +1712,63 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrSVFLVWJVazBLNjhXc2gzQndOSk9wQUlOT21YYk5wMzQzZDlrRzVRa2d2azNfa0VRMm9rSDhKNldSbUg1YVlFdlVYbGd3X3NQU1E?oc=5",
       "published_at": "2026-12-27T12:45:08.000Z",
       "text": "What if none of the election candidates deserves your vote? 🗳️ Nepal's proposed election law would allow voters to reject all candidates by selecting a ‘No Vote’ option marked with a (×) symbol on the ballot paper. If rejection votes exceed 50%, the election w - Instagram",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "0249dae302619891",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pb0F5c21QNFlSZFNNVldKNk5rQ0RCMVRLZ2h3X2pPZ2ZVV281QUtQNjJCbzc2TjE5VHp2S1c2c01oYnk5b1VSUWwzc2xpeUZ1cXN3TjJFeUFjcjhDdVVwSUcteFRCcGZIR0RTdW11MA?oc=5",
+      "published_at": "2026-12-27T12:15:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "e1e7a33769d1ca8b",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Yck1zVDQ0cktrU1JuakJUTzdvYm1jMDlORUZ0cWFXSXlmdGI5SVBlRjE4M1UwTEwtUmVndWwtcU9wY0R4Zmotd1YxYW44SmQ3UzhSRHpiejJkeThpdmQyYjZQWDJGOFNJY3VTb19STQ?oc=5",
+      "published_at": "2026-12-27T11:55:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "aaab3f70f152b271",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aX2ZfZVlTV2lIcFM3NUhOc1lVb1poWUpPQzdQcTVrQ3JmTzhKTVpwT0ZlcjRlSkhCbGlMZnNjV2xncmFuZHZVWWc0SlpLR20tRVZKaUp3UU16R24tWVdZc1ZZU0R4RUEwSjh6Mng5Zw?oc=5",
+      "published_at": "2026-12-27T10:15:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
       "parties": [],
       "leaders": [],
       "issues": [],
@@ -3118,6 +3295,25 @@
       "issues": [],
       "district": "",
       "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "f20c15f0f75293b3",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaGtlU3NDajd5UE00dklaRjlISUtuM1FmSnZ4TzJ6VWdIUHF5NUxpVkdvR2xWZ2k1YlE2UHVVQmVNanZEUzFRSWEybTdQN0JOZ2M0Y0FnZ0ZlblQ1eHlXS0RlUHdQVVBBQzI3bzcxUEk5Mi1MMEI5MmdYR0xkbno1VTZVRnpyXzdLU2YyTWx3Qm51SXEtQWtITDhmcnNOcFVXVjFmdnlhcEEtQVN2Q3EyT3ZFd1RXcHlSbWNHbWRnOHdMQmRfVkpScE9ZN0lsem1yMHR1MnAtSmI?oc=5",
+      "published_at": "2026-12-24T10:29:02.000Z",
+      "text": "Nepal’s Parliament met for the first time in its new premises after President Ram Chandra Poudel called a special session to discuss 15 ordinances on energy, finance, disaster reconstruction, etc after opposition MPs filed a petition. The ordinances must be passed by both Houses within two months. There were complaints from lawmakers that the new building had an echo and the audio-visual equipment was not up to mark. - Facebook",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -5291,6 +5487,27 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3MV94VGdCZnFuVGR4VS1ubU9BS0w0VmxsZkhYM2h3TklMbDdsR2NVaTdIV2pnb0pLNXp4ODdBNmpCdEZJb01oVy1oV1MxMDd2X3FRVXZKYkVfT2JBRkM5a0ZlTVMwLVBMRDBMRQ?oc=5",
       "published_at": "2026-11-23T08:00:00.000Z",
       "text": "Nepal's Prime Minister Balendra Shah has arrived in New Delhi to meet his Indian counterpart, Narendra Modi. The two-day visit is expected to see several deals announced between the South Asian neighbours, including on trade, cross-border infrastructure - TikTok",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "24c78a7053ced237",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cb3VpRGRwRWxOOThyVWREc1NHYzR3XzM1dFNjZGtVeHl5bnp0eEFETFpRcDMxS3JrSHZMa09TYUlMQWRTS3FHU3lubnNTanYwblVWTXQtc0NVRXdibTB2TVVBM1Y?oc=5",
+      "published_at": "2026-11-23T08:00:00.000Z",
+      "text": "Prime Minister Narendra Modi and Prime Minister of Nepal Balendra Shah arrive for their bilateral meeting at Hyderabad House in New Delhi Monday #ThePrintPhotos #pmmodi #india #nepal #nepalpm #balendrashah - Instagram",
       "parties": [],
       "leaders": [
         "Balendra Shah"
