@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-30T05:30:16.046Z",
+  "generated_at": "2026-12-30T13:50:59.205Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 245,
+  "total_items": 257,
   "by_layer": {
-    "people": 133,
-    "discovery": 112,
+    "people": 139,
+    "discovery": 118,
     "manual": 0
   },
   "by_sentiment": {
     "positive": 9,
-    "neutral": 118,
+    "neutral": 124,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 77
+      "count": 82
     },
     {
       "name": "Mastodon",
@@ -23,11 +23,11 @@
     },
     {
       "name": "Web mentions",
-      "count": 112
+      "count": 118
     },
     {
       "name": "YouTube",
-      "count": 55
+      "count": 56
     }
   ],
   "party_counts_alpha": [
@@ -49,17 +49,17 @@
     },
     {
       "name": "Nepali Congress",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 22
+      "count": 23
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 80
+      "count": 81
     },
     {
       "name": "Gagan Thapa",
@@ -71,7 +71,7 @@
     },
     {
       "name": "Pushpa Kamal Dahal",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Rabi Lamichhane",
@@ -97,7 +97,7 @@
     },
     {
       "name": "development",
-      "count": 5
+      "count": 6
     },
     {
       "name": "education",
@@ -125,8 +125,8 @@
       "id": "bluesky",
       "name": "Bluesky (AT Protocol)",
       "status": "ok",
-      "fetched": 75,
-      "error": "CPN UML: HTTP 403"
+      "fetched": 90,
+      "error": null
     },
     {
       "id": "mastodon",
@@ -146,7 +146,7 @@
       "id": "youtube",
       "name": "YouTube Data API v3",
       "status": "ok",
-      "fetched": 21,
+      "fetched": 11,
       "error": null
     },
     {
@@ -165,6 +165,146 @@
     }
   ],
   "items": [
+    {
+      "id": "4c7cad1394a06ceb",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=igyVXjkvAac&lc=UgwZM8K4f3aKDKdYg0d4AaABAg",
+      "published_at": "2026-12-30T13:50:24.000Z",
+      "text": "छलफल like को थिएन जुन नियमितमा पनि प्रथामिकतामा नपर्ने जस्ता देखिएका थिए",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "09f99561ddb8c61e",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/de.asiadaily.org/post/3n5vc6ezobr22",
+      "published_at": "2026-12-30T13:39:20.000Z",
+      "text": "Nepals Grenzstreit mit Indien: Minister sagt, gemeinsame Dokumente bringen Gespräche in Gang #Indien #Nepal #Politik",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "05e278ee64f268a1",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/br.asiadaily.org/post/3n5vc6ezobr22",
+      "published_at": "2026-12-30T13:39:20.000Z",
+      "text": "Disputa de fronteira entre Nepal e Índia: ministro diz que documentos conjuntos dão início às negociações #Índia #Nepal #Política",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "4678bdcd969c50d0",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/es.asiadaily.org/post/3n5vc6ezobr22",
+      "published_at": "2026-12-30T13:39:20.000Z",
+      "text": "La disputa fronteriza entre Nepal e India: el ministro afirma que los documentos conjuntos ponen en marcha las conversaciones #India #Nepal #Política",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "65c4ab8607f64883",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/asiadaily.org/post/3n5vb4dwlvr22",
+      "published_at": "2026-12-30T13:20:18.000Z",
+      "text": "Nepal's Border Dispute With India: Minister Says Joint Documents Set Talks in Motion #India #Nepal #Politics",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "793b1e33c578ecd5",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdEVQZzR6NWZNc0NFQVRSb0tsenBKemRubTFTVE13YVI4VFNaUDBJcnk3M21xazJFQ3o3V28tSWFOQ2hVTXdOeFliQUtDRGxPaU80NlRn?oc=5",
+      "published_at": "2026-12-30T09:18:43.000Z",
+      "text": "बालेन सरकारमाथि प्रचण्डको प्रहार, संसद्मा उठे सुशासन र विकासका प्रश्न ! NO NOT AGAIN पूरा कार्यक्रम हेर्न ▶️: https://youtu.be/ftUgAsqatCg #nonotagain #rsp #rabilamichhane #balenshah #sasmitpokhrel #prachanda #fy - Instagram",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [
+        "Balendra Shah",
+        "Pushpa Kamal Dahal"
+      ],
+      "issues": [
+        "development"
+      ],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "4c2ba3e6e8fa303e",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n5ut2qedox2s",
+      "published_at": "2026-12-30T09:08:50.692Z",
+      "text": "Indian Ambassador to Nepal, Sudhakar Dalela, held a meeting with Nepal’s Chief Election Commissioner Man Bahadur Karki and Election Commissioner Rajib Subba. #NepalPolitics https://nepalreadout.com/en/st/28K4wFHROIbu2TnYmt1wbA",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
     {
       "id": "a36ad15debda071c",
       "platform": "Web mentions",
@@ -214,6 +354,27 @@
       "text": "The Rastriya Swatantra Party (RSP) has formed seven specialized sub-committees to oversee the selection of candidates for the forthcoming local elections. #NepalPolitics https://nepalreadout.com/en/st/5EKteKQhmBFEFoJmikbGTl",
       "parties": [
         "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "950b699bec10a7cf",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XZWlKZlVvaTZVQ2t4SGJ4NjVHa0NoMDdxR1dmNWExQUFyNjNxeGQxMVU3S05CdkxYOTBpTXRwa0Fmc3RPRFNuR3l2T0dPWXBwREE?oc=5",
+      "published_at": "2026-12-29T15:23:16.000Z",
+      "text": "A debate over parliamentary attire. Nepali Congress lawmaker Sita Thapaliya criticized Infrastructure Minister Sunil Lamsal’s clothing in Parliament, saying it did not reflect the dignity of the House. She remarked that the minister looked as if he had come dress - Instagram",
+      "parties": [
+        "Nepali Congress"
       ],
       "leaders": [],
       "issues": [],
@@ -1160,6 +1321,44 @@
       "views": 0
     },
     {
+      "id": "bb7108f7d7b74aed",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxMnRVN3JuTmRweUd3SnlqWkU0ZlhlQmp1S3VIYzFxZzl6UThYWEFMVWRHUklvNGxXRU9Ycm5zbEltdkhQaUk0UlRNSVFXd3I3dl9Hd29JaFB5M2dOR05YMnZjYU52UVNvR19WSkVlcw?oc=5",
+      "published_at": "2026-12-28T11:30:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "21544264f41a137e",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UcXdJTF9PMVRtdnRsQVlqZkJHZUt1MnNkM29HVF82LXNfN3p3VDMxMU1HMUJmY3d0cUlvVzM4RUswUHpNcHZlc2RPVG1FUTV3azA3V3Y3X2VoUDhfbENIOHRrai0wc01oQlFlTjlSRQ?oc=5",
+      "published_at": "2026-12-28T09:10:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "f421ec342ea5864f",
       "platform": "Bluesky",
       "via": "",
@@ -1366,6 +1565,25 @@
       "views": 0
     },
     {
+      "id": "fc3deceabed4679c",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSkJBZlZxNnJtNzdGMy1EZDRIY20yeElrYWduRHlvNUNIYmwwZXl2THBoMVpKWkg4U1dMbDg1TzZYeHFxcnlqV2pIaV9VM2t1YXBoMURNTUJJZDhFcXB2QUs2c1FHMGdNMUNsa04zUkhoZ0owWG93YkRVMzNKRDJoRXQxTVNMNXdjaFZiNDhydk9aT09LX3Yyd3hlUTBhSWhmV0FqTDdSLWNBcldheFdUNHNRemhTMGlCa1ZMYldjemZsUjFWanVsXzNtOVc3ejJJU2lPdmJlTVZ4VlF2TVBnUGtwRXFGcE1i?oc=5",
+      "published_at": "2026-12-27T12:55:00.000Z",
+      "text": "What if none of the election candidates deserves your vote? 🗳️ Nepal's proposed election law would allow voters to reject all candidates by selecting a ‘No Vote’ option marked with a (×) symbol on the ballot paper. If rejection votes exceed 50%, the election would be cancelled and a fresh election would be conducted. Previously rejected candidates, including independent candidates, would not be allowed to contest the re-election. The Supreme Court had ordered the introduction of such a provision in 2070 BS, but a similar proposal was removed in 2074 BS following opposition from political part",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "4e6e3e4d711b27bd",
       "platform": "Web mentions",
       "via": "Instagram",
@@ -1374,6 +1592,25 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrSVFLVWJVazBLNjhXc2gzQndOSk9wQUlOT21YYk5wMzQzZDlrRzVRa2d2azNfa0VRMm9rSDhKNldSbUg1YVlFdlVYbGd3X3NQU1E?oc=5",
       "published_at": "2026-12-27T12:45:08.000Z",
       "text": "What if none of the election candidates deserves your vote? 🗳️ Nepal's proposed election law would allow voters to reject all candidates by selecting a ‘No Vote’ option marked with a (×) symbol on the ballot paper. If rejection votes exceed 50%, the election w - Instagram",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "c2c1b0c3b572917f",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uc2dCUVcza3BSZTdEUXV1S0c2ektnbGk2ZzJZeDZ0MlVBVzNtZTk0ekRudWxVanJORFZBcWIwcC1LMl8tYWY3cWY4VFBaTU9PODdNdXNHUmZxbEVXQy0wa242NXpsMFMxLTBqSFdxdw?oc=5",
+      "published_at": "2026-12-27T07:45:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
       "parties": [],
       "leaders": [],
       "issues": [],
