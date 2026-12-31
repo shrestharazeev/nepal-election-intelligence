@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T14:03:15.992Z",
+  "generated_at": "2026-12-31T23:16:13.988Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 281,
+  "total_items": 291,
   "by_layer": {
     "people": 144,
-    "discovery": 137,
+    "discovery": 147,
     "manual": 0
   },
   "by_sentiment": {
@@ -23,7 +23,7 @@
     },
     {
       "name": "Web mentions",
-      "count": 137
+      "count": 147
     },
     {
       "name": "YouTube",
@@ -59,7 +59,7 @@
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 88
+      "count": 91
     },
     {
       "name": "Gagan Thapa",
@@ -109,7 +109,7 @@
     },
     {
       "name": "health",
-      "count": 2
+      "count": 3
     },
     {
       "name": "jobs",
@@ -117,7 +117,7 @@
     },
     {
       "name": "roads",
-      "count": 5
+      "count": 6
     }
   ],
   "sources": [
@@ -139,8 +139,8 @@
       "id": "social_discovery",
       "name": "Social discovery (Google News RSS)",
       "status": "ok",
-      "fetched": 240,
-      "error": null
+      "fetched": 195,
+      "error": "Facebook [Nepal government OR Nepa]: HTTP 429; Instagram [Nepal protest OR Nepal y]: HTTP 429; X [Nepal election OR Balend]: HTTP 429"
     },
     {
       "id": "youtube",
@@ -172,7 +172,7 @@
       "source_name": "Web mentions (Google News RSS)",
       "layer": "discovery",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11c1FqSWdXVGpqcFNNRm9nQ3FtbzRfeFVFVEJUOWppU1JyY2dORmxqanh2bkxyYjlwV2YxcUdISE9RTDdkUDkyTnI3R01RNERwNHc?oc=5",
-      "published_at": "2026-12-31T12:43:38.000Z",
+      "published_at": "2026-12-31T16:30:12.000Z",
       "text": "2026 Year Review: It began with a historic election that changed Nepal’s political landscape, as RSP swept 182 of 275 seats & Balen Shah became Prime Minister. But the year also tested us. Conflict in the Middle East pushed up fuel prices and in August, one - Instagram",
       "parties": [
         "Rastriya Swatantra Party"
@@ -182,6 +182,48 @@
       ],
       "issues": [],
       "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "6547b6d884cff003",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1YRWhrc1VCNndNWHRSWGtibG02c0JYUzBUeEpYalFNWmhmdjhjUklTemVERExRaTZuNWVtNWlKU241U3c?oc=5",
+      "published_at": "2026-12-31T14:50:36.000Z",
+      "text": "Reposts by Ministry of Health & Population, Nepal ([user]) - X",
+      "parties": [],
+      "leaders": [],
+      "issues": [
+        "health"
+      ],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "34c630cab9f8b172",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQnpWcGF6M2dYc0t3RWZCWDh6N3FqeHAtdjhLZ2VoZGU5WGxHTzIwTFhvbTZmLXFLWVJUdHRCTDEzVnVtZFI3NmlZZkVoUW16aEpZcFBLaWduUXlCdC1yckM5eUFBSC03dk04OFF1VG1VdHMxU1BwczNkSTMxaTNMRmkybHNBX1Q4anFYOTRKNTRsVHpxeVFTVklKb2xFR3JVWlN3TDEtTVlBSHdpOTNPNGhYRDZpZHQ3dS1xV1J1R2ZGNFdoY19aZURUZkloeUl4SGh3RG56d3lQZ2dlUFE?oc=5",
+      "published_at": "2026-12-31T13:26:00.000Z",
+      "text": "Nepal is moving closer to having its six-month FIFA football suspension lifted after talks in Kathmandu between FIFA and the Asian Football Confederation, held from December 16 to 18. The All Nepal Football Association has submitted all required documents to FIFA, and Spokesperson Suresh Shah says they expect a decision from the Bureau of the FIFA Council before January 15. Lifting the ban before that date is crucial because the draw for the FIFA World Cup Asian Qualifiers begins shortly after. Along with lifting the suspension, FIFA is expected to provide an election roadmap for the associati",
+      "parties": [],
+      "leaders": [],
+      "issues": [
+        "roads"
+      ],
+      "district": "Kathmandu",
       "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
@@ -634,6 +676,25 @@
       "views": 0
     },
     {
+      "id": "82f0e36b74dd8eae",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLN2RyQ0pTTy16Zmo5eHJlQVJ2SHdrSFRXSFZ4VUxnd3FDMWdubThPVHBPZGpoUFNCeWtMZW1nSHJseEt5VWhjVE45SGwwZ0ZMeFVpRk5kbmxGN3FsXzJYZHBEWHNoa2d0c05Jb25DOA?oc=5",
+      "published_at": "2026-12-29T14:15:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "1240f9a998b53be1",
       "platform": "Bluesky",
       "via": "",
@@ -754,6 +815,25 @@
       "views": 0
     },
     {
+      "id": "526067054c40a7b4",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRjF3azBfdW1ySmMxVHJtMkFFSDdncGpmaVpPc1ZEV3daUlMwZ2NkUFVuR3FfODZwVERtVF9KZExzbTJFbUIxaXZhRVlsMVJvXzVCcmhyTDlTOWE5Ukoyc0M3enpGVVNIMVRjdHhUTkpkeE9qSEZxSHZKUERrMzJxZEY4Wk1qck9RNTlBNldhVXo0QUdidWp6Wk1uemtCekg1aGlnaXF3d2tfQ0pOcGE4cEZ5WEJUX1RmRGdTeFprUXhBNm5RWkYwamFJRGVJTmxjN0FDcTFQTHlINms?oc=5",
+      "published_at": "2026-12-29T10:08:26.000Z",
+      "text": "Student and Gen Z organisers toppled a government in Nepal, forced a cabinet resignation in India and won a national election in Serbia. - Facebook",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "e7c3043c08eb4230",
       "platform": "Web mentions",
       "via": "Facebook",
@@ -809,6 +889,25 @@
       "issues": [],
       "district": "",
       "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "8a4030b328cf596d",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WMXEyRHNaM2Z0aTF2U2lDQ05sUjl6YXd4Qk1TVDl0bk9oMW1fY3RVMDRLTkhQVklBTnFKZHcyc3lzdmdSLWRZamVSMHhxRlhxZTMwSmo0ZkctX1IzT2J5dzZJZw?oc=5",
+      "published_at": "2026-12-29T07:58:14.000Z",
+      "text": "नेपाल–भारत सीमा समस्या समाधान गर्न परराष्ट्र सचिवलाई निर्देशन #swarnimwagle #samsad #nepalviews - X",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "negative",
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -1662,6 +1761,27 @@
       "text": "Ministers of Nepal - TikTok",
       "parties": [],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "7a40301be4e3a4f2",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnRzd25NTGdDTEhnZDktTmItaGdLaGwzSGRGSnprT0pDb3dyUjRJTU9nR3ZVTVZIZDM2M3VXRC0tU1ZOVGZkMUpZTjByU3c3b0Nrdm5UWEpSejVET2M1dmhZMkVpQVc3TlNKWl92QXBsV2dXeVBUcE14cWNSdE9BS1dGVGFHRjU0RXFZeThR?oc=5",
+      "published_at": "2026-12-28T08:00:00.000Z",
+      "text": "Balen Shah Political Slogan Meaning - TikTok",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -2608,6 +2728,27 @@
       "views": 0
     },
     {
+      "id": "17a7b3921e9232a1",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0teV84RW9JeE9MaXNKS1RYWWxwVGhOZ1M4WjYtV0EwanlfaGVuT0tUODA0Nmw5SnJlRmt2ZHFpUTV2eDZweV9kVzd2bXo5TTJuTjAzYTdNVnJhM0ZRSlJBbElGQlZpeFZCMm84NDhqTQ?oc=5",
+      "published_at": "2026-12-25T08:24:44.000Z",
+      "text": "'बालेन मिडिया बन्द गर्दे छन्' - TikTok",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "b5069585b587e1ca",
       "platform": "YouTube",
       "via": "",
@@ -2933,6 +3074,27 @@
       "issues": [],
       "district": "Kathmandu",
       "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "9d934138140162fe",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkpUTzdTMV9DVUp4OWExY3lmOC16SkJOcHpXS0VPb1F0S1hHVThucGRJYURJWk91RTNvRGlrMGs5N2gtTS1LZ0hRREJxZlR0dkJHX2puUmtLMmJjUXJULVduZjFqNHdmcmNYRG41WXNxWXZENm9OTTFNYUkwaTlVNkhpTS0tQUdPanpQLWFCN2tfY2tfaGpUOU4yUUo3YlU2UG90T3hZZS1ILXhoRHVSbTRpUVk4cE5uX2xiVU56bENhell6dUpxRmVjX3lxeWdhSFlDOFJWX21vZw?oc=5",
+      "published_at": "2026-12-24T16:39:33.000Z",
+      "text": "WATCH🔴youtu.be/_4a0HXABVTs DD India Live || Headlines ➡️PM [user] speaks with Nepal PM #BalendraShah; reviews progress in bilateral cooperation ➡️India raises concern over attack on Nicaragua-flagged tanker off Oman; two Indian sailors remain missing ➡️Russia accuses Ukraine of violating #Christmas ceasefire with drone and artillery attacks ➡️IT Minister #AshwiniVaishnaw proposes stricter platform accountability and criminal action for online safety violations - Facebook",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -3884,6 +4046,25 @@
       "issues": [],
       "district": "",
       "sentiment": "negative",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "e8e87302e322927f",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wOWQzcnJDRmlPdkRMTko1RGlHVWdvT19mbkNsdjJmX2RGaHRkX2hEQWFMYmUyLUNYX1V2RmFvOWVuMGNFaV9xanJrdV8tUkg0Z2hrcGVHVzdrZ2tULU1XcVZVRlFZVlZvVVpsaUkxbw?oc=5",
+      "published_at": "2026-12-23T08:00:00.000Z",
+      "text": "FAQ SERIES #mobeeconepal #mobeecojobs - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -5803,6 +5984,25 @@
       "leaders": [
         "Balendra Shah"
       ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "2b6f6fa66b3244a2",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzhsSktFZUlOclh2MFozcnE0SlptY0o2cTJNV0U4ZmxabTFyR3JCNVBvSEhlUjlKNXQ0OWFWUl9wcGxRNGFaQkZManFhbVZTeEVEWnhpandLTlFaSjdnTGtQN2ctWHhvWVlfamtHZHJlYnNVQ3RZRTFGalY2dzJhS3RqQzY5RTNHeFhv?oc=5",
+      "published_at": "2026-11-22T08:00:00.000Z",
+      "text": "भारत भ्रमणमा रहनुभएका प्रधानमन्त्री वालेन्द्र शाहलाई राष्ट्रपति भवनमा 'गार्ड अफ अनर' अर्पण #sidhakura #indiavisit #narendramodi #balenshah - TikTok",
+      "parties": [],
+      "leaders": [],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
