@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-30T23:24:05.001Z",
+  "generated_at": "2026-12-31T05:32:10.924Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 268,
+  "total_items": 273,
   "by_layer": {
-    "people": 141,
-    "discovery": 127,
+    "people": 143,
+    "discovery": 130,
     "manual": 0
   },
   "by_sentiment": {
-    "positive": 9,
-    "neutral": 126,
+    "positive": 10,
+    "neutral": 127,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 83
+      "count": 85
     },
     {
       "name": "Mastodon",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Web mentions",
-      "count": 127
+      "count": 130
     },
     {
       "name": "YouTube",
@@ -49,17 +49,17 @@
     },
     {
       "name": "Nepali Congress",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 25
+      "count": 27
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 83
+      "count": 85
     },
     {
       "name": "Gagan Thapa",
@@ -139,8 +139,8 @@
       "id": "social_discovery",
       "name": "Social discovery (Google News RSS)",
       "status": "ok",
-      "fetched": 240,
-      "error": null
+      "fetched": 210,
+      "error": "Facebook [नेपाल निर्वाचन OR नेपाल ]: HTTP 429; TikTok [Nepal election OR Balend]: HTTP 429"
     },
     {
       "id": "youtube",
@@ -165,6 +165,71 @@
     }
   ],
   "items": [
+    {
+      "id": "dafd7e84d840f554",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcGJJQUZfVXBhaVRONVhtT0ZtTk44WGUtMDNNVDh5ZWRDZmRlYUxmenlmTHEtbHdLZ0xEdmpuekZNNHdpTWlab2dQQkRaUVRxZHNnSWl5cEVwQmtvZmM4T3NoYmk3R2ktWWpCVHlZNjI3bUtZTGoxcDM1M2FocW02TkNmRDRoclZhajlDblJiNmJoYzJ4VjZzMURxaUtPUlJUU1htWjltMG9vaUpzeGFlZy1fdHFVYjNTWXY1NFJuVERpeUtBMGZESVpzenJDc3lqQXp4UmpaMHVuRXM?oc=5",
+      "published_at": "2026-12-31T04:09:13.000Z",
+      "text": "A new political order emerged from the March elections, but climate catastrophe, economic uncertainty, and the challenge of delivering on public expectations defined the year. #BalendraShah #RastriyaSwatantraParty #GenZMovement #NepalElections2026 #BhotekoshiFloods - Facebook",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "6ed31925620994b5",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n5wiavqdfs2y",
+      "published_at": "2026-12-31T01:00:46.742Z",
+      "text": "The Nepali Congress (NC) faces a critical test to reassess its role, scrutinize the government, offer credible alternatives, and confront the reasons for its electoral defeat.",
+      "parties": [
+        "Nepali Congress"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "c72a075319810983",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n5wiave74y2h",
+      "published_at": "2026-12-31T01:00:46.345Z",
+      "text": "The 2026 election's outcome, with the Rastriya Swatantra Party (RSP) winning a majority, represents a repudiation of established parties and offers an opportunity for reform, but a large mandate does not grant a license to disregard constitutional restraints.",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "views": 0
+    },
     {
       "id": "26b46a99fa65c1b3",
       "platform": "YouTube",
@@ -1481,6 +1546,25 @@
       "views": 0
     },
     {
+      "id": "8e325eb1a9055e74",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41WXBzZmJhVFhrLVZzVzFDNjZFU093OHl3X3FvTkQ5U2c4NmJtblhiYVBmemltN2V5ektST2l3cXY2TXBIaDFpYVJXSm53Yi1pa1F2RWNlS2xwbkNHS1RV?oc=5",
+      "published_at": "2026-12-28T08:00:00.000Z",
+      "text": "Ministers of Nepal - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "7e00d10082b2e11a",
       "platform": "Web mentions",
       "via": "X",
@@ -2051,6 +2135,27 @@
       "text": "MOHAN BDR BASNET JI KO VANAI DAMDAR CHA ❤❤❤❤❤❤",
       "parties": [],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "fdae4a7361bb1cee",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMLTF6a3B2VlVYZ0dPWTlYQzJUNlQzRWR5WUdBZTNCS0Jwc1gzd0dJbWYzbDdiRm5JVFdWbXFGVEt3V0wxeGdYcWxYZGZPM1d5V1lVdUNn?oc=5",
+      "published_at": "2026-12-26T06:27:18.000Z",
+      "text": "😂 बालेन सरले त अर्डर गर्नुभयो, तपाईंले कहिले गर्ने? 🪑🔥 बालेन सरले त आफ्नो अफिसको कुर्सी अपग्रेड गरिसक्नुभयो, तपाईं अझै पुरानो कुर्सीमा बसेर ढाडलाई दुःख दिँदै हुनुहुन्छ? 🤣 कामको टेन्सन त छ - Instagram",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
