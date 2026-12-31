@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-31T05:32:10.924Z",
+  "generated_at": "2026-12-31T14:03:15.992Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 273,
+  "total_items": 281,
   "by_layer": {
-    "people": 143,
-    "discovery": 130,
+    "people": 144,
+    "discovery": 137,
     "manual": 0
   },
   "by_sentiment": {
     "positive": 10,
-    "neutral": 127,
+    "neutral": 128,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 85
+      "count": 86
     },
     {
       "name": "Mastodon",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Web mentions",
-      "count": 130
+      "count": 137
     },
     {
       "name": "YouTube",
@@ -49,17 +49,17 @@
     },
     {
       "name": "Nepali Congress",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 27
+      "count": 28
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 85
+      "count": 88
     },
     {
       "name": "Gagan Thapa",
@@ -71,7 +71,7 @@
     },
     {
       "name": "Pushpa Kamal Dahal",
-      "count": 6
+      "count": 8
     },
     {
       "name": "Rabi Lamichhane",
@@ -139,8 +139,8 @@
       "id": "social_discovery",
       "name": "Social discovery (Google News RSS)",
       "status": "ok",
-      "fetched": 210,
-      "error": "Facebook [नेपाल निर्वाचन OR नेपाल ]: HTTP 429; TikTok [Nepal election OR Balend]: HTTP 429"
+      "fetched": 240,
+      "error": null
     },
     {
       "id": "youtube",
@@ -165,6 +165,71 @@
     }
   ],
   "items": [
+    {
+      "id": "80143d2c5105b134",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11c1FqSWdXVGpqcFNNRm9nQ3FtbzRfeFVFVEJUOWppU1JyY2dORmxqanh2bkxyYjlwV2YxcUdISE9RTDdkUDkyTnI3R01RNERwNHc?oc=5",
+      "published_at": "2026-12-31T12:43:38.000Z",
+      "text": "2026 Year Review: It began with a historic election that changed Nepal’s political landscape, as RSP swept 182 of 275 seats & Balen Shah became Prime Minister. But the year also tested us. Conflict in the Middle East pushed up fuel prices and in August, one - Instagram",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "2677f1becf6aeb9a",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n5x4wrcrxi2o",
+      "published_at": "2026-12-31T07:10:54.179Z",
+      "text": "Nepali Congress President Gagan Kumar Thapa has underscored the enduring relevance of BP Koirala's reconciliation policy, stating that national unity and reconciliation mean putting common national interests first despite… #NepalPolitics https://nepalreadout.com/en/st/3VSVGn0WfxTIfHmJL7gT45",
+      "parties": [
+        "Nepali Congress"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "c4be9c7228f3b481",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PZnAzSWZNbjhJdTZWbmxCLXBoQWRvZjJEWnlKYko5cFdWSU0tWVg0ZkVFZ1JBNGRLSVBJTWRDcDZSR2t1eE1RbTlONTYwVGN5dGs2Zmdn?oc=5",
+      "published_at": "2026-12-31T06:59:06.000Z",
+      "text": "मुमारामकाे नजरमा बालेन शाह #himalayatv #himalayakhabar #samayasandarbha - Instagram",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
     {
       "id": "dafd7e84d840f554",
       "platform": "Web mentions",
@@ -357,6 +422,25 @@
       "url": "https://bsky.app/profile/asiadaily.org/post/3n5vb4dwlvr22",
       "published_at": "2026-12-30T13:20:18.000Z",
       "text": "Nepal's Border Dispute With India: Minister Says Joint Documents Set Talks in Motion #India #Nepal #Politics",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "a8414193b9146ede",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmM0htSmc5bEliRFVQZVRqa1R0eTJJRlBiNlJINmx4MzJYMHh5ODExYmxxUnFVaXRnWi0zazc3OW1TNGdWVlRmbHV5LVo2OGJFYW5ZU293?oc=5",
+      "published_at": "2026-12-30T12:38:45.000Z",
+      "text": "What makes the relationship between India and Nepal so unique, yet so complex? How have history, geography, culture, and politics shaped the ties between these two close neighbours? Why do misunderstandings occasionally emerge despite their deep civ - Instagram",
       "parties": [],
       "leaders": [],
       "issues": [],
@@ -722,6 +806,28 @@
       "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
       "parties": [],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "b5f8909d28272a23",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jNjBIajRqNWw3dmlTcWdqRW5tNUE1c0gwUmdrZGpnQkpsX2ppeGt4Y3c0cWRJcnQ3NVVrcTcxeXcyb2EtbWJfcHh2MXZSRl9zMjBVRjZ2UEFEV0ZHTWc?oc=5",
+      "published_at": "2026-12-29T05:47:33.000Z",
+      "text": "प्रचण्डलाई छुने ल्याकतसमेत बालेन सरकारसँग छैन #Prachanda #BalenShah #NepalPolitics #chotkari #chotkarinepali - Instagram",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah",
+        "Pushpa Kamal Dahal"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -1593,7 +1699,7 @@
       "layer": "discovery",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRlhLS3RXc0Y3YnlianVGSlpZdDNvRjQ5RWMwSXNDN25mNXVVS0haSnZvMW85UTZvaEwzTUx1eGpsZnpJY2hmUjdhcHJfcVJPTE9XX1lXbENxRm56TzNFR1dIQjc1RjR4Ynh3dEl1MFhRVzNvN3hEeUdJTVR5Zy0xdkU2OHFUSm9PUzZlaVNsYmRiemZqRXpTUHY0SWNXcmFlaTR3VjBKS3l4UktQd2FydkFHdmV2UzA3VnRtMmdOa2xUUUstQk9ibDVBOUVmcWwwNXNoMW5Ydm41OVJ3cnc?oc=5",
       "published_at": "2026-12-28T07:45:03.000Z",
-      "text": "What if you could reject every candidate instead of choosing someone you don’t support? Nepal has proposed introducing a ‘No Vote’ option on ballot papers. If more than 50% of votes reject all candidates, the election would be cancelled and a fresh election would be held. Rejected candidates, including independent candidates, would not be allowed to contest the re-election, meaning political parties would have to field new candidates. However, the proposed law is yet to be passed. How would ‘No Vote’ work, and what could it mean for Nepali voters? Read the full article at our website, link in ",
+      "text": "What if you could reject every candidate instead of choosing someone you don’t support? Nepal has proposed introducing a ‘No Vote’ option on ballot papers. If more than 50% of votes reject all candidates, the election would be cancelled and a fresh election would be held. Rejected candidates, including independent candidates, would not be allowed to contest the re-election, meaning political parties would have to field new candidates. However, the proposed law is yet to be passed. How would ‘No Vote’ work, and what could it mean for Nepali voters? Read the full article at our website, link in",
       "parties": [],
       "leaders": [],
       "issues": [],
@@ -4725,6 +4831,25 @@
       "views": 0
     },
     {
+      "id": "a08ba00d471f21fd",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12d3Rzc3YzSWI2S184VVk0dGhINnVIZlBHRjZnaHk0WU9tcmFOR3NObU5QclF5Q3FpZS03SjE0eERmbUJUSm41dlpGdXBOcVZPUlgyV0NIMUZTbUlIUW1nUFdZLWpNUUxOZ2ZTdjNUZzZlSFpU?oc=5",
+      "published_at": "2026-12-14T07:59:18.000Z",
+      "text": "सेवा प्रदायकहरूले यसअघि नै स्वीकृत भएको महसुल दर कार्यान्वयन गरेको विषयलाई नयाँ महसुल वृद्धिको निर्णय भनेर बुझ्न नहुने आइस्पानको भनाई छ । विस्तृतः - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "ad857089e4b903d8",
       "platform": "Bluesky",
       "via": "",
@@ -5054,6 +5179,25 @@
       "views": 0
     },
     {
+      "id": "811646b0711f214b",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OTGVRV1N0eV8zWnNRbjFRT2xSVlMxakVqMl8wQ1ppTU1WVkc3R2dWQ0pkN0FLQ1hWUW01QUlGZ3R2b0Zpa2ZNQnJOYks1a0ZCR1VOc3otN0d3MVowVW1wSHl0YXdSaDJy?oc=5",
+      "published_at": "2026-12-09T07:09:47.000Z",
+      "text": "VIDEO | Kathmandu: Addressing Nepal Infrastructure Summit 2026, Union Minister Nitin Gadkari, says, \"The meeting of Honourable PM (of Nepal) with Honourable Prime Minister Narendra Modi ji went very well. We have had very good relations with Nepal. I - X",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "Kathmandu",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "6f82aabeb71460e8",
       "platform": "Bluesky",
       "via": "",
@@ -5265,6 +5409,27 @@
       "parties": [],
       "leaders": [
         "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "5596e03947949892",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTVc1aW16QnRnam1BeEZlemZUODZhLTk5M0p6UGFwdm1fenlPVjZyaHFnVUYwRkJHeV9KWFlTUEtsdVluYkwxQVhuQ0U5cUJkSkJVZkdtaXNrc2xobG9XbWUzelpFNWt4NExQSWJWdDh3SDd4MVhTa3RabHl6TmdEbzV3QlN4aDVhVXdtU1BDWk82Y1VzSEphSk5KU180aHJjaG83cnhrNUV4bDBrYmZsV1NXNE5RTFpmT3dsd21aYlNPM0tCWUs0NFl4RTVnNmhTaE5xMF9DbzhEdkNwNzljQkVaZw?oc=5",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "text": "New look of Parliament house of Nepal at Singadurbar. Pic. Gopal Dahal, RSS - Facebook",
+      "parties": [],
+      "leaders": [
+        "Pushpa Kamal Dahal"
       ],
       "issues": [],
       "district": "",
