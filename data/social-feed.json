@@ -1,33 +1,33 @@
 {
-  "generated_at": "2027-01-01T05:53:07.050Z",
+  "generated_at": "2027-01-01T14:42:36.062Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 295,
+  "total_items": 316,
   "by_layer": {
-    "people": 145,
-    "discovery": 150,
+    "people": 155,
+    "discovery": 161,
     "manual": 0
   },
   "by_sentiment": {
-    "positive": 10,
-    "neutral": 129,
+    "positive": 13,
+    "neutral": 136,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 87
+      "count": 88
     },
     {
       "name": "Mastodon",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Web mentions",
-      "count": 150
+      "count": 161
     },
     {
       "name": "YouTube",
-      "count": 57
+      "count": 65
     }
   ],
   "party_counts_alpha": [
@@ -49,17 +49,17 @@
     },
     {
       "name": "Nepali Congress",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 30
+      "count": 31
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 91
+      "count": 99
     },
     {
       "name": "Gagan Thapa",
@@ -79,7 +79,7 @@
     },
     {
       "name": "Sher Bahadur Deuba",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Sushila Karki",
@@ -97,7 +97,7 @@
     },
     {
       "name": "development",
-      "count": 6
+      "count": 7
     },
     {
       "name": "education",
@@ -132,21 +132,21 @@
       "id": "mastodon",
       "name": "Mastodon public API",
       "status": "ok",
-      "fetched": 23,
+      "fetched": 24,
       "error": null
     },
     {
       "id": "social_discovery",
       "name": "Social discovery (Google News RSS)",
       "status": "ok",
-      "fetched": 195,
-      "error": "Facebook [Nepal election OR Balend]: HTTP 429; TikTok [रास्वपा OR कांग्रेस OR ए]: HTTP 429; X [Nepal election OR Balend]: HTTP 429"
+      "fetched": 240,
+      "error": null
     },
     {
       "id": "youtube",
       "name": "YouTube Data API v3",
       "status": "ok",
-      "fetched": 2,
+      "fetched": 10,
       "error": null
     },
     {
@@ -165,6 +165,242 @@
     }
   ],
   "items": [
+    {
+      "id": "9c1b13a22c08a733",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgyXc6e3P67MgAAAA714AaABAg",
+      "published_at": "2027-01-01T14:39:28.000Z",
+      "text": "बालेन ले देश को मुहार नफेर्न सके कसैले सक्दैन जेहुन्छ राम्रैको लागी हुन्छ",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "5f8399bc5f63ba8a",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgxL1h71B73FLULzLHF4AaABAg",
+      "published_at": "2027-01-01T14:26:48.000Z",
+      "text": "💯",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "9d6db8d6d5ed47b6",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgzfulmwBpUcCl6zHkB4AaABAg",
+      "published_at": "2027-01-01T14:26:10.000Z",
+      "text": "गोदि मिडिया भनेको के होला है 😂😂",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "075a8d18ce351296",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgxhTkNONSmNyVWoat94AaABAg",
+      "published_at": "2027-01-01T14:22:42.000Z",
+      "text": "जे भयो राम्रोको लागि हुने हो तर देश विकास गर्न जुनसुकै पार्टीमा लागे पनि एक मत हुनुपर्छ।जनतालाई विभिन्न पार्टीको नाउँमा लडाई झँगडमा नल्झिउ नेपाली जनता सचेत बनौं।",
+      "parties": [],
+      "leaders": [],
+      "issues": [
+        "development"
+      ],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "b125cb5cda496c34",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n62firr7g62s",
+      "published_at": "2027-01-01T14:22:07.914Z",
+      "text": "The Office of the Prime Minister and Council of Ministers (OPMCM) has released a two-week progress report detailing government performance in areas such as disaster management and public service reform, alongside efforts to be… #NepalPolitics https://nepalreadout.com/en/st/1JxeuJgCRVu6jcVItzAHWB",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "9acc6e1a40c96453",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgwTIUOXvTdnRuhUQmR4AaABAg",
+      "published_at": "2027-01-01T14:20:13.000Z",
+      "text": "जे हुन्छ राम्रोका लागी हुन्छ ।",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "0bc51bdfd798f50e",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgzpvNvplIKjxd-q45F4AaABAg",
+      "published_at": "2027-01-01T14:07:44.000Z",
+      "text": "अब नेपाल मा जस्ले भ्रष्ट चार निर्मुल र सुशासन देश मा ल्याऊछ त्यही पार्टि ले नै देश बनाऊछ र चलाऊछ",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "5fb3223507e823b6",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgyxOIUr7SkIMFJ--zp4AaABAg",
+      "published_at": "2027-01-01T13:56:23.000Z",
+      "text": "एथार्थ बुलेटिन , प्रकाशन गरिएको मा समाचार बाचिका लाई ,सन् 2027 नयाँ वर्ष शुभ कामना🎉🎉🎉🎉",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "722389febbfac3fe",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgxIF8H31ZfFPvQjxZZ4AaABAg",
+      "published_at": "2027-01-01T13:39:08.000Z",
+      "text": "तिमीलाई सिंहदरबारको जग मात्रै हल्लेको देख्यो सिंहदरबार आगो लागेको देखेन",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "661ac159bc80efa3",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUGZ1dmd3R3lEYnhXQ0ZpbHAwck1VcjRoXy0wLWEtYmJBdW5zU1JxUnFvRUFrdGZqNmZtYXdTUk8yRVIwQnU4TkF1SUMzMkFGLWZhcHBqREJoNlRFMnJ1aWoxUU50THYtREFYYm94WlpiNDBZM21EbG1ybmlrTEdKdG1hT3pjcFo4b1JMZTQwYkJIYzh3NklvY2tQRHJaU0FZWkppLW96dGpwN0Y0a0pldS1uWmlTOTJibzZ0amRaVXI3YUxZRVdPV3Jlci0wTVJNRmdrWktHOUU?oc=5",
+      "published_at": "2027-01-01T12:53:33.000Z",
+      "text": "‘India-Nepal resume talks on border disputes’: MEA highlights progress after PM Balen Shah’s visit #MEA #India #Bangladesh #Jaishankar #Geopolitics #sheikhhasina #nepal #pakistan - Facebook",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "d750fa0c65317585",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcm5xYTdKVHNkNkFNdDN4V0d3bko0bC0wM2R5aUZIT0RkQkVuUDY2YmcwYmZYdnVPb2Z6bVBQSHZZWWhrLWFOUU9UMl8yMEEwTFBVaFRTQ3JodzZSYkR5M2d5aTZOdVN5V1dtSHdDY0ZLSTJiMmdkTkZUQzhKd1E4VEcwa3hVdEh0MmxIWW1kbDAxb3VyRlliMkVYV2d4TUlUdlJiV1RDSDdadnNxNjdVaEdPNUtEMGVkZTJ6aWJRUms1ZkdSRnRqeFBmSnBxWmtRT0JrY3d5Vm1Sdw?oc=5",
+      "published_at": "2027-01-01T10:09:34.000Z",
+      "text": "Wishing you Excellency Prime Minister of Nepal (PMO Nepal), H.E. Mr. Balendra Shah a happy and blissful New Year 2027! Our two governments came to office through people’s mandate almost at the same time in 2026. Let us work together to further cooperation and take our bilateral relations to new heights. I wish Nepal to overcome all the challenges posed by last year’s natural calamities and wish the new year bring peace, progress and prosperity for the friendly people of Nepal. Tarique Rahman Prime Minister Government of the People’s Republic of Bangladesh - Facebook",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "075afdb262a43a56",
+      "platform": "Mastodon",
+      "via": "",
+      "source_name": "mastodon.social",
+      "layer": "people",
+      "url": "https://mastodon.social/@appassionato/117885992457297843",
+      "published_at": "2027-01-01T09:58:12.333Z",
+      "text": "Parishioners Monkeys wait for food at Swayambhunath Temple, known as the Monkey Temple, in Kathmandu, Nepal. The temple area has about 1,700 monkeys, compared with 1,000 in 2018-19, according to figures presented at a Kathmandu metropolitan city meeting in August. Photograph: Narendra Shrestha/EPA # photography # monkeys # Nepal # AltText",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "Kathmandu",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 6,
+      "views": 0
+    },
     {
       "id": "89349f9293e7b0e6",
       "platform": "Bluesky",
@@ -262,6 +498,29 @@
       "text": "Some people forget who helped them once they start making money. #pasanglama #nepal #loyalty #business #gratitude - TikTok",
       "parties": [],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "7d3efe42d7fa5221",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAycHF5NF9Xdm5FX01rWVpNTnVOeEF0YnNsZHRNMkdPY0V6ZXItMVlKajhJNTJDT0pPR1NLazB4TTNkbExnTy1YSnhQVFRIbnNCeVBPMVo2TlZaUXhSbWtHTHJn?oc=5",
+      "published_at": "2026-12-31T12:38:14.000Z",
+      "text": "2026 Year Review: It began with a historic election that changed Nepal's political landscape, as RSP swept 182 of 275 seats & Balen Shah became Prime Minister. But the year also tested us. Conflict in the Middle East pushed up fuel prices and in August, one - X",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [
+        "Balendra Shah"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -2412,6 +2671,25 @@
       "views": 0
     },
     {
+      "id": "82ff25be6bf3cb23",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14UzhwajRhbU02MmNGRmhzNXZVS0xWaXQ3SDc5YnBjQzVVcmVZd2FaNEROMnI2R0x5YVJBVVlCSmdkQWNYR29HazdTS1RWMUo1azZZdzVTTmRpZ005MHE3LXFWQzhaYzV5SG04Ry1Wdw?oc=5",
+      "published_at": "2026-12-26T08:05:00.000Z",
+      "text": "FAQ SERIES #mobeecoasia #mobeeconepal #mobeecojobs #fyppp - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "d28532044f7cc9e9",
       "platform": "YouTube",
       "via": "",
@@ -3481,6 +3759,48 @@
       "views": 0
     },
     {
+      "id": "53a5bcabe62dcca9",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBU1lDSHpYLUF2SElXX2NpaGNVYjZDbGFEUGllLUtmVmZZWG8wS2txQ1BKZFg1XzZCbW5SUW1oRzJ4RHF0dWVJWktXVWdpUFd5b2hndlAxRVkzeXdXN0hV?oc=5",
+      "published_at": "2026-12-24T12:17:12.000Z",
+      "text": "Prime Minister #NarendraModi speaks with Nepalese Prime Minister Balendra Shah and reviews progress in implementing decisions taken during his State Visit to India last month. Both leaders reaffirm commitment to strengthening India-Nepal friendship and - X",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "bfd3d93e32ca17ee",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1YWtpaXItb0Vxcl8tMWRRbEFSV0lmMkk0S0RNeDBpa0dqT1BWejAzMktoWGYtdnBkbFBYSnc2Zml3ME9Eck1YcVNIX011TllqS1BmMk1pa3NBeFRIU0p2UThYSlZyUQ?oc=5",
+      "published_at": "2026-12-24T12:16:53.000Z",
+      "text": "Prime Minister #NarendraModi speaks with Nepalese Prime Minister Balendra Shah and reviews progress in implementing decisions taken during his State Visit to India last month. Both leaders reaffirm commitment to strengthening India-Nepal friendship and - X",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "d67cacd5ddd086c2",
       "platform": "Web mentions",
       "via": "Instagram",
@@ -3846,6 +4166,27 @@
         "CPN (UML)"
       ],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "5cf1ffb55851fbdb",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4UFZsNDVEd3FKZ240aDQxOEIwRi1LU1F0dkVCNUdDSnhNNXRCbDcxUHE2ZVVSTWVnUDQzbkIxWWJMdnFPeV9SWVFuZHVsTjQwc1gtODdzMXFzY2RXeWhF?oc=5",
+      "published_at": "2026-12-24T03:19:50.000Z",
+      "text": "Nepal PM Balendra Shah Pays Tribute To 4 Peacekeepers Killed In Syria | Israel’s Artillery Strike Watch: https://t.co/TYTHiwlnMx - X",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -4989,6 +5330,25 @@
       "views": 0
     },
     {
+      "id": "1363653f5e8a97bb",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sVXN4NVhFTmxfRDlJenBHS2dDTG0wZTNmbmlxVHA3SS1vTTdJM2tTLTdkUzhHbFpTMnZaeGhoTktTMzV2MElZZ3R6WnFYWFVtRjVlNTdn?oc=5",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "text": "फिफा, एफफसी प्रतिनिधि बुधबार नेपाल आउँदै, के एन्फाको निलम्बन हट्ला ? #himalayatvhd #himalayakhabar #newsupdate #BishalShrestha #NSCNepal #NepalSports #SportsManagement - Instagram",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "a31c0c4d44b72d2c",
       "platform": "Bluesky",
       "via": "",
@@ -5064,6 +5424,29 @@
       "text": "Nepal Opposition Leader Challenges Police Seizure of Civil Servants' Phones #Nepal #Politics",
       "parties": [],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "11d4131bd1559920",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Pa2V1UkMzakIzUUhjQ0hnNHc4MEU5aUR6RnZCUlFtVzkxdDhoYnV6UXM4dnBnOVZBSGYtODE1eElOWG9wY2xaNDRyekkxR0RGZnFSNlhR?oc=5",
+      "published_at": "2026-12-14T08:00:00.000Z",
+      "text": "निर्वाचन आयोगले कांग्रेस देउवा समूहलाई के भन्यो ? | Ramesh Lekhak | Onlinekhabar NEWS : https://www.onlinekhabar.com/2026/12/2077122 - Instagram",
+      "parties": [
+        "Nepali Congress"
+      ],
+      "leaders": [
+        "Sher Bahadur Deuba"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -5411,6 +5794,25 @@
       "issues": [
         "development"
       ],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "39bea97d93525829",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpSVZMLXZNcTZiRmFySUNXWWtlTGctRG1lSFk1dWRWcWJKZ1FZaHFUUXNSbm9MNlh3ckJ4UkNHZVRxa2I1NVljTnp5ZVc2cE4wVnZPdnc2Mi11U2NFVi1qdTRfbng?oc=5",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "text": "Nepal Visit! #Nepal #NepalInfrastructureSummit2026 #PashupatinathTemple - X",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
       "district": "",
       "sentiment": "neutral",
       "likes": 0,
@@ -6083,6 +6485,27 @@
       "text": "भारत भ्रमणमा रहनुभएका प्रधानमन्त्री वालेन्द्र शाहलाई राष्ट्रपति भवनमा 'गार्ड अफ अनर' अर्पण #sidhakura #indiavisit #narendramodi #balenshah - TikTok",
       "parties": [],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "4e54d490aef8b6b1",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13MDllMTFUSHpoaC1xNTUzdnhwRUJqYTNubEtSbFBNRnNRemJPUkJ3Y1RGXzhoemtvcHgyQ3JhOThUS0dRU21oZ0phZDJpTlVZX2c?oc=5",
+      "published_at": "2026-11-19T08:00:00.000Z",
+      "text": "🔹Prime Minister of Nepal Balendra Shah will pay a two-day State visit to India from 22 November. 🔹This will be his first visit to India after assuming office in March this year. 🔹During the visit, Prime Minister of Nepal will call on President Droupadi Murmu. 🔹Prim - Instagram",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
