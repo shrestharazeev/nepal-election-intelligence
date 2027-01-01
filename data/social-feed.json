@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T14:42:36.062Z",
+  "generated_at": "2027-01-01T23:23:19.482Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 316,
+  "total_items": 321,
   "by_layer": {
     "people": 155,
-    "discovery": 161,
+    "discovery": 166,
     "manual": 0
   },
   "by_sentiment": {
@@ -23,7 +23,7 @@
     },
     {
       "name": "Web mentions",
-      "count": 161
+      "count": 166
     },
     {
       "name": "YouTube",
@@ -53,13 +53,13 @@
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 31
+      "count": 32
     }
   ],
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 99
+      "count": 102
     },
     {
       "name": "Gagan Thapa",
@@ -117,7 +117,7 @@
     },
     {
       "name": "roads",
-      "count": 6
+      "count": 7
     }
   ],
   "sources": [
@@ -146,7 +146,7 @@
       "id": "youtube",
       "name": "YouTube Data API v3",
       "status": "ok",
-      "fetched": 10,
+      "fetched": 3,
       "error": null
     },
     {
@@ -165,6 +165,27 @@
     }
   ],
   "items": [
+    {
+      "id": "9c5b684b4dbea5ce",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQmxObUlXSDRiWlZ4QVVtY0hBZnMtS1QwX2txWGwzTXVnMTNMT1p3eDNmVUc4dG9UWl81S0ZsWGhLZzNnV0N3dEpxOWdtS0pyS09aTlJfcUg1QURfY0VWZHdJTGd5MkhFRk45ckxjZ1ItVHN0c3cydWRZYVdWQ3J6ZkQ5MnBOZXU3S3N6SFp2VTJuOHZ5Y3dUTlhzTExXVDREODNOdHRYcFJWcWdfSno5YkhHenFXODhZX0ZFWGQyM05JVkFUdlBWTTJLdTFPdlhsdzEwcm5mOGxXUQ?oc=5",
+      "published_at": "2027-01-01T14:44:55.000Z",
+      "text": "Bangladesh’s Prime Minister Tarique Rahman has sent Prime Minister Balendra Shah a ceramic tea set, a dessert set and a box of tea, along with a personal New Year greeting, according to diplomatic sources. Indian Prime Minister Narendra Modi received a handwoven Jamdani kurta, while the leaders of Bhutan, the Maldives, Pakistan and Sri Lanka also received gifts. The diplomatic gesture comes amid Bangladesh’s efforts to revive SAARC, which has not held a summit since 2014 in Kathmandu. What gift should Nepal send in return? #BalenShah #Bangladesh #SAARC #NepalNews #NewYear2027 Do follow Nepal i",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "Kathmandu",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
     {
       "id": "9c1b13a22c08a733",
       "platform": "YouTube",
@@ -398,7 +419,30 @@
       "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
-      "shares": 6,
+      "shares": 7,
+      "views": 0
+    },
+    {
+      "id": "1bb5e5ef90282b66",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SOW1ST2kxejZpNkJldVM5T1lyZG9ZYmFkX3g0cnM5LXZmblhpUzJJQm9tZUFSanJBY3gxX3VaMWJNekowR2xJNldhbHdvbVBZX2pnMUxB?oc=5",
+      "published_at": "2027-01-01T06:29:09.000Z",
+      "text": "बालेन अत्यन्तै गलत बाटोमा हिँडेका छन् ! पूरा अन्तर्वार्ता : https://youtu.be/5H0t2fuiSaI #SamayaSandarbha #SarojSinghThapa #MaheshBartaula #MaheshBartaulaWithSarojSinghThapa #HimalayaTV #BalenShah #NepalPolitics #Gov - Instagram",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [
+        "roads"
+      ],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
       "views": 0
     },
     {
@@ -541,6 +585,25 @@
       "parties": [
         "Rastriya Swatantra Party"
       ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "adb97a8b1b892320",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1oT05QODZNbk1CUG5BcnZtaDNxQldMcEduZjJJUnoyaUZGSE4xNjdUNVNIU0ZWc0x2UVZEajJWZw?oc=5",
+      "published_at": "2026-12-31T08:00:00.000Z",
+      "text": "Hello Sarkar, Government of Nepal ([user]) - X",
+      "parties": [],
       "leaders": [],
       "issues": [],
       "district": "",
@@ -2043,6 +2106,27 @@
         "Nepali Congress"
       ],
       "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "59bfaaecd3f69881",
+      "platform": "Web mentions",
+      "via": "Instagram",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Yl9KRVBUaXNXMEN6TmlObGVqY2FHV0xKS0RxNVRPT0xoWWNVbEc5MWhoTm9OZzdqUWRKRmUwVld2V1E0ai1nVDFwT3Z0c25WM3pFc2x3?oc=5",
+      "published_at": "2026-12-28T08:20:59.000Z",
+      "text": "प्रधानमन्त्री बालेन सेनाको साथ लिएर तानाशाही बन्न खोज्दैछन् - ऐन महर । #himalayatvhd #YakshyaPrashna - Instagram",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
@@ -4448,6 +4532,27 @@
       "issues": [],
       "district": "",
       "sentiment": "negative",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "8ba0c128c5979b3a",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb3JScTNCS0xyTkZmTVl6RHdsSFVEckFma1ZRTnNsRkRPV08yaXpKSVJyNXo5Z3ZqWnVpMmpqU0pnc2E5aXk2ZHYtWHQyYk9vMHJBeFN4UVhqcTdFREkwUVpEeGFKMTkxWlZxb3JpMTlVV0lNamFsT0ZEdTlHUWhPZnNWVm5KS0k3X2ZkS3hRZ2JKb0tXVEhPQlZUdlY1aDM2WEUza2hpQjBUcVJWaDI1ejUzS3UxWC0wQ1psVVU1dVBhN3FrSmJob01aMGJLc3FvMVFVbU1saVJEd00?oc=5",
+      "published_at": "2026-12-23T08:47:13.000Z",
+      "text": "RSP lawmaker Ashika Tamang shared a humorous observation about Nepal’s new Parliament building, pointing out that its chairs are fixed in place. “The chairs in the new Parliament building are fixed. They can neither be carried nor lifted,” she wrote on Facebook. 😆 #Nepal #AshikaTamang #Parliament #RSP #NepalIn24Hr Do follow Nepal in Last 24HR - Facebook",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
       "shares": 0,
