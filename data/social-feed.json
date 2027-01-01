@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-31T23:16:13.988Z",
+  "generated_at": "2027-01-01T05:53:07.050Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 291,
+  "total_items": 295,
   "by_layer": {
-    "people": 144,
-    "discovery": 147,
+    "people": 145,
+    "discovery": 150,
     "manual": 0
   },
   "by_sentiment": {
     "positive": 10,
-    "neutral": 128,
+    "neutral": 129,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 86
+      "count": 87
     },
     {
       "name": "Mastodon",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Web mentions",
-      "count": 147
+      "count": 150
     },
     {
       "name": "YouTube",
@@ -53,7 +53,7 @@
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 28
+      "count": 30
     }
   ],
   "leader_counts_alpha": [
@@ -140,7 +140,7 @@
       "name": "Social discovery (Google News RSS)",
       "status": "ok",
       "fetched": 195,
-      "error": "Facebook [Nepal government OR Nepa]: HTTP 429; Instagram [Nepal protest OR Nepal y]: HTTP 429; X [Nepal election OR Balend]: HTTP 429"
+      "error": "Facebook [Nepal election OR Balend]: HTTP 429; TikTok [रास्वपा OR कांग्रेस OR ए]: HTTP 429; X [Nepal election OR Balend]: HTTP 429"
     },
     {
       "id": "youtube",
@@ -165,6 +165,27 @@
     }
   ],
   "items": [
+    {
+      "id": "89349f9293e7b0e6",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n5zdx43t7i2o",
+      "published_at": "2027-01-01T04:21:41.985Z",
+      "text": "Nepal experienced significant political upheaval in 2026, marked by protests, a caretaker administration, and a landslide victory for the Rastriya Swatantra Party (RSP) led by a young Prime Minister.",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "views": 0
+    },
     {
       "id": "80143d2c5105b134",
       "platform": "Web mentions",
@@ -224,6 +245,46 @@
         "roads"
       ],
       "district": "Kathmandu",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "2ba1eda8e2670002",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rZDJEMC1acVV3cEdwN0plUEFLS3VjQm9EX01GWnJMNWpFaS1BZFU1MThKWXluODZjZHhLcEZzdWUwYWU1RGNocURORzJQZ3JuMzNZMnlOU09oRWVzd09ZMWZaekgtX1lmTHlTazhadTlzSTQ?oc=5",
+      "published_at": "2026-12-31T12:50:00.000Z",
+      "text": "Some people forget who helped them once they start making money. #pasanglama #nepal #loyalty #business #gratitude - TikTok",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "5db7e9bb3dc30eae",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zdHFDdWtFeEJTVlJRbmFtMlR4MGhCSUdSX21TcW51LXBoSHpQdnM4RG11bENPSmExbDRPUjNSd2daWDlhNk1TbGlvdFlPblM0dk1zVy1aU2ktT2xDRjZub1dLUUFfeWhHeThyblJR?oc=5",
+      "published_at": "2026-12-31T11:32:11.000Z",
+      "text": "गैरदलीय स्थानीय निर्वाचन माग्दै रास्वपामा स्मरणपत्र #ob16 - TikTok",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
       "sentiment": "neutral",
       "likes": 0,
       "comments": 0,
@@ -5114,6 +5175,25 @@
       "leaders": [
         "Balendra Shah"
       ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "5690a3e3b59f8cf1",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb3d1RWswRU5hcXk1QmIzenEwMVdNZHNwQ3NHTGVZOUI0QVVmWU90d1FfaTYyVzY4SjAwWlVDRWVPVlMzdmJrZ1NHb0pRYTkyT3FiS3pZN0twdkQ5cTFJUWE2dVZwUzVqMFd6eUl3WHBZaGk3OFdaTGRHX2E3a2p5SHZYMzJMVjJRaV8tU29qZVdFcTBBQ0p4QmV0ZnFjOFBqcVdqV0QzNWNlMlhBY3FPbk1LZVBRNVJ0UktJYUN3WE9QUG9VM2lJSVE3Q2UySEdBSXFR?oc=5",
+      "published_at": "2026-12-13T08:00:00.000Z",
+      "text": "Press Release regarding Engagements of Rt. Hon. Speaker of the House of Representatives of the Federal Parliament of Nepal in Doha. - Facebook",
+      "parties": [],
+      "leaders": [],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
