@@ -1,21 +1,21 @@
 {
-  "generated_at": "2027-01-02T05:20:58.395Z",
+  "generated_at": "2027-01-02T13:14:55.680Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 324,
+  "total_items": 333,
   "by_layer": {
-    "people": 155,
-    "discovery": 169,
+    "people": 161,
+    "discovery": 172,
     "manual": 0
   },
   "by_sentiment": {
     "positive": 13,
-    "neutral": 136,
+    "neutral": 142,
     "negative": 6
   },
   "by_platform": [
     {
       "name": "Bluesky",
-      "count": 88
+      "count": 91
     },
     {
       "name": "Mastodon",
@@ -23,11 +23,11 @@
     },
     {
       "name": "Web mentions",
-      "count": 169
+      "count": 172
     },
     {
       "name": "YouTube",
-      "count": 65
+      "count": 68
     }
   ],
   "party_counts_alpha": [
@@ -49,11 +49,11 @@
     },
     {
       "name": "Nepali Congress",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Rastriya Swatantra Party",
-      "count": 32
+      "count": 33
     }
   ],
   "leader_counts_alpha": [
@@ -146,7 +146,7 @@
       "id": "youtube",
       "name": "YouTube Data API v3",
       "status": "ok",
-      "fetched": 3,
+      "fetched": 13,
       "error": null
     },
     {
@@ -165,6 +165,143 @@
     }
   ],
   "items": [
+    {
+      "id": "21eb22f049d7eb93",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/nepalreadout.com/post/3n64hmxrksz2m",
+      "published_at": "2027-01-02T10:05:33.556Z",
+      "text": "Amidst escalating regional tensions and flight disruptions in the Middle East, the Nepali Congress has presented a five-point demand to the government to ensure the safety of Nepali citizens. #NepalPolitics https://nepalreadout.com/en/st/6dGPLxTzv3uFXI8WfZ7unI",
+      "parties": [
+        "Nepali Congress"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "14a3e98a52980a0a",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDNhanlEWHdoaFVoRDB0aEloMFBWcVo5WHZoYmZKRHM3QXpERUtJYVRybWlNejlxRzFWVXlZUG92bnl6VXZDLVpJRGJqS015YXFWMzhLTmdTSWhEbl9VOEpKQW13eDI4RG5LNUJJNHN6TElPcndfSW12VldEOEtDYWV4ckNlZDNfdDhxZnljREhRRURGTU1tSUdxREtjZFRIbXpkdUJmbUxvdmFCLTh2VVBTcW1seWVTWEJHWVVlOWotc092emJmRTdTYW1tUQ?oc=5",
+      "published_at": "2027-01-02T09:29:35.000Z",
+      "text": "RSP Head Ravi Lamichhane visited Manakamana Temple today. 🕉️🙏🏻 - Facebook",
+      "parties": [
+        "Rastriya Swatantra Party"
+      ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "779e5425ce507b30",
+      "platform": "Web mentions",
+      "via": "Facebook",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSnBoMS1QNFVva3FDQ1BCTE16TnlQaUZPSWR2S1FtQ2RLZTdxU0ZlclNOcnlGMXVXdTNrdzI4OGdvX1RVM2VVcVBHT1NYemhjeHRFLUZzYUd2UTM2V0RPak50UkZ3LTdEdGFSYTRRVVBtRzVhbE1ZQ3Y3STVsbTNqQ3FRdXJITUtQN0lFUWpCZElPLVZ1VmtERktDX0diMEQxX3N2TEpLNmhaTEF4cmZjWFE3YzI2LUIwQzNSWmt3a0Z1NXY1a1J0UnFpUUhnaWJIZHl1cWlNOUxZQUk?oc=5",
+      "published_at": "2027-01-02T07:14:25.000Z",
+      "text": "Nepal will remember 2026 as a year when two powerful forces forced major changes - one through the ballot box and the other by the fury of nature. Click the link in the comments to read the story. - Facebook",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "c455e11bf01c25a9",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/toppnews.bsky.social/post/3n645wp6r632y",
+      "published_at": "2027-01-02T07:12:05.358Z",
+      "text": "#corridor #election #Floods #hydropower #Nepal 🌐 www.newsmart.ch",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "0c42c20e1e1f1bec",
+      "platform": "Bluesky",
+      "via": "",
+      "source_name": "Bluesky public search",
+      "layer": "people",
+      "url": "https://bsky.app/profile/umlegacypressltd.bsky.social/post/3n645gdgw3n27",
+      "published_at": "2027-01-02T07:02:56.000Z",
+      "text": "Nepal’s 2026 upheaval: Shock election victory and devastating floods reshape the nation Kathmandu: Nepal will remember 2026 as a year when two powerful forces forced major changes - one through the ballot box and the other by the fury of nature.",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "Kathmandu",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "576050e2a9e11b0f",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgyxdBcAphdHg6387tZ4AaABAg",
+      "published_at": "2027-01-01T14:58:41.000Z",
+      "text": "खास मा किन केपि लाई प्रहरि ले पकडाउ गरे को थियो अनि किन छोडियो अहिले के छ सकियो त खेलो",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "81fe5549feabf6ee",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=Ugy9fY6UtMO_O2zk-aJ4AaABAg",
+      "published_at": "2027-01-01T14:46:37.000Z",
+      "text": "नंया कुराहरू केही देखि एन जनता र पण्डितले खुशी बियत् छैन सरकार गार्उणड निकाल्नुपर्छ जरुरी महसुस गरे वेश ।हुन्छ",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
     {
       "id": "9c5b684b4dbea5ce",
       "platform": "Web mentions",
@@ -187,6 +324,25 @@
       "views": 0
     },
     {
+      "id": "1108fbf86a36d298",
+      "platform": "YouTube",
+      "via": "",
+      "source_name": "YouTube comments",
+      "layer": "people",
+      "url": "https://www.youtube.com/watch?v=cP1_iHZdFi8&lc=UgyRjm2tgDxLUxd8gP54AaABAg",
+      "published_at": "2027-01-01T14:44:43.000Z",
+      "text": "तर अहिले नौ महिना मा आएर किन फेरि भित्र भित्र पुरानो शैली मा मनमोटाउ भैरहेको सुन्न मा आउँछ के यो हल्ला मात्र हो कि सत्य हो हेरौ",
+      "parties": [],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "9c1b13a22c08a733",
       "platform": "YouTube",
       "via": "",
@@ -202,7 +358,7 @@
       "issues": [],
       "district": "",
       "sentiment": "neutral",
-      "likes": 0,
+      "likes": 4,
       "comments": 0,
       "shares": 0,
       "views": 0
@@ -240,7 +396,7 @@
       "issues": [],
       "district": "",
       "sentiment": "neutral",
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "views": 0
@@ -299,7 +455,7 @@
       "issues": [],
       "district": "",
       "sentiment": "positive",
-      "likes": 0,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
       "views": 0
@@ -318,7 +474,7 @@
       "issues": [],
       "district": "",
       "sentiment": "neutral",
-      "likes": 1,
+      "likes": 4,
       "comments": 0,
       "shares": 0,
       "views": 0
@@ -337,7 +493,7 @@
       "issues": [],
       "district": "",
       "sentiment": "neutral",
-      "likes": 1,
+      "likes": 6,
       "comments": 0,
       "shares": 0,
       "views": 0
@@ -1248,6 +1404,25 @@
       "leaders": [
         "Balendra Shah"
       ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "ba2f73411182e9e4",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xWlFEZXlGRDBtRDdFT2l6dkluRnIyMXVaTFVMRERGVjYxb0RJZ3FYR09rNnlOekd2Y3ZjajVJRm9TMFdCSEUzX0MxSjRReUw3SEY3SWc3c28yUXM5OTNwRzNhVEVYSDlmUXRkeDl2NA?oc=5",
+      "published_at": "2026-12-29T09:20:00.000Z",
+      "text": "David Sislen, World Bank Division Director, shares his perspective on Nepal's investment climate, highlighting the country's openness to business, the challenges in attracting foreign direct investment, and the government's ongoing efforts to strengthen Nepal's - TikTok",
+      "parties": [],
+      "leaders": [],
       "issues": [],
       "district": "",
       "sentiment": "neutral",
