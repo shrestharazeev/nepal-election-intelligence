@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T23:23:19.482Z",
+  "generated_at": "2027-01-02T05:20:58.395Z",
   "disclaimer": "Online mention counts are NOT votes, rankings, approval scores, or voter intention. Collected strictly from permitted public APIs, RSS discovery, and user-provided CSVs.",
-  "total_items": 321,
+  "total_items": 324,
   "by_layer": {
     "people": 155,
-    "discovery": 166,
+    "discovery": 169,
     "manual": 0
   },
   "by_sentiment": {
@@ -23,7 +23,7 @@
     },
     {
       "name": "Web mentions",
-      "count": 166
+      "count": 169
     },
     {
       "name": "YouTube",
@@ -59,7 +59,7 @@
   "leader_counts_alpha": [
     {
       "name": "Balendra Shah",
-      "count": 102
+      "count": 104
     },
     {
       "name": "Gagan Thapa",
@@ -585,6 +585,25 @@
       "parties": [
         "Rastriya Swatantra Party"
       ],
+      "leaders": [],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "cdb58ebc654aa94e",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4VkR3ZlRJcUpZMk5JVVNUdTFtTHFoWFA1aTBROXlucEFNcWN5WFZQU3o0QzJGa0k4MlZMWjVXejdaU1d2U3N4SU1BRG11Xy1kTzI1NHoxbXRadWF5WHR4ZWFEUGI3NEtuZk10cUNYSQ?oc=5",
+      "published_at": "2026-12-31T10:50:00.000Z",
+      "text": "FAQ SERIES ##mobeecoasia #MOBEECOJOBS #MOBEECONEPAL #fyppp - TikTok",
+      "parties": [],
       "leaders": [],
       "issues": [],
       "district": "",
@@ -4118,6 +4137,27 @@
       "views": 0
     },
     {
+      "id": "4e70013d635edf89",
+      "platform": "Web mentions",
+      "via": "X",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNQVd1bEwwMGxkZGhEaGtiYjg5T2xEQ0IydjlxaV9VUlhmaWFPcWhvS0FTZ0Y4akVNTHFOcHBuNGNzSVJfLWdub0NKN2p6RDhReUpGOUh3Yy1zT3Q1aU9ReDBXUQ?oc=5",
+      "published_at": "2026-12-24T10:34:46.000Z",
+      "text": "Prime Minister Narendra Modi says, \"Had a warm conversation with Prime Minister Mr. Balendra Shah of Nepal. We reviewed progress in implementing the decisions taken during his State Visit to India last month. We remain committed to further strengthening - X",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "positive",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
       "id": "ec6d2e7a718d66f4",
       "platform": "Web mentions",
       "via": "Instagram",
@@ -6546,6 +6586,27 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cb3VpRGRwRWxOOThyVWREc1NHYzR3XzM1dFNjZGtVeHl5bnp0eEFETFpRcDMxS3JrSHZMa09TYUlMQWRTS3FHU3lubnNTanYwblVWTXQtc0NVRXdibTB2TVVBM1Y?oc=5",
       "published_at": "2026-11-23T08:00:00.000Z",
       "text": "Prime Minister Narendra Modi and Prime Minister of Nepal Balendra Shah arrive for their bilateral meeting at Hyderabad House in New Delhi Monday #ThePrintPhotos #pmmodi #india #nepal #nepalpm #balendrashah - Instagram",
+      "parties": [],
+      "leaders": [
+        "Balendra Shah"
+      ],
+      "issues": [],
+      "district": "",
+      "sentiment": "neutral",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "views": 0
+    },
+    {
+      "id": "89e991c26a047d56",
+      "platform": "Web mentions",
+      "via": "TikTok",
+      "source_name": "Web mentions (Google News RSS)",
+      "layer": "discovery",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pRlZ4WF93S1NIOG5mQU02UGdFN0x0VG55ZEN2ZUI1X09qX1N3REEzckxHNmdIYXQ1NEx4Ql9faXYwclpQUHBGd2k1YXVCRjhkM2I4THFFTERFSWdUeGd5WWdzVnZCbzctcHJNNjJR?oc=5",
+      "published_at": "2026-11-23T08:00:00.000Z",
+      "text": "भारत भ्रमणमा प्रधानमन्त्री बालेन शाहले गरेको सम्बोधन | Full Video #balenshah #narendramodi #nepalindia #baahrakharinews #newscapsule - TikTok",
       "parties": [],
       "leaders": [
         "Balendra Shah"
